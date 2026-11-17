@@ -188,6 +188,7 @@
 
 .pagination-nav__label {
   color: var(--pkc-text);
+  font-weight: 800;
 }
 
 .theme-admonition {
