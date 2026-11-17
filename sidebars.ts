@@ -9,6 +9,7 @@ const sidebars: SidebarsConfig = {
   docsSidebar: [
     'getting-started',
     'framer-basics',
+    'restoring-a-backup',
     'section-guide',
     'creating-pages',
     'editing-pages',

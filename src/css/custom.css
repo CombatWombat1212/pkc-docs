@@ -5,7 +5,7 @@
  *   Orange 200 #F7CDBE  card fill (Content, Pricing and Sponsor cards on the website)
  *   #EBB9A7             card hover fill (Sponsor Card hover on the website)
  *   Orange 300 #E86434  headings, primary button
- *   Orange 400 #C64423  all other text and links
+ *   Orange 500 #B03111  all other text and links
  */
 
 :root {
@@ -15,6 +15,8 @@
   --pkc-orange-300: #e86434;
   --pkc-orange-400: #c64423;
   --pkc-orange-500: #b03111;
+  --pkc-orange-600: #a12405;
+  --pkc-text: var(--pkc-orange-500);
   --pkc-line: rgba(198, 68, 35, 0.18);
   --pkc-card-radius: 8px;
 
@@ -31,18 +33,18 @@
   --ifm-background-color: var(--pkc-orange-100);
   --ifm-background-surface-color: var(--pkc-orange-100);
   --ifm-navbar-background-color: var(--pkc-orange-100);
-  --ifm-font-color-base: var(--pkc-orange-400);
-  --ifm-font-color-secondary: var(--pkc-orange-400);
-  --ifm-color-content: var(--pkc-orange-400);
-  --ifm-color-content-secondary: var(--pkc-orange-400);
+  --ifm-font-color-base: var(--pkc-text);
+  --ifm-font-color-secondary: var(--pkc-text);
+  --ifm-color-content: var(--pkc-text);
+  --ifm-color-content-secondary: var(--pkc-text);
   --ifm-heading-color: var(--pkc-orange-300);
-  --ifm-link-color: var(--pkc-orange-400);
-  --ifm-link-hover-color: var(--pkc-orange-500);
+  --ifm-link-color: var(--pkc-text);
+  --ifm-link-hover-color: var(--pkc-orange-600);
   --ifm-toc-border-color: var(--pkc-line);
   --ifm-hr-background-color: var(--pkc-line);
   --ifm-color-emphasis-300: var(--pkc-line);
-  --ifm-color-emphasis-600: var(--pkc-orange-400);
-  --ifm-color-emphasis-700: var(--pkc-orange-400);
+  --ifm-color-emphasis-600: var(--pkc-text);
+  --ifm-color-emphasis-700: var(--pkc-text);
 
   /* Typography */
   --ifm-font-family-base: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -53,15 +55,15 @@
   --ifm-code-background: rgba(198, 68, 35, 0.08);
 
   /* Sidebar */
-  --ifm-menu-color: var(--pkc-orange-400);
-  --ifm-menu-color-active: var(--pkc-orange-400);
+  --ifm-menu-color: var(--pkc-text);
+  --ifm-menu-color-active: var(--pkc-text);
   --ifm-menu-color-background-active: var(--pkc-orange-200);
   --ifm-menu-color-background-hover: var(--pkc-orange-200);
 
   /* Navbar */
   --ifm-navbar-height: 4rem;
   --ifm-navbar-shadow: none;
-  --ifm-navbar-link-color: var(--pkc-orange-400);
+  --ifm-navbar-link-color: var(--pkc-text);
 
   /* Instant hover effects everywhere */
   --ifm-transition-fast: 0ms;
@@ -102,12 +104,12 @@
 
 .navbar__item.pkc-btn--secondary {
   background: var(--pkc-orange-200);
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 .navbar__item.pkc-btn--secondary:hover {
   background: var(--pkc-orange-200-hover);
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 /* No external-link arrow icons */
@@ -143,17 +145,17 @@
 }
 
 .breadcrumbs__link {
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
   transition: none;
 }
 
 .breadcrumbs__item--active .breadcrumbs__link {
   background: var(--pkc-orange-200);
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 .table-of-contents__link {
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
   transition: none;
 }
 
@@ -181,17 +183,17 @@
 }
 
 .pagination-nav__sublabel {
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 .pagination-nav__label {
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 .theme-admonition {
   --ifm-alert-background-color: var(--pkc-orange-200);
   --ifm-alert-background-color-highlight: rgba(198, 68, 35, 0.12);
-  --ifm-alert-foreground-color: var(--pkc-orange-400);
+  --ifm-alert-foreground-color: var(--pkc-text);
   --ifm-alert-border-color: transparent;
   --ifm-alert-border-left-width: 0;
   border: none;
@@ -200,7 +202,7 @@
 }
 
 .theme-admonition [class*='admonitionHeading'] {
-  color: var(--pkc-orange-400);
+  color: var(--pkc-text);
 }
 
 .theme-admonition [class*='admonitionIcon'] {
