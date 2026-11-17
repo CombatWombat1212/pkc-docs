@@ -7,10 +7,8 @@
   aspect-ratio: 16 / 9;
   width: 100%;
   overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid var(--ifm-toc-border-color);
-  background: var(--pkc-blue-600);
-  box-shadow: 0 1px 2px rgba(14, 45, 83, 0.08), 0 8px 24px rgba(14, 45, 83, 0.08);
+  border-radius: var(--pkc-card-radius);
+  background: var(--pkc-orange-200);
 }
 
 .frame iframe,

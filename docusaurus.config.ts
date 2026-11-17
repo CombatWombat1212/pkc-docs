@@ -69,16 +69,16 @@ const config: Config = {
       },
       items: [
         {
-          href: 'https://wandering-square-939841.framer.app', // TODO: swap for the live club domain
-          label: 'Visit website',
-          position: 'right',
-          className: 'pkc-btn pkc-btn--primary',
-        },
-        {
           href: 'https://framer.com/projects/5QMZI7lsoiGeH4VT5MwL',
           label: 'Open in Framer',
           position: 'right',
           className: 'pkc-btn pkc-btn--secondary',
+        },
+        {
+          href: 'https://wandering-square-939841.framer.app', // TODO: swap for the live club domain
+          label: 'Visit website',
+          position: 'right',
+          className: 'pkc-btn pkc-btn--primary',
         },
       ],
     },
