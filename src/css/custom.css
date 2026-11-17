@@ -4,7 +4,7 @@
  *   Orange 100 #FDECE3  page background (same as the website)
  *   Orange 200 #F7CDBE  card fill (Content, Pricing and Sponsor cards on the website)
  *   #EBB9A7             card hover fill (Sponsor Card hover on the website)
- *   Orange 300 #E86434  primary button, step badges
+ *   Orange 300 #E86434  step badges
  *   Orange 500 #B03111  all text, headings and links
  */
 
@@ -93,12 +93,12 @@
 }
 
 .navbar__item.pkc-btn--primary {
-  background: var(--pkc-orange-300);
+  background: var(--pkc-text);
   color: var(--pkc-orange-100);
 }
 
 .navbar__item.pkc-btn--primary:hover {
-  background: var(--pkc-orange-400);
+  background: var(--pkc-orange-600);
   color: var(--pkc-orange-100);
 }
 
