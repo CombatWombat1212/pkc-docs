@@ -1,0 +1,56 @@
+.steps {
+  list-style: none;
+  counter-reset: pkc-step;
+  padding-left: 0;
+  margin: 1.5rem 0 2rem;
+}
+
+.step {
+  counter-increment: pkc-step;
+  position: relative;
+  padding: 0 0 1.5rem 3rem;
+  margin: 0;
+}
+
+/* Number badge */
+.step::before {
+  content: counter(pkc-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 0.95rem;
+  color: #fff;
+  background: var(--pkc-accent);
+}
+
+/* Connecting line between badges */
+.step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(1rem - 1px);
+  top: 2.4rem;
+  bottom: 0.4rem;
+  width: 2px;
+  background: var(--ifm-toc-border-color);
+}
+
+.title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 2rem;
+}
+
+.body {
+  margin-top: 0.25rem;
+}
+
+.body > :last-child {
+  margin-bottom: 0;
+}

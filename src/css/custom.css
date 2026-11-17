@@ -1,0 +1,125 @@
+/**
+ * PKC Docs theme.
+ * Standard Docusaurus (Infima) look with Pickleball Kelowna Club colours on top.
+ * Colour values come from the PKC Framer colour styles:
+ *   Blue 100 #ECF4FD · Blue 200 #B0D1F7 · Blue 300 #5281BD · Blue 400 #2B578B
+ *   Blue 500 #163B69 · Blue 600 #0E2D53 · Orange 100 #FDECE3 · Orange 300 #E86434
+ *   Orange 400 #C64423
+ */
+
+:root {
+  /* Brand tokens */
+  --pkc-blue-100: #ecf4fd;
+  --pkc-blue-200: #b0d1f7;
+  --pkc-blue-300: #5281bd;
+  --pkc-blue-400: #2b578b;
+  --pkc-blue-500: #163b69;
+  --pkc-blue-600: #0e2d53;
+  --pkc-orange-100: #fdece3;
+  --pkc-orange-300: #e86434;
+  --pkc-orange-400: #c64423;
+
+  /* Primary = Blue 400 */
+  --ifm-color-primary: #2b578b;
+  --ifm-color-primary-dark: #274e7d;
+  --ifm-color-primary-darker: #254a76;
+  --ifm-color-primary-darkest: #1e3d61;
+  --ifm-color-primary-light: #2f6099;
+  --ifm-color-primary-lighter: #3164a0;
+  --ifm-color-primary-lightest: #3871b5;
+
+  /* Accent (used sparingly: step badges, tip callouts) */
+  --pkc-accent: var(--pkc-orange-300);
+  --pkc-accent-soft: var(--pkc-orange-100);
+
+  /* Typography */
+  --ifm-font-family-base: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Paytone One', var(--ifm-font-family-base);
+  --ifm-heading-font-weight: 400; /* Paytone One only ships one weight */
+  --ifm-font-size-base: 100%;
+  --ifm-line-height-base: 1.7;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Sidebar active item */
+  --ifm-menu-color-background-active: var(--pkc-blue-100);
+  --ifm-navbar-shadow: none;
+}
+
+[data-theme='dark'] {
+  /* Primary = Blue 200, readable on dark backgrounds */
+  --ifm-color-primary: #b0d1f7;
+  --ifm-color-primary-dark: #8fbdf3;
+  --ifm-color-primary-darker: #7fb3f1;
+  --ifm-color-primary-darkest: #4f97ec;
+  --ifm-color-primary-light: #d1e4fb;
+  --ifm-color-primary-lighter: #e1edfc;
+  --ifm-color-primary-lightest: #f7fafe;
+
+  /* Deep navy surfaces, based on Blue 600 */
+  --ifm-background-color: #0a1729;
+  --ifm-background-surface-color: #0e2038;
+  --ifm-navbar-background-color: #0e2038;
+  --ifm-menu-color-background-active: rgba(176, 209, 247, 0.1);
+
+  --pkc-accent-soft: rgba(232, 100, 52, 0.12);
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Layout touches ---------- */
+
+:root {
+  --ifm-navbar-height: 4rem;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+.navbar__logo {
+  height: 2.75rem;
+}
+
+.markdown h1:first-child {
+  --ifm-h1-font-size: 2.5rem;
+  color: var(--ifm-color-primary);
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+}
+
+/* Small uppercase eyebrow above a page title, e.g. <p class="pkc-eyebrow"> */
+.pkc-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pkc-accent);
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- Callouts (:::tip, :::note, ...) ---------- */
+/* Built-in admonitions, nudged towards the PKC palette. */
+
+.alert--success {
+  /* :::tip */
+  --ifm-alert-background-color: var(--pkc-accent-soft);
+  --ifm-alert-background-color-highlight: rgba(232, 100, 52, 0.15);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--pkc-accent);
+}
+
+.alert--info {
+  /* :::info */
+  --ifm-alert-background-color: var(--pkc-blue-100);
+  --ifm-alert-background-color-highlight: rgba(43, 87, 139, 0.15);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--pkc-blue-400);
+}
+
+[data-theme='dark'] .alert--info {
+  --ifm-alert-background-color: rgba(176, 209, 247, 0.08);
+  --ifm-alert-border-color: var(--pkc-blue-200);
+}
