@@ -60,4 +60,4 @@ The components live in `src/components/` and are registered for every page in `s
 
 ## Branding
 
-There's one light theme that matches the website: Orange 100 background, Orange 300 Paytone One headings, Orange 500 Plus Jakarta Sans body text. It all lives in `src/css/custom.css`. The logo and favicon are in `static/img/`. The two navbar buttons, "Visit website" and "Open in Framer", are set in `docusaurus.config.ts`.
+There's one light theme that matches the website: Orange 100 background, Orange 500 for all text (Paytone One headings, Plus Jakarta Sans body). It all lives in `src/css/custom.css`. The logo and favicon are in `static/img/`. The two navbar buttons, "Visit website" and "Open in Framer", are set in `docusaurus.config.ts`.

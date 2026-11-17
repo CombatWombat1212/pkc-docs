@@ -4,8 +4,8 @@
  *   Orange 100 #FDECE3  page background (same as the website)
  *   Orange 200 #F7CDBE  card fill (Content, Pricing and Sponsor cards on the website)
  *   #EBB9A7             card hover fill (Sponsor Card hover on the website)
- *   Orange 300 #E86434  headings, primary button
- *   Orange 500 #B03111  all other text and links
+ *   Orange 300 #E86434  primary button, step badges
+ *   Orange 500 #B03111  all text, headings and links
  */
 
 :root {
@@ -37,7 +37,7 @@
   --ifm-font-color-secondary: var(--pkc-text);
   --ifm-color-content: var(--pkc-text);
   --ifm-color-content-secondary: var(--pkc-text);
-  --ifm-heading-color: var(--pkc-orange-300);
+  --ifm-heading-color: var(--pkc-text);
   --ifm-link-color: var(--pkc-text);
   --ifm-link-hover-color: var(--pkc-orange-600);
   --ifm-toc-border-color: var(--pkc-line);
@@ -161,7 +161,7 @@
 
 .table-of-contents__link:hover,
 .table-of-contents__link--active {
-  color: var(--pkc-orange-300);
+  color: var(--pkc-text);
 }
 
 .table-of-contents__link--active {
