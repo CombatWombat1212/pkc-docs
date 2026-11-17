@@ -1,125 +1,173 @@
 /**
- * PKC Docs theme.
- * Standard Docusaurus (Infima) look with Pickleball Kelowna Club colours on top.
- * Colour values come from the PKC Framer colour styles:
- *   Blue 100 #ECF4FD · Blue 200 #B0D1F7 · Blue 300 #5281BD · Blue 400 #2B578B
- *   Blue 500 #163B69 · Blue 600 #0E2D53 · Orange 100 #FDECE3 · Orange 300 #E86434
- *   Orange 400 #C64423
+ * PKC Docs theme: one light theme matching the PKC website.
+ * Colours come from the PKC Framer colour styles:
+ *   Orange 100 #FDECE3  page background (same as the website)
+ *   Orange 200 #F7CDBE  soft fills (active sidebar item, secondary button)
+ *   Orange 300 #E86434  page titles, accent, primary button
+ *   Orange 400 #C64423  headings and links
+ *   Blue 400   #2B578B  body text (same as the website)
+ *   Blue 600   #0E2D53  video frame background
  */
 
 :root {
-  /* Brand tokens */
-  --pkc-blue-100: #ecf4fd;
-  --pkc-blue-200: #b0d1f7;
-  --pkc-blue-300: #5281bd;
-  --pkc-blue-400: #2b578b;
-  --pkc-blue-500: #163b69;
-  --pkc-blue-600: #0e2d53;
   --pkc-orange-100: #fdece3;
+  --pkc-orange-200: #f7cdbe;
   --pkc-orange-300: #e86434;
   --pkc-orange-400: #c64423;
+  --pkc-orange-500: #b03111;
+  --pkc-blue-400: #2b578b;
+  --pkc-blue-600: #0e2d53;
+  --pkc-line: rgba(198, 68, 35, 0.18);
+  --pkc-surface: #fef6f1;
 
-  /* Primary = Blue 400 */
-  --ifm-color-primary: #2b578b;
-  --ifm-color-primary-dark: #274e7d;
-  --ifm-color-primary-darker: #254a76;
-  --ifm-color-primary-darkest: #1e3d61;
-  --ifm-color-primary-light: #2f6099;
-  --ifm-color-primary-lighter: #3164a0;
-  --ifm-color-primary-lightest: #3871b5;
+  /* Primary = Orange 400 (links, active states) */
+  --ifm-color-primary: #c64423;
+  --ifm-color-primary-dark: #b33d20;
+  --ifm-color-primary-darker: #a9391e;
+  --ifm-color-primary-darkest: #8b2f18;
+  --ifm-color-primary-light: #da4c28;
+  --ifm-color-primary-lighter: #dc5532;
+  --ifm-color-primary-lightest: #e1704f;
 
-  /* Accent (used sparingly: step badges, tip callouts) */
-  --pkc-accent: var(--pkc-orange-300);
-  --pkc-accent-soft: var(--pkc-orange-100);
+  /* Surfaces and text */
+  --ifm-background-color: var(--pkc-orange-100);
+  --ifm-background-surface-color: var(--pkc-orange-100);
+  --ifm-navbar-background-color: var(--pkc-orange-100);
+  --ifm-font-color-base: var(--pkc-blue-400);
+  --ifm-heading-color: var(--pkc-orange-400);
+  --ifm-toc-border-color: var(--pkc-line);
+  --ifm-hr-background-color: var(--pkc-line);
+  --ifm-color-emphasis-300: var(--pkc-line);
+  --ifm-color-content-secondary: var(--pkc-blue-400);
 
   /* Typography */
   --ifm-font-family-base: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --ifm-heading-font-family: 'Paytone One', var(--ifm-font-family-base);
-  --ifm-heading-font-weight: 400; /* Paytone One only ships one weight */
-  --ifm-font-size-base: 100%;
+  --ifm-heading-font-weight: 400; /* Paytone One has one weight */
   --ifm-line-height-base: 1.7;
-
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-code-background: rgba(198, 68, 35, 0.08);
 
-  /* Sidebar active item */
-  --ifm-menu-color-background-active: var(--pkc-blue-100);
-  --ifm-navbar-shadow: none;
-}
+  /* Sidebar */
+  --ifm-menu-color: var(--pkc-blue-400);
+  --ifm-menu-color-active: var(--pkc-orange-400);
+  --ifm-menu-color-background-active: var(--pkc-orange-200);
+  --ifm-menu-color-background-hover: rgba(247, 205, 190, 0.55);
 
-[data-theme='dark'] {
-  /* Primary = Blue 200, readable on dark backgrounds */
-  --ifm-color-primary: #b0d1f7;
-  --ifm-color-primary-dark: #8fbdf3;
-  --ifm-color-primary-darker: #7fb3f1;
-  --ifm-color-primary-darkest: #4f97ec;
-  --ifm-color-primary-light: #d1e4fb;
-  --ifm-color-primary-lighter: #e1edfc;
-  --ifm-color-primary-lightest: #f7fafe;
-
-  /* Deep navy surfaces, based on Blue 600 */
-  --ifm-background-color: #0a1729;
-  --ifm-background-surface-color: #0e2038;
-  --ifm-navbar-background-color: #0e2038;
-  --ifm-menu-color-background-active: rgba(176, 209, 247, 0.1);
-
-  --pkc-accent-soft: rgba(232, 100, 52, 0.12);
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
-}
-
-/* ---------- Layout touches ---------- */
-
-:root {
+  /* Navbar */
   --ifm-navbar-height: 4rem;
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-link-color: var(--pkc-blue-400);
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
 }
+
+/* ---------- Navbar ---------- */
 
 .navbar {
-  border-bottom: 1px solid var(--ifm-toc-border-color);
+  border-bottom: 1px solid var(--pkc-line);
 }
 
 .navbar__logo {
   height: 2.75rem;
 }
 
+/* Pill buttons on the right, styled like the website's buttons */
+.navbar__item.pkc-btn {
+  margin-left: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease;
+}
+
+.navbar__item.pkc-btn--primary {
+  background: var(--pkc-orange-300);
+  color: #fff;
+}
+
+.navbar__item.pkc-btn--primary:hover {
+  background: var(--pkc-orange-400);
+  color: #fff;
+}
+
+.navbar__item.pkc-btn--secondary {
+  background: var(--pkc-orange-200);
+  color: var(--pkc-orange-400);
+}
+
+.navbar__item.pkc-btn--secondary:hover {
+  background: #f3bba7;
+  color: var(--pkc-orange-500);
+}
+
+/* No external-link arrow icons */
+.navbar svg[class*='iconExternalLink'],
+.menu svg[class*='iconExternalLink'] {
+  display: none;
+}
+
+/* ---------- Content ---------- */
+
 .markdown h1:first-child {
-  --ifm-h1-font-size: 2.5rem;
-  color: var(--ifm-color-primary);
+  --ifm-h1-font-size: 2.75rem;
+  color: var(--pkc-orange-300);
 }
 
 .markdown h2 {
   margin-top: 2.5rem;
 }
 
-/* Small uppercase eyebrow above a page title, e.g. <p class="pkc-eyebrow"> */
-.pkc-eyebrow {
-  font-size: 0.8rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--pkc-accent);
-  margin-bottom: 0.25rem;
+.breadcrumbs__link {
+  color: var(--pkc-blue-400);
 }
 
-/* ---------- Callouts (:::tip, :::note, ...) ---------- */
-/* Built-in admonitions, nudged towards the PKC palette. */
-
-.alert--success {
-  /* :::tip */
-  --ifm-alert-background-color: var(--pkc-accent-soft);
-  --ifm-alert-background-color-highlight: rgba(232, 100, 52, 0.15);
-  --ifm-alert-foreground-color: var(--ifm-font-color-base);
-  --ifm-alert-border-color: var(--pkc-accent);
+.breadcrumbs__item--active .breadcrumbs__link {
+  background: var(--pkc-orange-200);
+  color: var(--pkc-orange-400);
 }
 
-.alert--info {
-  /* :::info */
-  --ifm-alert-background-color: var(--pkc-blue-100);
-  --ifm-alert-background-color-highlight: rgba(43, 87, 139, 0.15);
-  --ifm-alert-foreground-color: var(--ifm-font-color-base);
-  --ifm-alert-border-color: var(--pkc-blue-400);
+.pagination-nav__link {
+  border-color: var(--pkc-line);
+  background: var(--pkc-surface);
 }
 
-[data-theme='dark'] .alert--info {
-  --ifm-alert-background-color: rgba(176, 209, 247, 0.08);
-  --ifm-alert-border-color: var(--pkc-blue-200);
+.pagination-nav__link:hover {
+  border-color: var(--pkc-orange-300);
+}
+
+.pagination-nav__label {
+  color: var(--pkc-orange-400);
+}
+
+.table-of-contents__link {
+  color: var(--pkc-blue-400);
+}
+
+.table-of-contents__link--active {
+  color: var(--pkc-orange-400);
+  font-weight: 700;
+}
+
+/* ---------- Callouts (:::tip, :::note, :::info, :::warning) ---------- */
+/* Same look for all of them: light surface, orange left border, no icons. */
+
+.theme-admonition {
+  --ifm-alert-background-color: var(--pkc-surface);
+  --ifm-alert-background-color-highlight: rgba(198, 68, 35, 0.1);
+  --ifm-alert-foreground-color: var(--pkc-blue-400);
+  --ifm-alert-border-color: var(--pkc-orange-300);
+  --ifm-alert-border-left-width: 4px;
+  border: 1px solid var(--pkc-line);
+  border-left: 4px solid var(--pkc-orange-300);
+  box-shadow: none;
+}
+
+.theme-admonition [class*='admonitionHeading'] {
+  color: var(--pkc-orange-400);
+}
+
+.theme-admonition [class*='admonitionIcon'] {
+  display: none;
 }

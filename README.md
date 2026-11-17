@@ -1,6 +1,6 @@
 # PKC Docs
 
-How-to guides for Pickleball Kelowna Club, built with [Docusaurus](https://docusaurus.io/).
+How-to guides for running the Pickleball Kelowna Club website, built with [Docusaurus](https://docusaurus.io/).
 
 ## Run it locally
 
@@ -13,12 +13,10 @@ npm start     # opens http://localhost:3000 and reloads as you edit
 
 ## Add a page with a video
 
-1. Create a file in the right section folder under `docs/`, for example `docs/memberships/renewing.mdx`.
-2. Paste this in and edit it:
+1. Create a file in `docs/`, for example `docs/renewing.mdx`:
 
    ```mdx
    ---
-   sidebar_position: 3
    title: Renewing your membership
    ---
 
@@ -42,7 +40,7 @@ npm start     # opens http://localhost:3000 and reloads as you edit
    :::
    ```
 
-3. Save. It shows up in the sidebar automatically, ordered by `sidebar_position`.
+2. Add `'renewing'` to the list in `sidebars.ts`, wherever you want it to appear. The sidebar is one flat list with no dropdowns.
 
 ### Video sources `<Video>` understands
 
@@ -55,16 +53,11 @@ Optional props: `caption="…"`, and `poster="/img/…"` for video files.
 
 ## Other building blocks
 
-- **Callouts:** `:::tip`, `:::note`, `:::info`, `:::warning`, `:::danger`
 - **Steps:** `<Steps>` with `<Step title="…">` inside
-- **Card links:** `<LinkCards>` with `<LinkCard to="/path" title="…">`
+- **Callouts:** `:::tip`, `:::note`, `:::warning` (add a title with `:::tip[My title]`)
 
 The components live in `src/components/` and are registered for every page in `src/theme/MDXComponents.tsx`, so pages don't need import lines.
 
-## Sections
-
-Each folder in `docs/` is a sidebar section. Its `_category_.json` sets the label, order and overview page. To add a section, add a folder with a `_category_.json`.
-
 ## Branding
 
-Colours, fonts and callout styling are in `src/css/custom.css`. They use the PKC Framer colour styles: Blue 400 is the primary colour, Blue 200 is used in dark mode, and Orange 300 is the accent. The logo and favicon are in `static/img/`.
+There's one light theme that matches the website: Orange 100 background, orange Paytone One headings, blue Plus Jakarta Sans body text. It all lives in `src/css/custom.css`. The logo and favicon are in `static/img/`. The two navbar buttons, "Visit website" and "Open in Framer", are set in `docusaurus.config.ts`.

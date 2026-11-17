@@ -65,30 +65,36 @@ const config: Config = {
       logo: {
         alt: 'Pickleball Kelowna Club',
         src: 'img/pkc-logo.svg',
-        srcDark: 'img/pkc-logo-dark.svg',
         height: 44,
       },
       items: [
         {
-          href: 'https://wandering-square-939841.framer.app', // TODO: swap for the live club URL
-          label: 'Club website',
+          href: 'https://wandering-square-939841.framer.app', // TODO: swap for the live club domain
+          label: 'Visit website',
           position: 'right',
+          className: 'pkc-btn pkc-btn--primary',
+        },
+        {
+          href: 'https://framer.com/projects/5QMZI7lsoiGeH4VT5MwL',
+          label: 'Open in Framer',
+          position: 'right',
+          className: 'pkc-btn pkc-btn--secondary',
         },
       ],
     },
     docs: {
       sidebar: {
         hideable: false,
-        autoCollapseCategories: false,
       },
     },
+    // One light theme only, no toggle.
     colorMode: {
       defaultMode: 'light',
-      respectPrefersColorScheme: true,
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
     },
     prism: {
       theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
     },
   } satisfies Preset.ThemeConfig,
 };
