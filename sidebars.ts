@@ -6,8 +6,6 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
  * To add a page: create docs/<topic>/my-page.mdx, then add '<topic>/my-page' to that topic's items.
  */
 
-// Test
-
 const sidebars: SidebarsConfig = {
   docsSidebar: [
     'getting-started',
