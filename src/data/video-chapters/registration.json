@@ -1,0 +1,16 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Update Registration",
+  "previewSrc": "/videos/update-registration-needs-edit.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "0:44", "title": "Finding the registration section" },
+    { "time": "1:19", "title": "Registration upcoming: date, alerts and links" },
+    { "time": "4:33", "title": "Opening registration" },
+    { "time": "6:31", "title": "Registration to be announced" },
+    { "time": "7:38", "title": "Adding join buttons to the pricing cards" },
+    { "time": "9:34", "title": "Footer and member capacity" }
+  ]
+}

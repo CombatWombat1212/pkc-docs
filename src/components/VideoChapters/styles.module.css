@@ -1,0 +1,135 @@
+.wrapper {
+  margin: 1.5rem 0 2rem;
+}
+
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--pkc-card-radius);
+  background: var(--pkc-orange-200);
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+.frame iframe,
+.frame video /* TEMPORARY local preview */ {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.1rem;
+}
+
+.chapters {
+  margin-top: 1.5rem;
+}
+
+.heading {
+  margin-bottom: 0.75rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+}
+
+.list li {
+  margin: 0;
+}
+
+
+.chapter {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 44px; /* comfortable tap target on phones */
+  padding: 0.55rem 0.75rem;
+  border: 0;
+  border-radius: var(--pkc-card-radius);
+  background: transparent;
+  color: var(--pkc-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.chapter:hover {
+  background: var(--pkc-orange-200);
+}
+
+.chapter:focus-visible {
+  outline: 2px solid var(--pkc-text);
+  outline-offset: 2px;
+}
+
+.active,
+.active:hover {
+  background: var(--pkc-orange-200);
+  font-weight: 700;
+}
+
+.time {
+  flex: none;
+  min-width: 3.25rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--pkc-orange-200);
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.active .time {
+  background: var(--pkc-text);
+  color: var(--pkc-orange-100);
+}
+
+.title {
+  line-height: 1.4;
+}
+
+/* Inline <Seek> link */
+.seek {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.seek:hover {
+  color: var(--ifm-link-hover-color);
+}
+
+.seek:focus-visible {
+  outline: 2px solid var(--pkc-text);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.seekTime {
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:30,000
+Hey, PKC. Today, I'm just going to do a really quick one, which is how to update the announcement banner. So what is the announcement banner? The announcement banner is this blue guy at the top of the screen here where it says new facility coming soon, learn more. So if this, you know, if it comes that this is like, it's time to change this, whether the facility is now launched or whether you just have something else that you would like to announce and have on the homepage here, then you can go ahead and do that. So I'm going to show you where that lives.
+
+2
+00:00:30,000 --> 00:01:00,000
+So if you come over here and you've logged into Framer and you're now sitting at the project screen, you can click into PKC as we always do. And then you're going to be able to edit it pretty much like any other piece of content. This one isn't done in the CMS. It's not anything special like that. You're pretty much going to be able to just click on it and edit it. So here we are on the homepage. And we're just going to start over on the top where it says new facility coming soon. Click on that. Come over to the side here and bring it out so that I can see a little bit better.
+
+3
+00:01:00,000 --> 00:01:29,960
+And then I'm going to ignore all of this. Once again, scroll down to where it says component announcement bar. And then I'm going to be able to see all of the different things that I can change. Now, you don't have to worry about any of these options here. Unless, of course, you want to hide the announcement bar, in which case you would just click on hidden, but you don't have to worry about that because, you know, ideally, you probably have something to announce or, you know, something to talk about. But here it is. It's as simple as this.
+
+4
+00:01:29,960 --> 00:01:52,960
+So right now the message is new facility coming soon. And then here we have the link and the text. So learn more is always a good option. I do recommend keeping the link up text to something short and sweet like learn more. And then just having the announcement here. So, so maybe a new membership.
+
+5
+00:01:53,960 --> 00:02:01,960
+Available membership capacity. New memberships available as well.
+
+6
+00:02:04,960 --> 00:02:20,960
+It's just for the sake of example anyways. So if I hit enter new memberships available, obviously you wouldn't do the exclamation marks. I'm just being silly. But if you go ahead and you change it, then you can see there you go. New memberships available. And then you just come over here, click publish and then click update.
+
+7
+00:02:20,960 --> 00:02:35,960
+So it's as simple as that. It's just like editing any other component or section. You pretty much just click on it and then you scroll down past all of the styling settings and then you find the things that you want to tweak and then you're able to just edit those right here. So I hope that helps.
+

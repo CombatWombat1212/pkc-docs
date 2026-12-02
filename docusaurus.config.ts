@@ -13,11 +13,14 @@ const config: Config = {
     v4: true,
   },
 
-  // TODO: set to the real docs domain before deploying
-  url: 'https://docs.example.com',
+  // Preview deploy on Vercel. TODO: set to the real docs domain at launch
+  url: 'https://pkc-docs.vercel.app',
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
+
+  // Preview deploy: keep search engines out until launch. Remove at launch.
+  noIndex: true,
 
   i18n: {
     defaultLocale: 'en',

@@ -1,0 +1,510 @@
+start	end	text
+0	30000	Hey, PKC. So if you're watching this one, you're probably watching from the future where you guys have some kind of major update to make. So what I'm going to be talking about today is how to update the locations on your website. So all of these updates are going to be split into a couple of different videos. There's going to be ones on updating your memberships and ones on updating the locations. And so today we're going to be talking strictly about how if you now have more than one location, this is how you would go about updating it.
+30000	57440	So we're going to start off by logging into Framer and going into the PKC section here. Okay, so to start off, we're basically just going to be covering any mention of the new facility coming soon or any mention of their only being one location. So to start off, let's just go from top to bottom. So we're on the homepage here. And we can see that right off the bat, we have to update the announcement bar.
+57440	83440	Now there is an entire video on how to update the announcement bar, but it's as simple as updating any other piece of content. You can just ignore all of these style settings and then scroll down. And then here you have some messaging that you can change as well as a new link. So my recommendation would just be to flip this into being like new facility, open now, you know, something like that. And then
+84160	92320	having like the messaging across the board just kind of switch from one that's anticipating a new location to one that's excited that we're opening a new location.
+92600	101520	So I would just say new facility open now, something to that effect, maybe even an exclamation mark, you know, it's an exciting time. I'm going to undo that.
+101920	111840	And then of course, that's still going to take you to the new facilities page, but we're going to update that as we go forward as well. So step number one is going to be updating the announcements block here.
+112640	141120	Then we're going to move down the hero section and take a look down here where we have the location listed as Parkinson rec center. We also have the seasonal details listed here. Now, the fact that like the indoor facility is still going or the outdoor facility, rather, is still going to be seasonal is important. But at the same time, since we don't want to clutter up this space too much, I would recommend just getting rid of the seasonal details for the time being.
+141360	162360	And then having another location that we can add here. So we would just go click add underneath info points. That's where we have the details for in the hero section. So once again, we're coming over to the right style side. We're ignoring all of this stuff. We're scrolling down to where it says hero primary and then component.
+162760	172360	And then we go down to info points, which is what these little guys are called over here. It says Parkinson Recreation Center and the example point that I've now added.
+172920	181120	And then we're just going to go click into the new point. You can add another one by clicking add. You can remove them with the little X. So I'm going to add another one.
+181520	189920	And then I am going to click on this button here to select a new icon. And then I'm going to type in, I believe it would be pin.
+190600	200120	And then with pin, we're able to select another location here. So we're just going to grab the location icon. Perfect. And then for the text.
+200120	229920	We can write the I'm forgetting the name of it. I believe it's. Oh, forgive me for forgetting the name off the top of my head. But I believe it was on like Peno Street or Peno Avenue. So I'll just say for the sake of example, 55 Peno Avenue. Right. And then that can be one. And then for the other one where it says Parkinson Recreation Center.
+230120	246000	I might also change that to be an address or maybe even say indoor play indoor play Parkinson Recreation Center. And then we can have outdoor play.
+247000	254000	There. So I might do something like this where you actually specify that one of them is indoor play and the other one is outdoor play.
+255000	265000	It looks a little bit busier than it did before. But I don't think it's too bad. And I think it still gets the message across. So I think having something like that is definitely important. So just writing.
+266000	279000	Yeah, you can either put like indoor facility at Parkinson Rec Center and the outdoor facility here, or you can just do two addresses or something like that. But I think this is probably the right way to go about it.
+279000	293000	And then if you want, you can just add in if you look at the Parkinson's Rec Center example, you can see that we've added in a Google Maps link for where to find Parkinson's Recreation Center. So I would just go ahead and do that as well.
+293000	305000	Just go to Google copy the link to the address, paste it in here, and then click on open link and new tab set to yes. And then once you're done, it should look something like this.
+305000	320000	That indoor play happens here and the outdoor play happens here. And you can even make it a little bit more simple by saying indoor and outdoor like that to just keep things a little bit, you know, more lean.
+321000	332000	Or if you wanted to, you could also remove the address entirely and just say outdoor play facility or just outdoor facility.
+332000	346000	And then you could have the other one say indoor facility. There's a few different ways that you could do it. I recommend like maybe just keeping it the way that we had it where it just said like indoor and then outdoor.
+346000	353000	I think that's probably the one that makes most sense is indoor Parkinson's Rec Center, outdoor 55, you know, whatever the address is.
+353000	361000	So that's how to update the hero. I'm going to go back out of that, put it back to where it was. There we go.
+361000	368000	And once you've made the changes that you want to make, just make sure that you come over here, you click publish and then update.
+368000	371000	And then the changes will be live on the website.
+371000	385000	So now that we've updated the main announcement bar as well as the hero, we're going to also just go ahead and scroll down.
+385000	392000	We're just going to scroll down all the way past the let's play.
+392000	401000	You might want to add something to this list. If you wanted to add like indoor play to this list, that that could possibly be something to do.
+401000	406000	But then of course, we just have to design another one of these images. You can reach out to us for that.
+406000	411000	So yeah, it might be a great idea actually to add to this list as well.
+411000	418000	So to do that, you would just click in here and then you would just come over to the cards. You would add a new card.
+418000	426000	And then you would fill out all of the details. So say, for example, this is my new card and I wanted to call it indoor play.
+426000	436000	And then I would just pick the standard orange color here and then I bring it all the way up to the top.
+436000	443000	Orange color is a little bit off. I believe it was this one. This this component in particular is a little bit more complicated.
+443000	452000	It's a little bit more designed. So I would recommend reaching out to us to help with editing this one so that we can give you a new graphic and make sure everything lines up correctly.
+452000	458000	But you do technically have the control to edit yourself. So just to know that this is another point where you might need a new graphic here.
+458000	462000	And I do recommend adding, you know, a point for like outdoor and indoor play.
+462000	472000	So maybe you could reach out to us and we could talk about how to reframe this section and include both of those points here so that you can advertise that you have a new facility available by saying this is what you get out of it.
+472000	478000	You get indoor play and now there's outdoor player, your round activities. So possibly this section could use a nice little tone switch.
+478000	483000	So you can definitely reach out to us for that.
+483000	488000	I'm going to keep on scrolling here. Nothing, nothing, nothing.
+488000	495000	Of course, if this were to change, then you can go ahead and change that but to my knowledge public courts would still be available.
+495000	498000	Maybe the messaging around it needs to change though.
+498000	505000	Now the next thing that we're going to land on here is the call to action. Right now it says new expansion coming soon.
+505000	516000	So you would just want to change that to new expansion open now. I can show you what that looks like new or even just new facility open now.
+516000	527000	And obviously you guys have more than one, you know, upcoming expansion. It's the new facility and it's also the expansion to the current outdoor courts.
+527000	535000	And so if you're updating these one at a time, then I would just recommend saying like, for example, the outdoor courts are now open open.
+535000	556000	So you would say something like new expansion or new outdoor courts available.
+556000	560000	You know, something like that that speaks to the upgrade that has happened.
+560000	570000	And then if later down the road, you're announcing the new facility, then you would instead change it to like new facility open now.
+570000	576000	Something like that, something that's very actionable. And again, you can reach out to us for help with this copy if you need to.
+576000	583000	But this is something where depending on the announcement you're making, you're just going to want a short punchy headline that speaks to what is happening.
+583000	590000	So if the outdoor court expansion happens first, then you would come down here and you would speak to that.
+590000	595000	And if the new facility opens first, then you would come down here and you would speak to that instead.
+595000	604000	So I'm going to go ahead and undo that.
+604000	607000	Maybe it's easier if I go here.
+607000	613000	There we go. And I'm just hitting Control Z. Okay, perfect.
+613000	618000	The other thing you are going to want to do in this section is you're going to want to change the link.
+618000	626000	So if ever you're announcing something else, for example, right now it just says learn more and it takes you to the new expansion page.
+626000	634000	But if you ever want to change what that is redirecting to, then you would just come over here with the button link and you would select new facilities.
+634000	645000	So say, for example, you're announcing specifically the outdoor expansion, then you might click on here and select the expansion or the new facility, depending on which one is being announced.
+645000	651000	So if it was the expansion, you would click there and then that way the link would anchor you straight to that part of the page.
+651000	658000	Now with that being said right now for the time being, you're probably going to keep pointing people towards the new facility page.
+658000	662000	But if that ever changes and we add a new page, then that could be changed in the future.
+662000	683000	The other thing is that this is a really big deal, you know, like if it's new outdoor courts available available now, you know, if say, for example, you're making a statement like that with new outdoor courts being available, I would even move it up a little bit.
+683000	691000	And the way that you would move it up is you would come over here to where it says layers click on that and you can see that I've selected the banner.
+691000	698000	So I'm going to take the banner and I'm going to drag it all the way up to maybe about here.
+698000	705000	And then it had you can see that every section is a section and then a gap and then a section and then a gap.
+705000	710000	And so I just need to take the cap that went along with it, move it up there.
+710000	717000	And there you go, just bring it a little bit higher on the page so that you can announce that, you know, exciting new change sooner.
+717000	722000	And then we can kind of reframe the rest of it. Feel free to reach out to us for this kind of styling change.
+722000	733000	I don't recommend doing this like willy nilly, but definitely like come ask us if you want these kinds of changes made because I think it could make a big difference in making these kinds of announcements.
+733000	737000	And then, you know, because if it were me, I might like rearrange a couple of things.
+737000	746000	I might like do this instead, you know, have it be like separate those little icons because they're kind of busy, but again, these are all design decisions.
+746000	753000	So all that is to say, if you want to reach out to us to rearrange the page and make the announcement even louder, then you can absolutely do that.
+753000	759000	If not, then the tools are in your control to do it yourself as well, but I would recommend having some design input on that.
+759000	762000	So I'm just going to back out of everything.
+762000	767000	Biggest thing with having the design input is just making sure that all of the flow of the page still makes good sense.
+767000	780000	And, you know, you're still, you're still following all good design practices and making sure the page isn't too cluttered or anything like that.
+780000	788000	Just going to keep undoing here everything that I did.
+788000	794000	For some reason, I didn't move back these sections, so I just got to go ahead and do that myself.
+794000	796000	Yeah, looks right. Okay.
+796000	804000	So now that we have the new expansion coming soon, updated, possibly moved, changed the copy, changed the heading, that sort of thing.
+804000	805000	Maybe you've changed the button.
+805000	812000	We're just going to keep on going down the main homepage.
+812000	818000	And then the other thing that you're going to have to change is the location, because now it's very possible that you might now have two locations.
+818000	827000	So the way that this one works is you're going to go ahead and come over here to the Layers tab and go all the way down to where it says Feature Location.
+827000	835000	And then with this one selected by clicking on it or by clicking Feature Location over here, you're actually going to come over to the right side here,
+835000	838000	and then you're going to see where it says Styles Visible.
+838000	840000	You're actually going to turn it off by saying no.
+840000	842000	And then the section is going to disappear.
+842000	847000	And then you're going to come back over here and you're going to see one that says Feature Two Locations.
+847000	849000	And you're going to click on that.
+849000	851000	You're going to come right back over here where it says Visible.
+851000	853000	And you're going to click Yes.
+853000	858000	And now you have this section here that is built to house more than one location.
+858000	864000	And so once you have that, you can click on it and then just fill out all of the necessary details.
+865000	867000	The headings should all be correct already.
+867000	870000	It's going to say the outdoor play and the indoor play.
+870000	872000	You can switch those around if you want.
+872000	876000	All you would have to do is mention that, you know,
+876000	884000	change the title here to say indoor play and then just change the map here to point to the right location.
+884000	887000	And then change all of these details accordingly.
+887000	891000	And I think by the time you watch this, I'm actually going to switch them around.
+891000	896000	So let me just go ahead and do that because by default, if you guys are announcing a new location,
+896000	898000	the indoor one should be first.
+898000	900000	So I'm just going to do that now.
+900000	901000	Okay.
+901000	902000	So sorry.
+902000	903000	I hit it once more.
+903000	904000	But there we go.
+904000	907000	So that I didn't change anything.
+907000	911000	I just made it so that when you guys first look at it, you'll see that indoor play is first because,
+911000	916000	of course, you would want the new facility to be the one that's mentioned first because it's brand new.
+916000	919000	So yeah, you now have a section here that works with two different locations.
+919000	922000	And all you have to do is just go through and fill out all the details.
+922000	926000	You can see if you come over here to the style section, you scroll down.
+926000	929000	Then you're going to see everything that you would normally expect to see.
+929000	935000	So the little eyebrow text up here and the heading here where it says indoor play.
+935000	940000	And then here you can see that there's a couple of points where it says Parkinson rec center.
+940000	941000	There's the address.
+941000	944000	Of course, you would change this to be the new one.
+944000	949000	And then where it says active year round, that would be correct for the indoor facility, I assume.
+949000	952000	But it would be incorrect for the other ones.
+952000	958000	You just have to update that and then just change all of the hours to match your actual facilities.
+958000	966000	And then you just scroll down and it's a little bit weird, but basically it's just the same variables and the same fields to fill out a second time.
+966000	971000	So you can see that here is once again the heading heading to so outdoor play.
+971000	972000	There it is.
+972000	974000	And then the map for number two.
+974000	978000	And then the points for number two, which exists right there and there.
+978000	982000	And then the hours all for the second one as well.
+982000	987000	And then once that's done, it'll be good to go and you'll have two locations on the homepage.
+987000	993000	So for the time being, I am just going to go back up to once again visible and click no.
+993000	998000	And then come over here to feature location and click visible.
+998000	999000	Yes, bring that back.
+999000	1003000	So all that is to say that you're going to have to update that location.
+1003000	1013000	Next, I'm going to go ahead and move on to a big topic, which is the new facilities page, which of course is going to have lots of different changes.
+1013000	1018000	That mostly refer to like the tone and the framing of everything.
+1018000	1021000	So first of all, it's going to be the hero section.
+1021000	1023000	We're going to want this to be instead of coming soon.
+1023000	1026000	Of course, open now, something like that.
+1026000	1031000	So new facility, new facility, open now.
+1031000	1036000	Or even new expansion available now or that kind of thing.
+1036000	1040000	Just going to go back.
+1040000	1041000	Change that.
+1041000	1042000	So that one's going to be up to you.
+1042000	1046000	But again, it's just something that relates to like, hey, it's not upcoming.
+1046000	1048000	It's ready.
+1048000	1052000	And then in the description here, you're going to want to change that text as well.
+1052000	1056000	Saying something about how, you know, the expansion is ready.
+1056000	1057000	Come check it out.
+1057000	1059000	Something that's very inviting.
+1059000	1063000	Again, you can reach out to us if you need like marketing tips on what kind of language to use.
+1063000	1066000	But yeah, you're just going to want to update the hero.
+1066000	1074000	And then in addition to that, if the time comes that you have an image to show here of hopefully the new facility, then you just come over here to where it says layout.
+1074000	1081000	When you click on the hero, you scroll down, you come here where it says hero secondary layout and then go from no image to image.
+1081000	1091000	And then you can add a picture here using the little image button right there to kind of show whatever the image might be of the new facility once you have some media.
+1091000	1093000	So I'm going to go back to no image.
+1093000	1094000	So there you go.
+1094000	1096000	You would start by updating the hero section.
+1096000	1097000	All right.
+1097000	1100000	And then moving down the page, we're just going to keep updating everything.
+1100000	1104000	So right now, I'm just going to keep assuming that you are updating it for both locations.
+1104000	1109000	And then once I'm done here, I'll talk about what you can do if only one of those developments is ready first.
+1109000	1114000	So for example, the outdoor facility once that is ready to go.
+1114000	1120000	Or if the expansion to the indoor facility is ready first, I'm forgetting what the timeline is off the top of my head.
+1120000	1123000	But right now, I'm going to be talking about when both of them are ready.
+1123000	1127000	And then after that, I will talk about when only one of them is ready.
+1127000	1143000	So to start off, or to keep going here basically on the what's to come section, you're going to want to update the title here and maybe call it something more general like announcements.
+1143000	1147000	Maybe there we go.
+1148000	1150000	Yeah, I would just call it announcements.
+1150000	1160000	And then I would say that if this were to say like new facility open now, then one of them could be instead of building a new indoor facility.
+1160000	1165000	You could click over here and then open up the item here.
+1165000	1172000	And then where it says building a new indoor facility, you would of course put indoor facility open now.
+1173000	1175000	Or maybe not an explanation.
+1175000	1180000	But the idea here is that this section would become a little bit more general.
+1180000	1195000	So instead of saying what's to come, it would instead say something like announcements or new expansions, something like that.
+1195000	1198000	Maybe new expansions would be even better.
+1198000	1204000	And then for the indoor facility, we would just say indoor facility open now.
+1204000	1214000	And then for the expanding our current facility, we would say new outdoor courts available.
+1214000	1224000	Something like that where we would change the language and we would change what's being talked about in the body text here to kind of reframe it around not what is upcoming, but what has happened.
+1224000	1229000	And I'm just going to back out of that.
+1229000	1232000	So there you go. You would change this to be a little bit more general.
+1232000	1237000	You would have the heading say something more instead of like what's to come.
+1237000	1241000	It could be, you know, rather, it should be okay.
+1241000	1245000	So if there is one new expansion coming.
+1245000	1251000	And you have multiple.
+1251000	1254000	Sorry, just losing my words here for a moment.
+1254000	1258000	Okay, so now we're going to start off with the new facilities page.
+1258000	1261000	This one is going to be a much bigger change.
+1261000	1266000	And I'm going to go through it like piece by piece to kind of break down what's going to be needed.
+1266000	1272000	And I'm going to cover all of the options for if only one of these developments is ready.
+1272000	1275000	And then if two of them are ready.
+1275000	1281000	So for example, the indoor facility is going to come after the expansions to the outdoor facility.
+1281000	1285000	So you're going to have to update this at one point when only one of them is ready.
+1285000	1289000	And then later on, you're going to have to update it for when both of them are ready.
+1289000	1295000	And so I'm going to go through this with the perspective that one of them is ready to announce.
+1295000	1302000	And then afterwards, I'm going to show you what it's like if two of them were to be announced.
+1302000	1305000	So the first thing that I would change is in the hero section.
+1305000	1308000	I would rename this page entirely.
+1308000	1321000	And instead of calling it new facilities, I would actually call it new expansions.
+1321000	1337000	Or rather like new, rather than new expansions, I would just say new facility, new facility, open now, exclamation mark.
+1337000	1343000	And then in the body text here in the paragraph, I would talk about how one of them is ready.
+1343000	1345000	And another one is still coming soon.
+1345000	1351000	So you might not need that exclamation mark. I keep putting them in there.
+1351000	1356000	And then if you have an image of that new facility or of the new courts, then I would just go over here to layout.
+1356000	1358000	And I would go from no image to image.
+1358000	1366000	And of course, you can now upload an image of either the indoor courts or the outdoor, either the indoor facility or the outdoor courts.
+1366000	1368000	And just kind of show it off here.
+1368000	1372000	So yeah, ideally, we will be adding an image to the section.
+1372000	1376000	And then I'm just going to move on from there.
+1376000	1381000	Okay. And then after we have that done, I'm actually going to make the changes live here.
+1381000	1393000	So if it's a new facility that we're announcing, then we're just going to say new facility, open now.
+1393000	1399000	Okay. And then we're going to change the body text here to again, just say that like one of them is ready.
+1399000	1411000	And then instead of the section saying what's to come, the section would say something more like.
+1411000	1415000	Okay. So now we're taking a look at the new facilities page.
+1415000	1418000	I've created a copy of it here. So don't worry about that.
+1418000	1424000	But I'm basically just going to be editing it with you live so that I can show you what kind of changes we need to make.
+1424000	1431000	So first of all, I'm going to talk about what the page should look like if you're announcing only one of these new developments.
+1431000	1436000	And then afterwards, I'm going to show you what it would look like if you're announcing two of these new developments.
+1436000	1443000	Because of course the outdoor facilities are going to be ready before the new launch of the indoor facility.
+1443000	1449000	So we're going to start by switching this around to announce one of them and have the other be coming soon.
+1449000	1454000	And then we're going to look at what it would look like if both of them are ready at the same time.
+1454000	1460000	So there's going to be multiple stages because of course you guys are going to have to launch more than one.
+1460000	1463000	Like in sort of stages because they're ready at different times.
+1463000	1466000	So to start off, we're going to look at the hero section here.
+1466000	1469000	Again, this is going to be if one of these expansions is ready.
+1469000	1473000	So say, for example, it is the new outdoor courts available.
+1474000	1481000	So we're going to come over here and we're going to click on the hero section and scroll down on the style section until we get to hero secondary.
+1481000	1491000	Now, if you have images of the new courts, then I would encourage you to select from no image to image underneath the layout settings and then add a picture in of what the courts look like.
+1491000	1501000	Then under the title, instead of new facility coming soon, it could be new facilities available now.
+1501000	1506000	So new facilities available now or new facilities open now, something like that.
+1506000	1515000	And then in the body text, I want you to mention that there is a new expansion being announced like we have new outdoor courts available.
+1515000	1521000	And there's something even more exciting to come, which is a new facility of our own coming very soon.
+1521000	1523000	So you kind of want to talk about both right now.
+1523000	1529000	Right now, it says we're undergoing two massive expansions in our offerings for both indoor and outdoor play.
+1529000	1539000	Instead, it would say something more to the effect of we're happy to announce our new outdoor courts and in the future, there's still a new facility to come.
+1539000	1542000	Something like that where we're kind of hitting on both of them still.
+1542000	1547000	And we're excited about the new chapter of the organization. That sort of thing is still a great message.
+1547000	1551000	We're going to scroll down from here and we're going to see the what's to come section.
+1551000	1560000	Now, this is how it looked before when you guys didn't have any of these expansions ready yet, but now you have one ready.
+1560000	1568000	So we're going to go ahead and we're going to change this from what's to come to announcements.
+1568000	1575000	And then under the article list, we're going to click on the first one and we're going to see that it says building a new indoor facility.
+1575000	1579000	Now, my assumption is that the outdoor facility is going to be ready first.
+1579000	1585000	So we're actually going to click on this and we're going to drag and drop it down below so that it now becomes second.
+1585000	1588000	And then the expanding our outdoor facility is first.
+1588000	1599000	And then we're going to click on that one and we're going to update it to new outdoor courts available now.
+1600000	1603000	And then we're going to have that be right there.
+1603000	1609000	And then we're going to update the body text here to say new outdoor courts available now, blah, blah, blah.
+1609000	1614000	You know, the specifics of what it will offer, for example, right now it says 24 new pickable courts.
+1614000	1618000	If that's still the case, then, you know, please keep that, you know, factual.
+1618000	1625000	And then I would update this picture as well to actually include a photo of those courts, as well as this one.
+1625000	1630000	So if you have a new picture of the facility and construction or if it's ready or that kind of thing.
+1630000	1633000	So this section is now going to be announcements.
+1633000	1638000	Now we're going to move on from there and we're going to say benefits for members and visitors.
+1638000	1640000	Now this one, we're going to go through a pretty big change.
+1640000	1642000	So let me walk through what I mean.
+1642000	1645000	We're going to split up the page a little bit more than we had before.
+1645000	1653000	So first of all, what we're going to do is we're going to take this and we're going to move it up.
+1653000	1657000	We're going to take this and we're going to move it to here.
+1657000	1662000	And I'm going to click over to my layers and I did that by just clicking and dragging it.
+1662000	1665000	Now you can see that there's these section gaps here.
+1665000	1668000	So I'm going to every section you might have noticed this in other videos.
+1668000	1673000	Each one of them has the section and then a gap and then a section and then a gap.
+1673000	1678000	So I just need to take the gap that goes with it, put one there.
+1679000	1681000	And then we need to just add in another gap.
+1681000	1689000	So I'm going to copy it with control C, come over here and click control V.
+1689000	1696000	It's moved me around a little bit. Sorry.
+1696000	1697000	There we go.
+1697000	1699000	So it's there, but it's not showing up.
+1699000	1706000	So I just have to come over here to where it says section gap and go over to spacing and then select 200 to give it a little bit more space.
+1706000	1709000	And then I'm going to shrink this one down as well.
+1709000	1710000	So there you go.
+1710000	1714000	Now we've like sort of changed the flow of the page where it says announcements.
+1714000	1720000	And then we have building a new indoor facility and then one for expanding our outdoor facility.
+1720000	1725000	Now what I'm going to do is I actually meant to put the outdoor facility first.
+1725000	1727000	So I'm going to switch those around.
+1727000	1729000	So I'm going to click and drag it up.
+1729000	1735000	Bring that one in and then bring this one down.
+1735000	1736000	So there you go.
+1736000	1744000	Now the outdoor facility is first and the indoor facility comes after.
+1744000	1747000	Okay. So now what we're going to do is we're going to talk about the new facilities page.
+1747000	1749000	Now this one's going to have a lot of changes to make.
+1749000	1753000	And I'm going to talk about it in a couple of different stages.
+1753000	1754000	Right?
+1754000	1758000	Because you guys aren't going to be your.
+1758000	1768000	Okay.
+1768000	1772000	Okay. So now we're going to take a look at the new facilities page.
+1772000	1779000	Now the new facilities page has a couple of different like.
+1779000	1784000	Okay. How do I want to say this?
+1784000	1787000	Okay. So now we're going to be taking a look at the new facilities page.
+1787000	1793000	And the new facilities page is of course entirely based around your locations.
+1793000	1801000	So we need to make sure that it's ready to be easily updated and that it has like basically two different versions.
+1801000	1802000	Okay.
+1802000	1810000	I need to like walk in.
+1810000	1814000	Okay. So now we're going to be looking.
+1814000	1819000	Okay. So now we're going to be looking at the new facilities coming soon page.
+1819000	1827000	This one is unique because it's obviously totally dependent on the number of locations you have and the announcements you're making.
+1827000	1829000	Like that's the whole point behind the page.
+1829000	1831000	Like this is the page where it's being talked about.
+1831000	1835000	And so we need to be prepared to have some different versions of it.
+1835000	1839000	So I've done so and there's actually a couple of versions of it that you can use.
+1839000	1842000	So to start off with, I'm going to just take a look at the main page here.
+1842000	1844000	And I'm going to show you what it's all about.
+1844000	1851000	And then I'm going to be showing you the version for when one of the new facilities is ready to be announced.
+1851000	1855000	And then when the other of the two is ready to be announced.
+1855000	1858000	So once you have one announcement or two announcements.
+1858000	1864000	So my assumption here is that the outdoor facilities are going to be ready before the indoor facility.
+1864000	1867000	I believe that's true, but if not, you can always edit the content.
+1867000	1869000	So I'm going to start off.
+1869000	1872000	This is exactly what your new facilities page looks like.
+1872000	1878000	So we're just going to scroll down here and we're going to see obviously what's to come building a new indoor facility, expanding our outdoor facility.
+1878000	1883000	Right now all of the framing is based around the fact that this hasn't happened yet.
+1883000	1888000	And we need to change it for the time when it has happened.
+1888000	1894000	So what we get what we have here is if you come over to the pages tab, you're going to see new facilities.
+1894000	1901000	And then you're going to see these draft pages here that say new facility announcement one and new facility announcement two.
+1901000	1904000	So we're going to take a look at the first one.
+1904000	1905000	Number one.
+1905000	1910000	Now this is the page that you are going to use once the outdoor facilities are ready.
+1910000	1918000	Or once the first of those two is ready in case that it's not true that the outdoor one is ready first.
+1918000	1926000	So once either the outdoor facilities or the new indoor facility is ready, this is the layout that you're going to use.
+1926000	1931000	So you come over here to the new facilities dash announcement one once you're ready to make that change.
+1931000	1934000	Now the whole page has been laid out for you as already.
+1934000	1938000	However, there is going to be some copy changes that you need to make.
+1938000	1940000	I've pretty much only changed the titles.
+1940000	1945000	And so the body text is still going to need your input and some final details.
+1945000	1951000	So I'm going to click on the hero section here and I'm going to bring out the side panel as I've been doing.
+1951000	1956000	And then I'm going to scroll past all of the all of the style settings here until I get to the content.
+1956000	1959000	So first up, you can see that I've added an image.
+1959000	1967000	It's going to be really ideal to take a picture of either the new development or the new courts and just kind of show exactly what it is.
+1967000	1971000	We want to be very visual here because the picture is going to tell a thousand words.
+1971000	1974000	So ideally we want to launch when an image is ready.
+1974000	1977000	And then we're going to say here new facilities open now.
+1977000	1981000	And then underneath that we're going to have this body text right now.
+1981000	1986000	It says we're undergoing two massive expansions in our in both our outdoor and indoor play.
+1986000	1991000	So what you want to do is you want to update this paragraph to say,
+1991000	1994000	this is what's new and this is what's still upcoming.
+1994000	1999000	We're very excited because right now it's these are the two things that are coming.
+1999000	2000000	We're very excited.
+2000000	2007000	But now you want to talk about how the outdoor facilities are open now and we've added 24 new courts.
+2007000	2013000	And still to come is going to be a brand new indoor facility that we're going to be using as well.
+2013000	2016000	And we're excited for both of them.
+2016000	2021000	So you want to update this text to mention both and just keep mentioning how excited you are.
+2021000	2024000	We're going to scroll down.
+2024000	2027000	And then here we can see that this has been reframed to announcements.
+2027000	2035000	And we can see that new outdoor coat new outdoor courts open now is the title of the first block here.
+2035000	2038000	And then new indoor facility coming soon is here.
+2038000	2043000	And you can see with the language of announcements and this one saying open now.
+2043000	2044000	This one saying coming soon.
+2044000	2050000	We've kind of bent the page and made it more flexible and made it kind of work with the new narrative,
+2050000	2053000	which is one's ready, one is not ready.
+2053000	2056000	And we still need to be able to talk about both of them in one place.
+2056000	2060000	So the new courts open now is going to be on the left side.
+2060000	2064000	I suggest that you first update this image to reflect that there's new courts.
+2064000	2069000	And then also once the time comes that you can update this one, update it as well.
+2069000	2072000	But of course, if it's not ready yet, then don't include anything.
+2072000	2074000	You can just keep it as is.
+2074000	2076000	So the new courts open now.
+2076000	2079000	You're going to want to keep these as is pretty much unless you feel like changing them.
+2079000	2082000	But I strongly recommend keeping them as is.
+2082000	2087000	Or if you do want to change them, just make sure that you change these headings as well,
+2087000	2090000	because I've made the match very intentionally these things match.
+2090000	2096000	So now you're just going to want to update the body text to reflect what you want to say.
+2096000	2099000	So it says our current home is expanding Parkinson's recreation center.
+2099000	2103000	Of course, now that would be our home has expanded.
+2103000	2108000	Or, you know, our facilities have expanded something like that.
+2108000	2110000	And we're just going to scroll down here.
+2110000	2115000	We're going to scroll down so where we are now looking at the new indoor courts open now.
+2115000	2124000	So this one is really important because it basically is just going to have a bit of a different structure to it than it did before.
+2124000	2127000	You can see if you zoom out and you look at the rest of the page,
+2127000	2132000	I've kind of broken up how things are, how this page works compared to the original.
+2132000	2137000	You see the original had these ones, I'm looking at the original now,
+2137000	2139000	and had these all kind of together like this.
+2139000	2143000	And now, if you look at this one, you can see that it's different.
+2143000	2149000	And the reason for that is that we now have the room to explain the new outdoor courts open now.
+2149000	2153000	Talk about what the changes are and what that means for the new members.
+2153000	2158000	You know, just updating this copy as needed, but it should be pretty much the same information,
+2158000	2162000	but a different tone or, you know, new information if you have it.
+2162000	2166000	And then just going down here and talking about what the benefits are for the members and visitors.
+2166000	2168000	So this is really important.
+2168000	2173000	You basically don't want this to talk about the indoor courts.
+2173000	2177000	So I'm even going to remove that point about the indoor courts,
+2177000	2180000	remove the point about dedicated facilities,
+2180000	2184000	and remove the point about your round operation.
+2184000	2193000	So this is actually going to be just dedicated towards the new outdoor courts.
+2193000	2197000	These are the benefits specifically for the outdoor courts.
+2197000	2203000	So what I'm going to do here is I'm going to say benefits for.
+2203000	2207000	So what I've done here is I've made it say new outdoor courts in the eyebrow,
+2207000	2209000	and then benefits for members.
+2209000	2213000	So what we're talking about is specifically the outdoor courts,
+2213000	2216000	specifically what is open now.
+2216000	2219000	So we say benefits for members and then we're talking about what that means.
+2219000	2226000	So new programming, you know, maybe this one could be the exact number of outdoor courts.
+2226000	2231000	So I'll just put 24 outdoor courts, something like that.
+2231000	2236000	And then what that means and, you know, how their experience will change because of it.
+2236000	2238000	And just talk about the new upgrades.
+2238000	2242000	And then after that is where we're going to talk about the new indoor facility coming soon,
+2242000	2245000	because there's still room to discuss the new,
+2245000	2248000	the new facilities coming soon.
+2248000	2254000	But we just need to space it a little bit further down.
+2254000	2256000	So now here we go.
+2256000	2262000	I'm just going to be looking at the.
+2262000	2265000	Okay, so now from the benefits for members,
+2265000	2269000	I'm just going to scroll down and I'm going to look at the new indoor facilities coming soon.
+2269000	2273000	So once again, this is clearly labeled as coming soon.
+2273000	2276000	And we're just going to say that it's, you know,
+2276000	2279000	relating specifically to the indoor facility.
+2279000	2283000	So just make sure that you kind of keep this same general message in the heading text.
+2283000	2286000	And then we can just go ahead and probably keep this copy pretty much the same,
+2286000	2288000	unless you have new information to add.
+2288000	2292000	And then as we always did, we can have some frequently asked questions at the bottom.
+2293000	2297000	And now if you are wanting to have like,
+2297000	2302000	if you guys are opening up your facility to have new membership capacity,
+2302000	2305000	and you want to now be more inviting to new members,
+2305000	2308000	then we'll have to update the footer as well.
+2308000	2313000	But there's going to be a dedicated video just on how to do that that you can find in the guide.
+2313000	2315000	So that pretty much covers the page.
+2315000	2321000	If you have one announcement to make and one that is still upcoming.
+2321000	2326000	The last step here that you're going to need to know is with the new facilities announcements,
+2326000	2329000	you're then going to come over here to where it says new facility.
+2329000	2332000	And you're going to right click on that in the pages tab.
+2332000	2335000	And then you're going to say replace this page with.
+2335000	2337000	And then you're going to click on that.
+2337000	2341000	And you're going to say replace this page with new facility announcements one.
+2341000	2344000	And then you're going to click on replace.
+2344000	2346000	Now, once you go ahead and do that,
+2346000	2349000	it's actually going to switch all of the content around.
+2349000	2354000	And it's going to fully replace the page with the existing one.
+2354000	2357000	Or with rather the announcement one version.
+2357000	2359000	And so that's how you would go about it.
+2359000	2363000	And then you would just do that and then update all the content if you haven't already.
+2363000	2365000	And then come over here and click on publish.
+2365000	2367000	I'm just going to undo that for the time being.
+2367000	2374000	And I'm going to keep on moving and explain to you the version for when there is two announcements to make.
+2374000	2379000	So I'm going to come over here.
+2379000	2383000	This is what the page will look like if all of the new facilities are open.
+2383000	2387000	So once again, you're going to have an image ideally of the new indoor facility.
+2387000	2391000	And then you're also going to change the title here to new facilities open now.
+2391000	2395000	And then you're going to scroll down and this section is now called what's new.
+2395000	2399000	The new indoor facility open now and new outdoor courts open now.
+2399000	2401000	And you're going to just have those be super clear.
+2401000	2409000	You can even just say, you know, at a certain point you could probably even remove open now from both of them.
+2409000	2414000	So I might even recommend doing that like new indoor facility.
+2414000	2419000	And then new open courts could probably just be like that because we put open now in the title.
+2419000	2421000	So we probably don't have to do it too much.
+2421000	2424000	But new indoor facility and new outdoor courts.
+2424000	2427000	And then just update the body text here as necessary.
+2427000	2430000	And just make sure that you mentioned the location specifically.
+2430000	2436000	You added a little tag here just to remind you to do so when it comes down to editing the body text here.
+2436000	2438000	But it's really important that you be specific.
+2438000	2440000	And you say that new indoor facility.
+2440000	2447000	And then you start off with the name or the address or just make sure that it's included very prominently so that people understand that it's two separate locations.
+2447000	2453000	Like for the new outdoor courts, you can specifically reference Parkinson's recreation center like we've already been doing.
+2453000	2457000	And then for the new outdoor courts, you can mention the actual address.
+2457000	2470000	And then scrolling down, I just want you to pick three very fun images that kind of work in this little in this little view here that kind of show people what's going on with the new indoor facility and possibly one of the outdoor courts as well.
+2470000	2474000	So I think two pictures of indoor and one picture of the outdoor.
+2474000	2481000	And you can of course just come over here towards this content photos and just add in those photos by clicking on these options and then clicking choose image.
+2481000	2485000	So we just want to be very visual here and give people a window into the new facilities.
+2485000	2487000	Benefits for members and visitors.
+2487000	2492000	You guys are probably going to have some new information now about what this means for the members and the visitors.
+2492000	2498000	So just go ahead and you know scratch out the necessary ones and replace it with the important data.
+2498000	2509000	And otherwise keep the important ones and you know be as specific as possible and strictly just you know talked about like what is an actual benefit that somebody gets out of this.
+2509000	2516000	So for example like dedicated facilities new outdoor courts like what do I get you know I get new outdoor courts awesome.
+2516000	2519000	So just being like really succinct really concise.
+2519000	2529000	And then scrolling down we're just going to break it down as we already have been doing just to give people a bit of a you know some announcements or some more information about the actual developments.
+2529000	2537000	So where it says new indoor facility open now we're just going to be talking about it as we already did and just make sure you update this copy as you feel you need to.
+2537000	2542000	But I still think it's good and important to keep because it still kind of talks about how it's a big deal for you guys.
+2542000	2551000	And I think it's like adds a nice like homie feel to it and it also elaborates on the project and gives people a little bit of a window into the business itself.
+2551000	2560000	And you know the progress that it took to get here why it's a big deal the fact that it's unlocking your long play in just a light that's very conversational and nice.
+2560000	2566000	And I also just want you to once again mention the exact location in the body text underneath the headings.
+2566000	2571000	Then I'm going to scroll down here and also just say new outdoor courts open now.
+2571000	2577000	And then we're also just going to mention the location right inside of the body text there once more.
+2577000	2583000	And then once again I've actually changed this banner here to now say become a member today.
+2583000	2592000	This is an assumption that I've made where if you have these new options available and this new space available you're probably going to be opening up the memberships as well.
+2592000	2605000	So I've gone ahead and have changed this banner to say become a member today so that the main call to action is now to get people interested.
+2605000	2613000	And you're just going to be able to like see memberships or just go straight over to the memberships and like learn more about them straight from this button here.
+2613000	2618000	And if this is not the case then we can also update this you can edit the content and put it back to the way that it was.
+2618000	2627000	And for more information on how to update all of the membership details across the website when it comes time to do so there will be a separate video based on just that.
+2627000	2634000	Lastly you can update some frequently asked questions based on what questions you find people are asking and what you think would be important to share.
+2634000	2642000	And of course this applies to the other page as well once it comes down to sorry I've just switched back to the announcements number one version.
+2642000	2650000	And if you go down to the bottom we also have a frequently asked questions and you can just fill that out with whatever you think people are asking and whatever is most important.
+2650000	2659000	So going back up to the top of the page that's mainly it your the layout has been corrected for you and you're just going to want to update the text and images as you see fit.
+2659000	2665000	But then also do please keep the messaging tips and all of the you know structure of the page intact.
+2665000	2669000	And then lastly you're going to come over here to where it says new facilities you're going to right click on that.
+2669000	2677000	And then you're going to place once again replace this page with and then you're going to select new facilities announcement page two.
+2677000	2682000	So that concludes the look at the new facilities and what to do to update those.
+2682000	2689000	Continuing to push forward here there's actually a couple of other sections still to go but that one is going to be the most important.
+2689000	2695000	So let's just take a look then at the about us which I believe is going to be next.
+2695000	2709000	Now about us might have some general updates that you want to make to the copy to kind of speak to the fact that there's like a new facility but ultimately this should all pretty much be the exact same unless you feel like mentioning it somewhere.
+2709000	2722000	Until we get to the very end where we originally had it saying new facility coming soon and I would just change this to say new facilities open now and then change the eyebrow text to say announcement.
+2722000	2727000	And then learn more could take you right over there to the same page you wouldn't have to change the learn more.
+2727000	2740000	And I do encourage you to change the graphic or the picture that's used here to be one that is representative of either the new outdoor courts or the new location depending on which one is being announced.
+2740000	2746000	Next up after that I'm just going to take a look at the guest and visitor policy page.
+2746000	2758000	This one says learn more about our future expansion so you're just going to want to update that text here and if the guest and visitor policy changes at all because of the new expansions then be sure to update it here.
+2758000	2773000	And then lastly is the navigation bar so the navigation bar may change because if we go ahead and we look if I open up the preview we can see that underneath club it says new facility coming soon.
+2773000	2789000	And then also in the footer it says new facility coming soon and so we just need to update those in the navigation bar to make sure that they reflect the new page which is either going to be let me just go back up to the top here.
+2789000	2799000	It's either going to be new facilities open now or I believe the same yeah actually it's just going to be new facilities open now because whether it's one or multiple.
+2799000	2816000	You can still say new facilities and it's still a catchy title so in order to do that you can also refer of course to the video that's dedicated to updating the navigation bar but what you're going to do is you're going to come over here from canvas on the top left and you're going to go to CMS.
+2816000	2822000	Then you're going to go all the way down to our club and you're going to click on open.
+2822000	2833000	Then from there you're going to see the option that says new facility coming soon and you're just going to click on this and say new facility open now and then hit enter and you are all done.
+2833000	2843000	So you just have to edit that and then you're all done I'm just going to control Z and undo it close out of that and then I just have to update it in the footer as well which is going to be under the club section.
+2843000	2851000	So I just see footer club open that up and then you're also going to see the option that says new facility coming soon.
+2851000	2860000	So you just once more have to double click on that and then edit it to say new facility open now and that's just going to make it a little bit more exciting.
+2860000	2865000	So that concludes all of the changes that need to be done when it's time to announce your new facility.
+2865000	2877000	You're basically going to be updating some content on the homepage as well as the announcement bar and the navigation bar and then you're also going to be changing the new facilities page pretty dramatically but those versions are prepared for you already.
+2877000	2891000	And then lastly we are going to be updating the about us which has a brief mention of it the guest and visitors page which also has a brief mention and lastly the navigation bar which I believe I already mentioned.
+2891000	2899000	So there you go that concludes how to launch the new locations and otherwise congratulations that's awesome.
+2899000	2906000	So I hope this video made sense and if you have any questions left please do feel free to reach out to us.

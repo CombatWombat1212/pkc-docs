@@ -1,0 +1,386 @@
+WEBVTT
+
+00:00.000 --> 00:30.000
+Hey PKC, oh wow, sunlight is really hitting me. Today I'm going to be showing you how to edit content on your website. This is obviously a pretty important one and it's going to help you to change the text, the images, and other kinds of basic styling tweaks and that sort of thing that you might have to accomplish if you ever need to update the messaging or change images on your own or that kind of thing. So I'm going to start off on the main projects view.
+
+00:30.000 --> 00:38.000
+This is what you're going to see once you first logged in and you guys are going to have a project that says PKC. So just go ahead and click on that and then we'll just give it a second to load.
+
+00:43.000 --> 00:57.000
+Okay, now that we're loaded, we're looking at the homepage. Now as far as the navigation bar goes, which is the main navigation at the top of the screen and also the content in the footer of the website, the very, very bottom.
+
+00:57.000 --> 01:09.000
+I'm not going to be talking about in this video how to edit those because those are edited with the CMS. So just go ahead and check out that video instead if you need to be editing the navigation bar or the footer.
+
+01:10.000 --> 01:23.000
+So now what we're going to be doing is just going through how to edit the different content sections or the blocks or these sort of different sections one at a time on the website.
+
+01:24.000 --> 01:42.000
+So I'm going to start by going down and picking one that's pretty common that you might edit, which for example could be this one public courts available for nonmembers. If there's ever a time where you need to edit this and change the messaging or if public courts are no longer available for nonmembers or something like that, then of course this would have to change.
+
+01:43.000 --> 01:47.000
+So what I want you to do is go to this section that you want to edit and then just click on it.
+
+01:48.000 --> 01:56.000
+And then once you've selected it, you're going to see that this purple box appears around it and that's going to show you that the section is selected.
+
+01:57.000 --> 02:07.000
+Now there's two ways to edit your content and this is going to be the first one. The first one is by coming over here to style and opening it up so that you can see it a little better if you need to.
+
+02:08.000 --> 02:20.000
+And then just ignore all of these different settings that appear above here. You don't ever have to interact with these or worry about them or anything like that and you just scroll all the way down to where it says component over here in the top right.
+
+02:20.000 --> 02:30.000
+And in this case, it says content dash image paragraph. The reason why it says that is because content image paragraph is the name for this block or this section.
+
+02:30.000 --> 02:39.000
+If I go over here and I click layers, then you can see that the one that I have selected currently is content dash image paragraph because under the hood. Again, that's what this section is called.
+
+02:40.000 --> 02:55.000
+So if I scroll up and I click on this one, then instead content feature card is selected. And if I come over here to the style settings and ignore all this stuff once more, scroll down a little bit further, then you can see again, we see component and then content feature card.
+
+02:55.000 --> 03:09.000
+This one is a feature card. This one is an image paragraph and this one for another example is called a carousel. So that's just how you can see the name of the section and that just helps you know where you are, but you don't have to worry about that too much.
+
+03:10.000 --> 03:19.000
+Once you have the section that you want to edit, you can just go ahead and click on it. And like I said, ignore all the above here and then go down to write where it says component.
+
+03:19.000 --> 03:30.000
+And then we're going to see all of the different options for what we can edit. Now just by looking at this, you can probably pretty intuitively figure out how to edit most of the main things that you would need to change.
+
+03:30.000 --> 03:39.000
+So for example, I ground is this text up here. If I wanted it to just say visitors instead of guests and visitors, I would get rid of that part and hit enter.
+
+03:39.000 --> 03:49.000
+And you can see over here, it is now changed from guests and visitors to just visitors or I can type anything and I can update that as well.
+
+03:50.000 --> 04:06.000
+Now the eyebrows have been chosen very specifically to kind of categorize the different sections and make them very skimable for the customer. So I don't recommend changing those woolly nilly, but if you ever need to change them because there's like an inaccuracy or you need to add a section or something like that, then by means.
+
+04:07.000 --> 04:19.000
+Next up after that is the heading section here. So public courts available for non members. You can see again, pretty intuitively, intuitively that that matches the heading text over here.
+
+04:19.000 --> 04:27.000
+So if I were to select it and just type anything and hit enter, then you can see that I've updated the content.
+
+04:27.000 --> 04:36.000
+So it's as simple as that. You can just go through and find the text that you're looking for once you've selected the section and then just come over here and change the text as needed.
+
+04:36.000 --> 04:44.000
+There's the body text, which is down here. And once again, I could edit that and I could write anything I want.
+
+04:44.000 --> 04:55.000
+And there goes right anything I want. Now if I wanted to commit these changes and save them to the website, then I would come over here and I would click publish and then update.
+
+04:57.000 --> 05:16.000
+There you go. And then now that it's updated, I can view the link. So let me just go over here to the live website. Right now we're still on wandering dash square, but by the time you're looking at it, it'll probably be on the live domain website. So whichever the case is.
+
+05:16.000 --> 05:30.000
+And then I'm just going to scroll down to the section that I was editing, which happens to be this one right here. And then I can see public courts available for nonmembers. So we're looking at the very same one. And then if I go over here, I can see that I wrote right anything I want.
+
+05:30.000 --> 05:44.000
+So if I come over here and then I refresh, then I can see guests and visitors public courts available for nonmembers, right anything I want. So that change has now been published and it's put on the live website.
+
+05:44.000 --> 05:56.000
+So I'll just come back here and I'll undo that delete once again, publish now that I'm done making my changes come back over here to the live website and refresh.
+
+05:56.000 --> 05:59.000
+And there you go. Now it's gone.
+
+05:59.000 --> 06:06.000
+So it's pretty simple. You can just kind of come over here and edit any of the text fields that are important for you to be changing.
+
+06:06.000 --> 06:19.000
+So next after that, I'm just going to take a look at the feature card over here to show you that it's much the same. So clinics and coaching, if I change that to random text, then there you go.
+
+06:19.000 --> 06:30.000
+I'm able to change the heading. And then once again, I would publish and then save those changes. So for any section that you're going to edit, it's pretty much going to look exactly like this.
+
+06:30.000 --> 06:41.000
+You're going to be able to click on these different blocks here, like this one, and you can see all of the different options pop up or I can click on this one.
+
+06:41.000 --> 06:47.000
+And the same sort of options pop up if I scroll down again, and you can see new expansion coming soon, body text, there it is.
+
+06:47.000 --> 06:52.000
+And that would be this text right here. And once again, I could just change it and hit publish.
+
+06:52.000 --> 06:57.000
+Now outside of that, there's a couple of other things that you're able to change here.
+
+06:57.000 --> 07:18.000
+I don't necessarily recommend changing them often. These are mostly designs and variants. They're different options or different layouts for these blocks that we have designed to make it easier to scale the website in the future and to put new websites and or to put new pages together with the same blocks.
+
+07:18.000 --> 07:29.000
+But they are, they do rely on you making like design decisions. So that's not something that we want you doing very often so that the visual quality of the website doesn't degrade over time.
+
+07:29.000 --> 07:35.000
+So we would hope that if it comes time to like create an entirely new webpage or something like that, you guys would reach out to us.
+
+07:35.000 --> 07:43.000
+But there's also different options that you can do as far as the like visual style of certain sections go.
+
+07:43.000 --> 07:51.000
+But again, red sticker warning that I don't recommend changing any of these settings, but just to show you that they're there, I'm going to go ahead and show you that they're there.
+
+07:51.000 --> 07:59.000
+So for example, these little sons, we called them decorations and they can be toggled with this little switch here show decoration. I can turn them on and off.
+
+07:59.000 --> 08:09.000
+This section also has the ability to show little statistics down here, which is used in the section I believe below here. We can see that in use.
+
+08:09.000 --> 08:17.000
+There you go, 700 adult members, 70 junior members and that little section is called stats and we can turn that on and off.
+
+08:17.000 --> 08:22.000
+And that's something that's special and unique to this section and other sections might have their own customizable options.
+
+08:22.000 --> 08:27.000
+Again, I don't recommend changing them all the time, but it's just good to know that they're there.
+
+08:27.000 --> 08:35.000
+So I'm going to turn that back off and I'm going to turn decorations back on and then just for one last example, I'm going to show you how a list works.
+
+08:35.000 --> 08:41.000
+So if I click over here and I say show bullets, then you can see that this little bullet list has appeared.
+
+08:41.000 --> 08:48.000
+Again, that's something that we've designed this section to be able to do because it comes up a lot on the ways to play page, for example.
+
+08:48.000 --> 08:56.000
+So if I'm looking at these bullets points here and I need to edit this content, then I just have to scroll down towards as bullet list.
+
+08:56.000 --> 09:04.000
+And then I can see all of the content right there and I just have to click on one and then it opens up this little sub panel where each item exists.
+
+09:04.000 --> 09:11.000
+And the items are a pair of title and description, which appear here titled and description title and description.
+
+09:11.000 --> 09:18.000
+And then this is a list of them. And so if I ever were to delete one, then there you go. It removes it from the list.
+
+09:18.000 --> 09:31.000
+I can add it back with control Z or undo. And then if I ever want to change one, I can change it here just as I would anything else except this time instead, the list lives inside of a little bubble.
+
+09:31.000 --> 09:46.000
+So I'm just going to undo that and hit enter. That one's going to come up in a couple of different instances, but you probably won't, you probably won't have to again change the styling of these sections, like for example, showing the bullets.
+
+09:46.000 --> 09:52.000
+So I'm going to hide those again and then I'm going to turn the graphics back on just because that's how we originally had it in our plan.
+
+09:52.000 --> 10:02.000
+But I just wanted to show you that sometimes you're, you may have to edit these things or, you know, these things can be edited, even though I don't recommend you edit them all the time.
+
+10:02.000 --> 10:10.000
+I'm going to come back over here to the clinics and coaching, click on that one. And I'm going to show you one more time that the options that exist here include the images.
+
+10:10.000 --> 10:20.000
+So if you need to change an image, you can see that it's right there. And then if I were to select to choose an image, then my computer would pop up with the ability to edit an image and upload a new one.
+
+10:20.000 --> 10:31.000
+And then I would just be able to save it. And me and Carly spoke about this at one point in a meeting, but you're basically able to upload an image of any size and your and framework will know what to do with it and will optimize it automatically.
+
+10:31.000 --> 10:37.000
+So you don't have to worry about the file size of the image that you're uploading. So I'm going to close out of that.
+
+10:37.000 --> 10:47.000
+And then lastly, I'm just going to look at the let's play just as one more example before I show you the alternate method of editing content, which might be a little easier in some cases.
+
+10:47.000 --> 10:54.000
+I'm going to look over here to the style section once more because I've selected my section and then I'm going to scroll down.
+
+10:54.000 --> 11:05.000
+And then here we go. Once again, we have a style setting that I don't recommend you changing, but it's there. And just to explain what it is, we can change sort of the heading size of the section here.
+
+11:05.000 --> 11:16.000
+You can see the title changing, but again, not super important. It just kind of is another way that these flexible building blocks have been made to scale in the future of your company and this website.
+
+11:17.000 --> 11:28.000
+So we can see here that the eyebrow text says member programs and there's that text. The title says let's play for to add a bunch of punctuations just to see what that looks like.
+
+11:28.000 --> 11:38.000
+Then there you go. There it is. I can remove that and hit enter. And again, once I'm ready to commit any of those changes, I would just come over here and I would click publish and then update.
+
+11:38.000 --> 11:44.000
+And I haven't actually changed anything yet. So I'm just going to click it just for the sake of it.
+
+11:44.000 --> 11:52.000
+Just to show you that if I were to update exclamation marks, question marks, I'm going to get it publish update.
+
+11:52.000 --> 12:03.000
+Come back over here. And here's the section for let's play. Sorry for my scrolling there. Just refresh. And there you go. It's already live on the real website.
+
+12:03.000 --> 12:10.000
+So it's very easy to make changes that go live very quickly. Just going to delete that. Go back to the way that we had it in time for launch.
+
+12:10.000 --> 12:15.000
+And then lastly, I'm just going to look at the lists one more time just to make sure that those all make sense.
+
+12:15.000 --> 12:25.000
+So here's another example of a list. This one is for cards. So we can see that if I ever need to edit leagues, drop in junior programs, any of these cards, then here they are right here.
+
+12:25.000 --> 12:35.000
+And you can probably pretty intuitively like identify them already and just see that they're there. But if you say, for example, needed to edit the leagues one, click on that.
+
+12:35.000 --> 12:43.000
+And there you go. There's all the details for it. Once again, I don't recommend changing any styling settings. So in this case, that includes the background.
+
+12:43.000 --> 12:51.000
+And then it also includes a couple of other more important details like the image and the title and the text, which you might end up changing at one point.
+
+12:51.000 --> 12:58.000
+Once again, if I add a bunch of exclamation marks, for example, you can see that they have now appeared over there. I'm just going to undo it and hit enter.
+
+12:58.000 --> 13:08.000
+So there you go. Any page, any section is pretty much going to look exactly like that. It's going to have some styling settings that you shouldn't need to ever touch.
+
+13:08.000 --> 13:14.000
+And then it's also going to have your images or graphics that are being used and also the text that is on them.
+
+13:14.000 --> 13:21.000
+And you're just maybe going to have to experiment a little bit sometimes to figure out which text element is which.
+
+13:21.000 --> 13:30.000
+So for example, if I click over here and I'm like, OK, I need to edit the let's play. So where is it? I have to look over to this section. And I see, OK, there it is. Let's play.
+
+13:30.000 --> 13:40.000
+And so that's what I mean when I say like experiment and kind of poke around. So I'm going to head over here to pages one more time. And I'm going to go over to the about us. Sure. Why not? Right.
+
+13:41.000 --> 13:53.000
+And there you go. There's a club values. Let's take a look at that one. If I want to edit recreation, I would just click on the section once more. Here we go with all these styling settings that I can ignore and scroll down.
+
+13:53.000 --> 14:02.000
+And then once again, I'm looking for the word recreation. Right. So let's see if we can find that. So there's the title and then eyebrow text, which is not currently here.
+
+14:02.000 --> 14:14.000
+If I add it in, you can see that it appears. And if I remove it, you can see that it removes. So that's like a nice, you know, a nice little touch is that you don't have to, you know, delete something or change something.
+
+14:14.000 --> 14:18.000
+If you don't use it, you just have to get rid of the text that's there.
+
+14:18.000 --> 14:28.000
+And then there you go. Recreation. So it's underneath the cards. Once more, the card list. So recreation. There's that text. And then here's this pace here. You can even expand it out. So it's a bit easier to look at.
+
+14:28.000 --> 14:41.000
+I don't recommend doing any kind of like creative writing or, you know, any kind of like writing, like, I mean, like heavy duty actually thinking about what you're writing, you know, within this little box.
+
+14:41.000 --> 14:49.000
+I recommend doing it somewhere else, maybe in the Google doc or a word document and then copying it over once you're done, just because it's a little finicky to try to work within such a small bubble.
+
+14:49.000 --> 14:55.000
+And there's no spell checker any other text editing tools. So if you ever need to change this once again, test.
+
+14:56.000 --> 15:01.000
+Excellent mark. There it is. And I would just go up here and I'll publish.
+
+15:01.000 --> 15:08.000
+So that's how to edit content on your website. I'm going to undo that. And then I'm just going to make sure that there's no changes left.
+
+15:08.000 --> 15:13.000
+So those are just like some small tweaks that I made along the way. I'm just going to publish them. And then yeah.
+
+15:13.000 --> 15:19.000
+So the last thing that I'm going to go through is the alternate method for editing content.
+
+15:19.000 --> 15:27.000
+Now, the reason why I showed you this method first is because it actually includes more options. Do you remember the lists that I was showing you?
+
+15:27.000 --> 15:36.000
+The way that it says recreation competition and they kind of get their own little list view here that you have to click into and then you get to see the cards and their individual little panel.
+
+15:36.000 --> 15:42.000
+There's an issue with the next method that I'm going to show you where those don't actually appear. And that's why I've started with this section here.
+
+15:42.000 --> 15:49.000
+It's a much more like it's a bit trickier. It's maybe less user friendly, but you can edit every option.
+
+15:49.000 --> 15:58.000
+The next option that I'm going to show you for editing is very user friendly, very easy to use, but it unfortunately doesn't show lists.
+
+15:58.000 --> 16:05.000
+So there's a quite a few components where you can't see everything. So I don't recommend that you do it this way all the time, but just to show you that this is an option.
+
+16:05.000 --> 16:12.000
+If I come over here to the live frame or website and I scroll down to a section that I want to edit, once again, I'll look at this one here.
+
+16:12.000 --> 16:20.000
+And I click on this little pencil icon here that says edit content. Click on that. It's going to jump me up to the top of the page.
+
+16:20.000 --> 16:30.000
+I can just scroll down. Once again, the navigation bars looking a little funny once I've edited this or I've entered this editing mode so you can just ignore that.
+
+16:31.000 --> 16:40.000
+But I'm going to scroll back down to the section that I wanted to edit. You can see there's kind of highlighting it in this way with like a big block here, big colorful blue backdrop.
+
+16:40.000 --> 16:46.000
+I'm going to click on it. And then there you go. I'm going to see all of the same settings that I was just showing you before.
+
+16:46.000 --> 16:55.000
+And if I ever needed to change any of these, then I would be able to, once again, just change them, hit enter.
+
+16:56.000 --> 17:02.000
+And oh, that one wasn't very visible because it was behind the text box. So I'm just going to change this one instead.
+
+17:02.000 --> 17:09.000
+Change them. There you can see underneath it just made my edit. And then I would just click finish.
+
+17:09.000 --> 17:13.000
+But I'm not going to save these changes in my case. So I'm just going to undo it.
+
+17:13.000 --> 17:20.000
+So this is another great way to edit your content. You can kind of go through it live with like the whole visual canvas taking up the whole screen.
+
+17:20.000 --> 17:23.000
+And then you can just kind of click where you need to click. And then you can edit stuff.
+
+17:23.000 --> 17:33.000
+Now, once again, the reason why I didn't recommend this initially is because if I come over to here to something that uses a list, for example, this one does it uses lists.
+
+17:33.000 --> 17:44.000
+And I click on it. You can see the list actually doesn't show up. And so that's why I wasn't able to recommend this right out of the box, like as the first suggestion for what you should use to add your content.
+
+17:44.000 --> 17:58.000
+Just because it's finicky. And even though it's easy to make like certain small changes, I find that you're probably going to get more frustrated than not by worrying about it because certain options just don't show up for whatever reason.
+
+17:58.000 --> 18:06.000
+So I didn't want you to have to worry about that. So with that being said, that is how to edit all of the different pages on your website.
+
+18:06.000 --> 18:17.000
+Any content, any section will work exactly like this. You'll be able to select it. So once again, if I just come over here to this one, select it and then scroll down on the right side.
+
+18:17.000 --> 18:26.000
+I can see there are my cards, drop-ins, courtbooking, public courts, drop-ins, courtbooking, public courts, click into one of them and make whatever changes I would need to make.
+
+18:26.000 --> 18:30.000
+And then again, there's some styling settings on some of them that you might want to use.
+
+18:30.000 --> 18:49.000
+So for example, in this one, I can click on show button and that just shows the little button down here. And some of them actually use that like public courts. For example, if you had a page dedicated to your public courts, then you could click on show button and then you could link over to the public courts page, which say it was, you know, one of these options.
+
+18:49.000 --> 19:00.000
+Like this is just the list of all the pages on the website, which is very handy. So if you're creating a link, it will just show you the full list. So I could go here and then I could click, you know, a hypothetical one for public courts.
+
+19:00.000 --> 19:07.000
+But for now, I'm not going to do that. I'm just going to exit out of it. And once again, that just kind of shows you that you have a lot of options with these components.
+
+19:07.000 --> 19:15.000
+This is another one where it's kind of nice, just again, to know that all the different options you have. So we have the bullet list, like you can see here.
+
+19:15.000 --> 19:24.000
+And then we also have the buttons. And the buttons are edited down here, button one, and then button two.
+
+19:25.000 --> 19:32.000
+All right. And with that, it pretty much covers again, how to edit any and all of the content on your website.
+
+19:32.000 --> 19:42.000
+The only deviation that you're going to see from this is on the coaches page. These coaches need to be edited from the CMS. And there's going to be a whole video dedicated to that.
+
+19:42.000 --> 19:51.000
+And also inside of those pages here on the coaches profile page, these also need to be edited within the CMS and again covered in its own page.
+
+19:51.000 --> 20:00.000
+And then the navigation bar up here and the footer down below those also need to be edited elsewhere.
+
+20:00.000 --> 20:04.000
+All right. That covers it.
+

@@ -1,0 +1,524 @@
+1
+00:00:00,000 --> 00:00:30,000
+Hey, PKC. So this time around, I'm going to be showing you how to edit the navigation bar and the footer. And these are done through the content management system, which I explained in another video as it related to the coaches. I'm hot off the heels of having recorded that video, so I'm going to show you this one since I'm on a roll talking about the content management system, clearly. So we're going to start off on the project's view, just as you would if you had just logged in.
+
+2
+00:00:30,000 --> 00:00:59,000
+And click on PKC. And then we're going to give that a moment to load. So this is going to be how to edit the navigation bar. So what is the navigation bar? Well, it's the bar up here where you navigate the website from. Then it also includes, in this case, if I go all the way down here.
+
+3
+00:00:59,000 --> 00:01:13,000
+The footer where she there she is. So it also includes the footer. So today, I'm going to be teaching you how to edit the navigation bar, but also the footer.
+
+4
+00:01:13,000 --> 00:01:27,000
+So for step number one, we're going to go over here and we're going to come over to the canvas option up here. We're going to click the little drop down and then we're going to go to the CMS.
+
+5
+00:01:27,000 --> 00:01:43,000
+Now, once again, the CMS stands for content management system. So we're going to click over here and we're going to see this like Excel table style view of all of the information that exists on the navigation bar and also the footer.
+
+6
+00:01:43,000 --> 00:01:57,000
+It kind of all displays in one place and it'll kind of break down how it works. It's a little bit strange, but once you get the hang of it, you'll see that it all is like pretty easy if you just need to go in and make a quick change.
+
+7
+00:01:57,000 --> 00:02:03,000
+But it's a little bit odd to kind of get a hold of. So I'm going to try my best to break it down in a way that makes sense.
+
+8
+00:02:03,000 --> 00:02:22,000
+So first of all, if you ever need to edit something that's in either the navigation bar up here, you know, any of these drop downs or any of these clicks, these links here, these things on the side, these little cards from the membership login, any of these links down here or the social media or add like legal pages down here.
+
+9
+00:02:22,000 --> 00:02:40,000
+If you ever need to make any of those changes, this is where you do it from. You do it from the site menu tab of the content management system. So if you're here, you can see a couple of things. First of all, you might see the titles here membership, ways to play, coaching, our club, you know, make sense.
+
+10
+00:02:40,000 --> 00:02:45,000
+You can kind of start to imagine what those might be. They're probably the buttons that are listed up here.
+
+11
+00:02:45,000 --> 00:02:58,000
+And you'd be right if you thought that once you take a look at that, you can kind of ignore status. It's not super relevant. You can also ignore slugs. So hopefully you won't see those. I'm going to get rid of those now.
+
+12
+00:02:58,000 --> 00:03:12,000
+But now you're going to see next after that location. So location is really important because this is going to determine whether or not the information that you've entered appears in the navigation bar or in the footer.
+
+13
+00:03:12,000 --> 00:03:25,000
+If we have it selected as nav, then that puts it in the nav in the top. And if we put it in the footer, then it puts it in the footer. And this kind of tells the website where to pipe the different information to.
+
+14
+00:03:25,000 --> 00:03:38,000
+So if I click on the memberships one and I open it up, then I'll just explain here all of the different options. So the first step is the title. And that is what is going to appear as the actual button text.
+
+15
+00:03:38,000 --> 00:03:48,000
+So if you ever want to edit the button text, that's exactly where you do it. You would just edit the title from there. You don't have to worry about status or slug. You can ignore those two.
+
+16
+00:03:48,000 --> 00:03:53,000
+For location, once again, this is either going to put it in the navigation bar or the footer.
+
+17
+00:03:53,000 --> 00:04:04,000
+Everything and the top half here is set to be placed in the navigation bar. And that's intentional. So you shouldn't be adding to this list very often, if ever, hopefully never.
+
+18
+00:04:04,000 --> 00:04:10,000
+And you also shouldn't be adding to the footer list often, if ever, again, hopefully never.
+
+19
+00:04:10,000 --> 00:04:16,000
+But if you ever need to, then that is how you determine whether it appears in the navigation bar or the footer.
+
+20
+00:04:16,000 --> 00:04:30,000
+So once you see that, then you can see here that there's a section. The section here says nav links or action buttons. Those are these here. These ones here are the nav links. And this is the action buttons.
+
+21
+00:04:30,000 --> 00:04:40,000
+You can see in my tutorial on how to launch new memberships or how to expand your membership offerings. There is a need to add a button to this list.
+
+22
+00:04:40,000 --> 00:04:47,000
+And that button is the become a member. And I'll show that to you in a moment. But basically, that just gets added onto the website here.
+
+23
+00:04:47,000 --> 00:04:50,000
+But I'll kind of show you how that works once I get to it.
+
+24
+00:04:50,000 --> 00:04:57,000
+So since we're editing the nav menu links, we're going to select menu links. Again, that is this grouping here.
+
+25
+00:04:57,000 --> 00:05:06,000
+We're going to then take a look down and see the link. So right now, it's set to slash memberships. That just takes you to the memberships page.
+
+26
+00:05:06,000 --> 00:05:12,000
+If I click on this, it actually lists every single page on the website, which is super handy. So you don't have to remember it or anything.
+
+27
+00:05:12,000 --> 00:05:19,000
+You can just pick whichever one it is. So say I wanted to change this link to coaches, then I would just go ahead and do that. And I'll click on coaches.
+
+28
+00:05:19,000 --> 00:05:31,000
+And then if that page has anchor points on the page. So for example, memberships, you have the option to skip straight towards pricing, then you can go ahead and do that as well.
+
+29
+00:05:31,000 --> 00:05:42,000
+I can actually show you really quickly. If you ever need to edit that and ever need to add something similar, I'll go over to the memberships page.
+
+30
+00:05:42,000 --> 00:05:51,000
+And I will show you if I scroll down on the membership pricing, if I scroll down here on the right side, you can see that this is called scroll section.
+
+31
+00:05:51,000 --> 00:05:58,000
+And this is where I've added the text pricing. And that is what has created that option to skip straight to pricing.
+
+32
+00:05:58,000 --> 00:06:04,000
+So if there's ever a time where you need to skip to a section, this is how you do it. But these are all going to be created for you.
+
+33
+00:06:04,000 --> 00:06:12,000
+I'm just including that in the video for the sake of posterity and making sure that I explain everything that's included in the product in case you ever need it.
+
+34
+00:06:12,000 --> 00:06:22,000
+So with that, we're going to have this quick link to go to the memberships. And then if you need to, you can jump to a section. But right now, that's not necessary.
+
+35
+00:06:22,000 --> 00:06:34,000
+Open a new tab is very helpful if you're linking out to an external website. So for example, if you add a shop in the future, what I would do is I would use the open in new tab option.
+
+36
+00:06:34,000 --> 00:06:42,000
+And then I would add, actually, maybe that's a good example. So to show you how this all works, I'll add an option for shop.
+
+37
+00:06:42,000 --> 00:06:51,000
+So say that you add a merch store, right? I'm going to call it shop. That is going to go in the navigation bar. And then it'll also go in the footer a little bit later.
+
+38
+00:06:51,000 --> 00:07:04,000
+It'll be a part of the menu links. And then after that, I'm going to link it to some kind of external website. So I'll just say for now, Shopify.com, just for the sake of example.
+
+39
+00:07:05,000 --> 00:07:14,000
+And then I'm going to have that open in a new link. And then is it a drop down? No, it's not a drop down. What is a drop down? A drop down is this kind of list here.
+
+40
+00:07:14,000 --> 00:07:27,000
+This is also included in that identifier. This is also kind of a drop down. But it's not in the same way. This is just a plain and simple drop down. And so it's really easy to make more of these. And I'll show you how to do it.
+
+41
+00:07:28,000 --> 00:07:36,000
+If you ever want to make a drop down, then the way that would work is I wouldn't need a link here. So I would get rid of that.
+
+42
+00:07:36,000 --> 00:07:46,000
+And I would turn off open a new tab. And then I would say simple list. So there's two options here. One of them for login cards, one of them for simple list.
+
+43
+00:07:46,000 --> 00:07:54,000
+You'll never need to use the login cards. One again, it's only used in one place. And that is for the membership login. That's what these are. These are login cards.
+
+44
+00:07:54,000 --> 00:08:00,000
+This is just a simple drop down. So we're going to select simple list.
+
+45
+00:08:00,000 --> 00:08:14,000
+Now, if I am going forward with the simplest button style is standard. We don't have to edit that. But if you did edit it, just know that it wouldn't actually make a difference unless we were using action buttons.
+
+46
+00:08:14,000 --> 00:08:22,000
+So that option is only for the buttons. And I'll show you what that looks like more when I add to become a member button.
+
+47
+00:08:22,000 --> 00:08:32,000
+And then under links, I would click on this option here. And then I would add to this little table. So like I said, I now want to make it a drop down just to show you how that works.
+
+48
+00:08:32,000 --> 00:08:41,000
+So let me come over here and show you if I refresh. We now have an option for shop, but there's nothing in the drop down. But I have made it a drop down.
+
+49
+00:08:41,000 --> 00:08:52,000
+So it is working properly, but there's nothing in there yet. So I just have to come over here. And I have to do a similar process as I just did, which is to give it a title, give it a link, fill out some other information.
+
+50
+00:08:52,000 --> 00:09:05,000
+And then I am going to be able to edit. So if I say shop link one, this would never happen. But I'm just doing it for the sake of example shop link.
+
+51
+00:09:05,000 --> 00:09:20,000
+I'll just do, yeah, I'll do Shopify again as an example shopify.com open a new tab. Yes. And then a description doesn't need one image doesn't need one because those only exist for the login cards over here.
+
+52
+00:09:20,000 --> 00:09:32,000
+So you don't have to worry about those. So then I'm going to add shop link to shopify.
+
+53
+00:09:32,000 --> 00:09:46,000
+There we go. Here I enter. Oh, sorry, I meant to make that a little shopify.com. And then I'll open a new tab. And there you go.
+
+54
+00:09:46,000 --> 00:09:53,000
+Just to explain that, I'll show you. I'll uncheck one of them as open a new tab to kind of explain what that is. But then I'll go ahead and publish.
+
+55
+00:09:54,000 --> 00:09:58,000
+Now, once I've published, I can come over here and I could refresh the site.
+
+56
+00:09:58,000 --> 00:10:06,000
+And you can see live in the navigation bar, I have a brand new drop down and it takes me to shop link one, which is shopify.com.
+
+57
+00:10:06,000 --> 00:10:18,000
+And then the other one takes me to shop link to. There you go. And then let me just check one thing actually.
+
+58
+00:10:18,000 --> 00:10:23,000
+Oh, geez, it got dark already. It's dark so early now. But anyway, sorry. So I was taking a look at it.
+
+59
+00:10:23,000 --> 00:10:27,000
+I just had to tweak something really quickly because I noticed a bit of an issue. But it's fixed now.
+
+60
+00:10:27,000 --> 00:10:35,000
+So yeah, if you click on these, you can see that it opens shop link number one opens in a new tab. And then shop link number two opens in the same tab.
+
+61
+00:10:35,000 --> 00:10:44,000
+So that's just what that does. So now I'm going to go back. Oops, I've lost it. Let me go back to CMS. There we go.
+
+62
+00:10:44,000 --> 00:10:49,000
+So looking at the CMS, we were looking at shop, which is the new one that I've just added.
+
+63
+00:10:49,000 --> 00:10:55,000
+And I know how to shop link number one and shop link number two. So that's how you go about making a drop down.
+
+64
+00:10:55,000 --> 00:11:03,000
+Now, that's pretty straightforward. And if you want to rearrange the items, you know, I can take shop and I can move it all the way to the front.
+
+65
+00:11:03,000 --> 00:11:12,000
+And let me just have publish, update that. There we go. Should be good to go. Take a look at the live link.
+
+66
+00:11:12,000 --> 00:11:21,000
+And there we have it. Shop is now at the beginning. And now if I want shop to no longer be a drop down, then I can just say drop down none.
+
+67
+00:11:21,000 --> 00:11:31,000
+And then I don't have to delete these, but for the sake of it, I should, you know, it would be best to get rid of the stuff that's not being used just so that it's obvious.
+
+68
+00:11:31,000 --> 00:11:45,000
+And then I'll just go ahead and have just shop, you know, as a link of its own shop at 5.com and then open a new tab, hit publish, hit update.
+
+69
+00:11:45,000 --> 00:11:54,000
+There you go. And then I'll refresh. And then it'll no longer be a drop down because I've selected drop down none. And now it's just a link of its own.
+
+70
+00:11:54,000 --> 00:12:07,000
+And once you guys go ahead and actually do this, what I would suggest is that you put it right after the member log in or sorry right after our club so that it's at the end of the nav menu links.
+
+71
+00:12:07,000 --> 00:12:11,000
+So if I hit publish again, you'll see that it appears.
+
+72
+00:12:11,000 --> 00:12:18,000
+Refresh. Over here. So our club and then shop. There you go.
+
+73
+00:12:18,000 --> 00:12:28,000
+So this is where I actually recommend putting it, either that or like before, actually maybe that would be even better, like putting it before our club.
+
+74
+00:12:28,000 --> 00:12:33,000
+So once you guys add a store somewhere at the end like that would be best.
+
+75
+00:12:33,000 --> 00:12:38,000
+Sorry, did I not say.
+
+76
+00:12:38,000 --> 00:12:47,000
+It's important. But yeah, so now that I've shown you how to add an item to the navigation bar. Yes, if you make a shop, I recommend putting it here.
+
+77
+00:12:47,000 --> 00:12:59,000
+If you now need to edit the footer, then it's very much the same. I'm not going to get into how to edit these two icons here because you shouldn't ever need to.
+
+78
+00:12:59,000 --> 00:13:07,000
+It was kind of designed around having only a couple like you can maybe get away with another one, but I don't really recommend it. That was kind of not the intention.
+
+79
+00:13:07,000 --> 00:13:14,000
+So I'm just going to delete the shop one that we've just created and I'll publish those changes and then I'm going to come down here to the footer.
+
+80
+00:13:14,000 --> 00:13:26,000
+So if I take a look at the footer on the live website, you can see that it also has in the same way as like this is a drop down where there's like our club and then a couple of items within it.
+
+81
+00:13:26,000 --> 00:13:38,000
+This is almost a similar concept where it has a title, just like this is kind of a title, and then it has a list of links underneath it, just like these are a list of links underneath it.
+
+82
+00:13:38,000 --> 00:13:53,000
+And so because of that, it actually functions in much the same way. So if I'm looking at the about one, for example, and I head over to the CMS, then I can find about. So let's go to do about. There it is. And it's present in the footer.
+
+83
+00:13:53,000 --> 00:14:01,000
+So that's exactly where we want it to be. We want it to be in the footer. And then if we go under here, we can see that there is two options here for the footer.
+
+84
+00:14:01,000 --> 00:14:13,000
+There is the link columns and then there is the legal links. So legal links are the options that kind of appear down here. They'll appear right here in the bottom middle.
+
+85
+00:14:13,000 --> 00:14:19,000
+So if you ever need to put a privacy policy or that kind of thing, you would just put that down here in the bottom middle.
+
+86
+00:14:19,000 --> 00:14:26,000
+But at the time of launch, that wasn't necessary. So it hasn't been included. But the functionality is there to put in there in the future.
+
+87
+00:14:26,000 --> 00:14:36,000
+So next, we're just going to go ahead and click on footer link columns. There you go. And then about is already there.
+
+88
+00:14:36,000 --> 00:14:42,000
+Open a new tab is not necessary for this one. And it also doesn't need a link because it's just a title.
+
+89
+00:14:43,000 --> 00:14:55,000
+And then we're going to come over here. Simple list is also correct. Let's just open up the panel here to make it a little bit easier to look at about footer. It's in the link columns.
+
+90
+00:14:55,000 --> 00:15:06,000
+And then it's a simple list. So now I can see that the link below is the list below is about us. Find us and contact us.
+
+91
+00:15:06,000 --> 00:15:15,000
+And I'll just add another one test link. And I'll just add that one in. And just for the sake of it, I'll just pick a page here.
+
+92
+00:15:15,000 --> 00:15:25,000
+So I can just go in and say, board members, why not? And then it doesn't need a description and it doesn't need an image because again, that only applies to the login items.
+
+93
+00:15:25,000 --> 00:15:28,000
+So I'll hit update.
+
+94
+00:15:28,000 --> 00:15:34,000
+And then once that is what that's updated, I'm just going to come over here and refresh.
+
+95
+00:15:34,000 --> 00:15:39,000
+And then you can see under the about we have about us, find us, contact us, and then test link.
+
+96
+00:15:39,000 --> 00:15:44,000
+So I was able to update the footer and add something to the footer. So that's exactly how you do that.
+
+97
+00:15:44,000 --> 00:15:50,000
+And now I'm just going to go ahead and delete that, remove it. There you go. And I'm going to publish those changes.
+
+98
+00:15:50,000 --> 00:15:54,000
+And then I'm just going to go through the final couple of things that the footer is able to do.
+
+99
+00:15:54,000 --> 00:16:02,000
+So the first one is that the footer is also able to have a social link.
+
+100
+00:16:02,000 --> 00:16:07,000
+So let me just show you where that is edited as well.
+
+101
+00:16:07,000 --> 00:16:17,000
+Okay, there we go. I just realized I have an item missing. So now if you ever need to edit your socials, the way that it works is it's also in this list.
+
+102
+00:16:18,000 --> 00:16:26,000
+So if you go over here and you make sure that footer is checked, and then underneath the footer, you choose social links, which you don't have to worry about this.
+
+103
+00:16:26,000 --> 00:16:34,000
+Like it's already here by default, but if you ever need to add to it or delete it, then it works the same as like a drop down where inside there's like a list of them.
+
+104
+00:16:34,000 --> 00:16:44,000
+So you've got Instagram, Facebook, and YouTube, and you can just edit any of these links if you ever need to, or you can add another one or remove one if you ever get rid of your social media.
+
+105
+00:16:44,000 --> 00:16:55,000
+And then you just have to come over here and select an icon for it, which is something that just appears strictly for these items in particular, like the social ones, I mean.
+
+106
+00:16:55,000 --> 00:17:01,000
+And then what that's going to do is you're actually going to be able to update that in one place.
+
+107
+00:17:01,000 --> 00:17:17,000
+So if you just change this here, and just for the sake of it, I'll change this to YouTube, or rather I'll change the YouTube link here, because you don't see a name. So I'm just trying to think of what's a good demo example.
+
+108
+00:17:17,000 --> 00:17:28,000
+I'll just change it to Shopify.com again, say that Shopify is your social media, just for the sake of example.
+
+109
+00:17:28,000 --> 00:17:33,000
+Or rather, you know, I'm actually just going to change the icon. Maybe that would be the easiest way to visualize it.
+
+110
+00:17:33,000 --> 00:17:43,000
+I'll change it over here to, we already have a Facebook LinkedIn.
+
+111
+00:17:43,000 --> 00:17:47,000
+Let's say that you have a LinkedIn, and then I'll just go and publish that.
+
+112
+00:17:47,000 --> 00:17:58,000
+And then once I refresh over here, you're actually going to see that change applied right here in the footer, you know, and now it's going to take you to whatever link you've added.
+
+113
+00:17:58,000 --> 00:18:05,000
+And then it also is going to update that in the other place where there is social media, which is over here on the contact page.
+
+114
+00:18:05,000 --> 00:18:12,000
+And so you actually only have to change your social details in that one place, and then it'll apply across the rest of the whole website.
+
+115
+00:18:12,000 --> 00:18:17,000
+So that's all that's needed if you ever want to edit your socials.
+
+116
+00:18:17,000 --> 00:18:22,000
+And with that, we've pretty much concluded everything that needs to be done with the socials.
+
+117
+00:18:22,000 --> 00:18:32,000
+So just know that if you ever need to edit your navigation bar or your footer or the social links or the legal links or anything like that, then all of it is going to be present right here.
+
+118
+00:18:32,000 --> 00:18:40,000
+I'll even just give you a quick example for the bylaws or something else that needs to be like in the legal section. Say it's like a cookie policy.
+
+119
+00:18:40,000 --> 00:18:46,000
+If we ever end up needing to add something like that, then I can just go over here and I can enter in cookie policy.
+
+120
+00:18:46,000 --> 00:18:52,000
+And then I would just add a link, which I haven't added yet. I'll just make it a link to home for the time being.
+
+121
+00:18:52,000 --> 00:18:58,000
+And then all of the rest of this looks good. It is not a drop down and it is primary.
+
+122
+00:18:58,000 --> 00:19:01,000
+Then we'll just go ahead and go with that publish.
+
+123
+00:19:01,000 --> 00:19:07,000
+Oh, and then I have to check show on the site.
+
+124
+00:19:07,000 --> 00:19:12,000
+That's also not something you have to worry about just if you ever want to turn it off, just to click that.
+
+125
+00:19:12,000 --> 00:19:16,000
+And then I'll just refresh scroll all the way down to the bottom.
+
+126
+00:19:16,000 --> 00:19:21,000
+And you can see that there's a spot here at the bottom for legal links and they they go down here.
+
+127
+00:19:21,000 --> 00:19:25,000
+So that's where that ends up. So I'll just turn that back off.
+
+128
+00:19:25,000 --> 00:19:28,000
+Camera to the link that's in there, publish it.
+
+129
+00:19:28,000 --> 00:19:33,000
+And there you go. So that is your guide on how to edit the navigation bar and the footer.
+
+130
+00:19:33,000 --> 00:19:38,000
+So the social media links that appear in the footer and on the contact page.
+
+131
+00:19:38,000 --> 00:19:40,000
+That's it.
+

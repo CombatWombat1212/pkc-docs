@@ -1,0 +1,14 @@
+{
+  "provider": "vimeo",
+  "id": "1251882858",
+  "hash": "",
+  "title": "Update Plans & Pricing",
+  "previewSrc": "/videos/edit-membership-details.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "0:30", "title": "Finding the membership pricing section" },
+    { "time": "1:27", "title": "Editing a membership card" },
+    { "time": "3:43", "title": "Adding a membership and the card layout" },
+    { "time": "6:54", "title": "Previewing and publishing" }
+  ]
+}

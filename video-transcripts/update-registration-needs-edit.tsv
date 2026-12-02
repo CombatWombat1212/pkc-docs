@@ -1,0 +1,100 @@
+start	end	text
+0	30000	Hey, PKC. So today we're going to be going through how to update the registration page and all of the associated details with either like opening up registration, closing registration, changing those kinds of details if anything ever needs to be updated, announcing the date, that kind of thing. So once you log in, you're just going to come over here. Oh, actually I'm going to open it up in the browser just so you can see it here. So you're going to come over to
+30000	44000	the project and then once you're in your projects, you're going to click on PKC and then you're going to be arriving on the Framer editor and then on the pages tab, you're going to go over here to memberships.
+44000	58000	Now, once you arrive at memberships, you're going to see the big main homepage here and then you're going to scroll down and then you're going to take a look at this section here. If I go over to the layers, I can see that this is called section registration.
+58000	79000	And then inside of it, there's this area here that says main. Now, you might be looking at it like this and you might only see section dash registration. If that's the case, just click on that, open it up and then click on inner, open that up as well. And then lastly, open up main and you'll get to see all of the different pieces here that we have access to.
+79000	108000	So I'm going to bring you through each of these different options and how to use them. The first one here is upcoming. This is what you use when the registration date has been announced and it's coming up. It's rapidly approaching and all you need to do is update the details related to that. So it can click on this and that's what's there by default. I can click on that and then it can come over here to the right side and I can expand open this tab and skip all of the styling stuff and then come here to where it says registration upcoming and then component.
+108000	132000	So here we can update any of this information. So for example, here is the registration date for when we change that. And then we have a list of alerts and a list of links. Now, links are these guys here and the alerts are the ones above that are just a notice that does not have any action or button or link associated with it. And it's just to let people know an important piece of information.
+133000	159000	In this case, we're saying like, hey, just to let you know you have to register next season. And in this case, that is in 2027 registration opens January 11th, 2027 and 9 a.m. return to this page to register. So this just lets people know where they have to come back to what the current state of everything is and otherwise it's just it's just a notice to let people know what's going on and I highly recommend you use these.
+159000	170000	So in this instance, you would just need to let people know that like, hey, we're closed up for shop, but registration is opening very soon. So you can kind of tell that this is telling you two pieces of information.
+170200	179000	It's telling you that you should come back and that it's not open yet and also in addition to that, I guess, three pieces of information how to join the wait list.
+179000	189000	Now, if you ever need to edit these, you edit them just like you would any other component. You would come over here to where it says alerts and then you click on one of these and then register next season.
+189000	202000	And then date is like right here. It's a secondary and then that's this little bit of information right here. I only recommend using it for the year as long as that's relevant to just kind of helps people make sense of what they're looking at.
+203000	206000	So it that's what that's for.
+206000	216000	And then over here is the body text and that's what appears in here. Again, this should always be very lean and very actionable like we're just saying return to this page to register.
+216000	223000	And this is what happens if the club has reached capacity by the time that you register, you'll be invited to join the wait list.
+223000	229000	So it's just kind of telling people what's going on. So just keep that strictly as you can to the most important details.
+229000	236000	And if you ever need to add another alert, you can just come over here and click on the plus and then you can fill out these details accordingly.
+236000	243000	And then a second alert will appear only do this if it's absolutely necessary. And there's something that really needs to be communicated.
+243000	250000	So I'm going to close that up. And then once again, links you would edit in the exact same way. In this case, the option is to join wait list.
+250000	260000	And I can see here that it says to be notified via email when our next seasons registration is open. And this is where you control that text as well.
+260000	266000	So if that's what you're looking at, and then you might at some point need to add another link, you can go ahead and do that.
+266000	273000	I don't recommend having more than one. So ideally, you don't have to add more than one, but that's just to show you that you could if it's absolutely necessary.
+273000	283000	So what if it's time to open up the season? We'll do that one next. I'm going to move this one up. So don't worry about that.
+283000	289000	But registration upcoming. And then the next one is registration dash open. You can see it's listed right over here.
+289000	296000	So if it's time to open up the season, then you come over here to where it says main registration upcoming or whichever one is currently active.
+296000	303000	And you'd come over here in the part that I always ask you to skip where it says visible. And you just check no.
+303000	310000	And you turn that one off and then you come over here to registration open. And then you go where it says visible and you check it on.
+310000	315000	And now, oh, there's a little visual glitch there. Let me fix it. Okay, there we go.
+315000	319000	So now you're just going to see registration open now.
+319000	326000	This one, of course, is very straightforward. And all of the copies should be correct unless you're just updating the year in which case it's the same as you would any other time.
+326000	334000	You would just come over here, click on it, and then select the year, change that number, hit enter, and then click publish and all that sort of stuff.
+334000	338000	Now, if you're opening up the season, you're also going to have to add in the link.
+338000	348000	So just make sure that you go ahead and you click on the link here and then you go, you type in the URL that people are going to be redirected to when it's time to register.
+348000	353000	So that's all you have to do there. You just have to add that link and then the same goes for upcoming.
+353000	364000	So if I make that one visible again and then turn this one off, then underneath join wait list, you're also going to need to add a link right here where it says body.
+364000	374000	You're going to go over here and then you're just going to add in the link. So just type it in and make sure that wherever people need to go in order to join the wait list, you just paste it right in there.
+374000	381000	Now, I'm going to turn that one off again, visible no registration open, turn that one on.
+381000	391000	So this one's pretty self explanatory registration open now. You shouldn't really ever have to change any of this content other than just adding the link if the link ever changes and also just turning it on.
+391000	400000	So once you turn it on, just go ahead and click publish and then come down here and once again, we're going to check out this time the registration to be announced.
+400000	407000	So I'm going to turn this one off, make it invisible, come over to registration to be announced and then turn this one on.
+407000	412000	So this is for if the registration is closed and the date has not yet been announced.
+412000	421000	So if it's closed and the date is not yet announced, then we just change the copy here to say registration closed, the registration date is currently closed and has not been announced yet.
+421000	428000	And then just like before you can add any alerts that you need to, but right now we have all of our bases covered with this information.
+428000	432000	So we don't need to add an alert, but if you did, that's where you would add it.
+432000	438000	And then underneath the links, you would just come over here, click on the links and then add in your link to join the wait list.
+438000	444000	Or if there's no wait list either, we would just x that out and then we wouldn't have to include it either.
+444000	448000	And then no matter which state you end up choosing, you would just go ahead and click publish.
+448000	458000	So with that, I'm going to check that one back off and go back up to where it currently sits right now, which is upcoming and we're going to keep on moving down the page.
+458000	462000	So the next thing that you're going to want to update is down here in the pricing section.
+462000	470000	So the pricing section needs to change when the registration opens because there's a couple of buttons that appear on these membership cards.
+470000	473000	So you just come over here to the card list.
+473000	477000	And if you ever need to update the membership cards, there's a separate video about that.
+477000	481000	And there's also a video on how to add membership cards if you ever add to your plans.
+481000	486000	But you're basically going to want to come over here, click on the membership cards for the feature dash pricing.
+486000	489000	And then you're going to scroll down to where it says the card list.
+489000	491000	And you're going to click on the cards one at a time.
+491000	494000	And then you're going to check on show button.
+494000	496000	Whereas there is show button.
+496000	500000	So now that there's a button, we would just hit that right there.
+500000	504000	And then we would say join now.
+505000	514000	And then now we would just take the exact same link that we put over here on the join wait list or the registration open.
+514000	516000	My understanding is it's all one link.
+516000	518000	So you take the registration link.
+518000	521000	You come down here and click on the pricing.
+521000	523000	And then you add a button on each card.
+523000	525000	And you put it right here inside of the link.
+525000	529000	So you would just click on that and then you type in link.com.
+529000	532000	You know, whatever the case is, whatever the link is pasted in there, hit enter.
+532000	533000	And then there you go.
+533000	536000	So you would just go ahead and do that on both of them.
+536000	541000	And that just helps make this section feel a little bit more actionable because once the registration is open,
+541000	543000	then people are actually able to join.
+543000	548000	So once they get to the pricing section, now they have a little reminder to go join.
+548000	552000	And then you just again add the button link.
+552000	555000	Make sure that the button opens in a new tab as well.
+555000	557000	Click yes.
+557000	559000	And then there you go.
+559000	561000	And then same here button opens a new tab.
+561000	567000	Click yes.
+567000	570000	And then once you're done adding the buttons to those pricing cards,
+570000	574000	you can just go up here and you can click publish and update once more.
+574000	577000	Now lastly, this one is a little bit tricky.
+577000	580000	It's going to be updating the footer.
+580000	585000	Now the footer also has to change when it's time to open up registration.
+585000	591000	And so I am going to...
+591000	596000	Now the last thing that you're going to have to do is you're going to have to update the footer.
+596000	604000	But there's a separate video on how to do this because it actually relates more to increasing the capacity of your memberships.
+604000	608000	So if it ever comes to be that you're not just opening up the season,
+608000	611000	but you're in fact increasing your capacity for memberships,
+611000	619000	then we have a couple of different changes that we need to make across the site in order to be more welcoming to a higher volume of people.
+619000	623000	So right off the bat, I think that's pretty much it.
+623000	628000	So for the membership registration section, when you're opening up the season or changing details about the season,
+628000	631000	all of that's going to happen right there.
+631000	635000	And then people are going to be able to click on memberships and they're going to see all of this information.
+635000	640000	But if you're going to open up the season to a more people than usual,
+640000	644000	then I encourage you to go check out that video that's attached as well.
+644000	648000	And that one will show you how to not necessarily open up the season,
+648000	654000	but how to sort of change the tone of the website to be more inviting to a wider capacity of people.
+654000	660000	And it involves making the primary button become a member instead of a member log in that kind of thing.
+660000	663000	So that's it for now.

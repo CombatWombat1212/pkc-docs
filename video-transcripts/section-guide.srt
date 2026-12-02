@@ -1,0 +1,124 @@
+1
+00:00:00,000 --> 00:00:30,000
+Hey, PKC. Today, I'm going to be taking you through the section guide. Now, this is just a more detailed look at every section that is included on the website. There's nothing actionable here really. It's just so that you know what it is and where everything is. And if you ever need to see all of the different pieces of the website or you're curious to see everything that's been included, I have included a document that shows you all of the different components that we have designed and built for your website, for your reference if you ever want to take a look at it.
+
+2
+00:00:30,000 --> 00:00:59,000
+Now, that exists under the section guide here. Design pages, you can see that there's pages and there's design pages. Now, the design pages are basically internal documents that aren't actually published to the website. And they kind of just act as like a visual guide for different subjects, depending on what you're using Framer for. And what I have chosen to use one of them for is this section guide, which breaks down every component that we've designed and built for the site.
+
+3
+00:00:59,000 --> 00:01:15,000
+Now, to start things off, I'm just going to take a moment to say, okay, what do I mean by the sections? The sections are the different Lego blocks that are used on the website here. I say Lego blocks because you ultimately are able to rearrange and control these however you might want.
+
+4
+00:01:15,000 --> 00:01:22,000
+But we hope that you guys won't be doing too much of that and we've kind of prepared you a website where that's not necessary.
+
+5
+00:01:22,000 --> 00:01:32,000
+You know, we've hopefully answered all of the questions that were needed by the time of launch and left flexibility for the future. So you won't have to go in and like make changes.
+
+6
+00:01:32,000 --> 00:01:45,000
+We don't want you like redesigning anything or designing new sections, of course, because this tool isn't really made for that. This tool is just made for you to be able to edit content, edit images, edit links, that sort of stuff.
+
+7
+00:01:45,000 --> 00:01:59,000
+So you can see here there's this section here, which is kind of an image on the left and some text on the right. And if I go over here just as an example to the layout section, and I can see that there's an option that says left aligned and then right aligned.
+
+8
+00:01:59,000 --> 00:02:06,000
+You know, I'm changing it in a predetermined way. These are different designs that we've given you that you can play with.
+
+9
+00:02:07,000 --> 00:02:15,000
+This section here is another one I believe it also has like different variations that has a light version and a dark version.
+
+10
+00:02:15,000 --> 00:02:24,000
+The dark version just also requires that you change the color of the background. So there you go. There's all these kinds of different controls that you can do.
+
+11
+00:02:24,000 --> 00:02:32,000
+And so if you ever just want to see what all of the different options are and all of the different section blocks that have been included with this website that we've made for you.
+
+12
+00:02:32,000 --> 00:02:37,000
+Then that exists under the section guide. So let's load that up and see what it looks like.
+
+13
+00:02:37,000 --> 00:02:46,000
+So the section guide is one big long document that just includes everything to do with the website all of the different building blocks in case you ever want to see them in one place.
+
+14
+00:02:46,000 --> 00:02:58,000
+So first off is the hero section on the homepage. And the way that it works is you're going to see the default, which is how it looks when you first bring it in and it has no content in it whatsoever.
+
+15
+00:02:59,000 --> 00:03:10,000
+And then we have an example of it being used, which in this case shows off the written content inside of it and the images and stuff.
+
+16
+00:03:10,000 --> 00:03:22,000
+And then here is another example where we have the hero secondary again the hero is the top section that appears at the very beginning of a web page when you first loaded up.
+
+17
+00:03:22,000 --> 00:03:29,000
+And as we can see here, this is the example for all of the other pages outside of the homepage.
+
+18
+00:03:29,000 --> 00:03:36,000
+So we can see here that this is what the secondary hero looks like. I call it secondary because it's not the one on the homepage.
+
+19
+00:03:36,000 --> 00:03:42,000
+Whoops, there we go. So we have the version with an image and the version without an image.
+
+20
+00:03:42,000 --> 00:03:51,000
+These are two different versions depending on the page. And here's one with demo content placed inside of it. And here's one with just basic generic text.
+
+21
+00:03:51,000 --> 00:03:57,000
+Now, I'm not going to go through each one of these. I just kind of wanted you to understand where they are and what to do with them.
+
+22
+00:03:57,000 --> 00:04:10,000
+This is another example where we have a section, which is the split between content on the left and image on the left and then written content on the right.
+
+23
+00:04:10,000 --> 00:04:18,000
+And then there's a version of it with a background color. There's a version of it with these little flowers going on or these stars rather sorry these little sons.
+
+24
+00:04:18,000 --> 00:04:29,000
+And then there's also a version that might have these little statistics that appear down below. And there's also one that might have buttons or these bullet points.
+
+25
+00:04:29,000 --> 00:04:37,000
+There's one with the bullet points. There's one with buttons. And I'll even just to enable one of those so you can see what that looks like.
+
+26
+00:04:37,000 --> 00:04:44,000
+This is the one that has, and we turn off the decorations because this one has the background color.
+
+27
+00:04:44,000 --> 00:04:52,000
+And this is what that might look like. This is it with buttons. This is it with a description or with little bullet points.
+
+28
+00:04:52,000 --> 00:05:06,000
+And again, that just kind of shows you everything that's included with your website all in one place for no other reason really then curiosity and the sake of having a complete view of everything that you guys that has been included in this project.
+
+29
+00:05:06,000 --> 00:05:12,000
+Just in case you need to see it all in one place and kind of know what your options are and what the different designs are that were provided.
+
+30
+00:05:12,000 --> 00:05:19,000
+So that kind of goes through the section guide. Again, nothing actionable here. It's just a little rundown of everything that's included in your website.
+
+31
+00:05:19,000 --> 00:05:25,000
+Feel free to poke around or don't you don't have to worry about this one. It's just in case you're curious.
+

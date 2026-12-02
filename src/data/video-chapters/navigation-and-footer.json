@@ -1,0 +1,16 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Edit Navigation & Footer",
+  "previewSrc": "/videos/nav-and-footer.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "1:13", "title": "The Site Menu table" },
+    { "time": "4:57", "title": "Where links go" },
+    { "time": "6:34", "title": "Example: adding a link and a dropdown" },
+    { "time": "9:54", "title": "Publishing, reordering and removing" },
+    { "time": "12:47", "title": "Footer columns and legal links" },
+    { "time": "15:54", "title": "Social media links" }
+  ]
+}

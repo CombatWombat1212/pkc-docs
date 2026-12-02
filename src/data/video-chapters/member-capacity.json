@@ -1,0 +1,15 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Increase Member Capacity",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "1:39", "title": "Navigation bar: Become a Member" },
+    { "time": "5:50", "title": "Homepage hero buttons" },
+    { "time": "7:16", "title": "Reviewing the homepage copy" },
+    { "time": "10:04", "title": "Call to action and member stats" },
+    { "time": "12:05", "title": "Footer call to action on every page" },
+    { "time": "16:57", "title": "Wrapping up and publishing" }
+  ]
+}

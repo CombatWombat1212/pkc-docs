@@ -1,0 +1,298 @@
+start	end	text
+0	30000	Hey, PKC. Today I'm going to be walking you through how to edit the pages of your website. Now, this relates to text and images mainly. There is also going to be some small layout tweaks that you're going to have in your control and some small options to the styling and that sort of thing. But we won't be diving very deep into that because everything in that way should pretty much be set and, you know, good to go for the time being.
+30000	55000	So this is mostly just going to be about, again, text, images, some small styling, things, that sort of thing. So let's get into it. Right off the bat, you're going to be here on the Projects tab. Once you logged in, once you're logged in. So let's go ahead and click on PKC and let's get into that once it loads here.
+55000	71000	Right. So now that we're here, I'm going to show you all of the different ways to edit a page. So I'm going to start off on the home page here. And I'm going to be careful not to edit anything on the live site. Now that we've got all the copy, set and stone.
+71000	84000	So I'm basically just going to go down and talk about all of the different elements that you can edit and how to edit them. So first and foremost, let's talk about the hero section.
+84000	93000	I'm going to not discuss the navigation bar or the announcements bar and that sort of thing and the footer as well.
+93000	104000	Because those are things that you edits using the CMS and I have a separate video dedicated to updating the header and the footer or sorry, the navigation bar and the footer. That's going to be its own video.
+104000	108000	So I'm going to be worried and said about just playing content.
+108000	114000	So what I'm going to have you do is I'm going to have you click on the section that you would like to edit.
+114000	118000	I'm going to pick a slightly less important one just for the sake of example.
+118000	125000	It's going to be a lot more common that you might edit a section like this that just has some basic content on it that might need to change in the future.
+125000	134000	For example, public courts available for nonmembers. If one day comes where no longer public courts are no longer available, then this would have to change.
+134000	139000	And you would either have to get rid of it or add different messaging. So I'm going to show you how to do that.
+139000	147000	So first thing is I'm going to click on it. And once I've clicked on it, you'll see that there's like a purple highlight around it that shows that I've selected it.
+147000	156000	The other way that you can tell that it's been selected is if you go over to the layers tab over here, you can see this section here called content image paragraph is currently selected.
+156000	162000	That's the sort of under the hood behind the scenes name for this layout, this block here.
+162000	170000	This one is called content image paragraph. Just as another example, this one is called the feature card and this one is called the carousel.
+170000	176000	So there's just these sort of different names in the web design world and they're all kind of organized based on that.
+176000	182000	So if I come over here and I need to edit this content, then I'm going to click on it, make sure it's selected.
+182000	188000	And then I'm going to go over here to the sprite side panel. Now there's going to be a lot of scary settings that you don't have to worry about.
+188000	197000	You can ignore everything going on up here and you can pretty much scroll down to right where it says content image dash paragraph.
+197000	205000	Now this is going to show you all of the different options that relate to the component or the block or the section that you have selected.
+205000	208000	In this case, it's this one right here.
+208000	216000	Now going down this list, you can pretty intuitively discover on your own what each option does.
+216000	221000	Each one should have a pretty prominent visual impact once you interact with it.
+221000	224000	So you should be able to see like what kind of options are at your disposal.
+224000	228000	Again, we don't recommend changing these options dramatically or willy nilly.
+228000	232000	So you're pretty much just going to be doing it for the sake of updating content.
+232000	239000	But just to walk through how you interact with it, I'm going to come over here and I'm going to start off with a variant.
+239000	241000	Variant is a good example to look at.
+241000	248000	So there's some cases where this has like an interesting background shape instead of having no background at all.
+248000	255000	You can see right now what kind of just melts into the background, but there's a variant of it where it has this kind of background shape going on.
+255000	261000	And if I click on ribbon, you can see it appear in that way with its background shape.
+261000	269000	This is an entirely separate component that's been designed and grouped together and you're able to switch between them based on where you're using that block.
+269000	272000	Now again, I don't recommend doing this willy nilly at all.
+272000	275000	It's just to show you where it is and how to do it.
+275000	284000	And then this is a perfect time to look at the decorations down here or the other toggle options that we can see here, one of them being decorations.
+284000	286000	That is the name for the little sun icons.
+286000	290000	And I can get rid of them with this little on and off switch.
+290000	293000	I'm going to change this back to default.
+293000	296000	And then you can see I can show and hide the decorations.
+296000	302000	I can also show and hide these little statistic options at the bottom, bullet points and buttons.
+302000	307000	Now if you're ever wondering like how do I add a button to this section, that's exactly how you do it.
+307000	312000	You click on it and then there's the option down here that says show buttons and you click yes.
+312000	319000	And then if you don't want there to be multiple buttons, you just have to delete the text in one of them.
+319000	325000	So for example, if you only need a section with one button and then you see button one typed in already, you can go over to button two.
+325000	332000	And it just said a second ago, it said button two and then I can delete that and hit enter and then it'll go away.
+332000	336000	So you don't have to worry about only having one button.
+336000	343000	Or if you only one one or you want to both are available to you, but you can't do more than that because it would start to sort of break the design.
+343000	345000	So we haven't alive for that.
+345000	347000	So I'm going to hide the buttons.
+347000	352000	Once again, just to show you there, like some options exist for different components based on what you might need to use them for.
+352000	356000	So this one has bullet points that it can show or hide.
+356000	362000	It also has statistics that it can show or hide and it has the little dancing sun decorations.
+362000	368000	The statistics are also unique in that they have two different little styles, I believe.
+368000	374000	So if I show the bullets or sorry, not the statistics, the bullets, the bullets have two different styles.
+374000	379000	I'll show you one with description and one that's like more of a simple list.
+379000	386000	So you can see one has like a title with descriptions and there's one with no descriptions, which is just a simple title.
+386000	392000	This is not something that's like you're going to be changing it every day, but this is included in how to edit stuff.
+392000	394000	So I'm going to hide that for now.
+394000	399000	And now I'm going to explain how to edit the text on this and every other component.
+399000	407000	When you're looking at this list of elements, you're pretty intuitively going to be able to see what text is going where.
+407000	411000	So for example, this spot here is labeled eyebrow and says guests and visitors.
+411000	413000	Now you can type anything.
+413000	416000	I'm going to copy that so I don't lose it.
+416000	419000	Type whatever you want.
+419000	422000	And hit the exclamation mark. There you go.
+422000	426000	And you can see that the eyebrow text, which is what we call that, updates.
+426000	434000	That's not something that I recommend changing because those were chosen based on like the category or the topic or the subject matter of the section.
+434000	441000	So those were chosen intentionally, but if there's a spelling mistake or something needs to be edited, then for sure.
+441000	443000	Otherwise, we have the heading here as well.
+443000	449000	Public courts available for nonmembers say that there was some kind of error and like, oh, we didn't actually need a hyphen there.
+449000	452000	You can see that there's a hyphen and I got rid of it.
+452000	456000	Then I hit enter and you can see that it just updates automatically.
+456000	458000	I hit enter and now it's back.
+458000	461000	So it's very simple. You pretty much just edit this text here.
+461000	465000	And then you'll see it reflected on the live page right away.
+465000	467000	On Parkinson's record center.
+467000	472000	Here we can see that just by reading it, we can kind of infer that like, oh, this is the body text down here.
+472000	474000	And it even says body right there.
+474000	478000	So I'm going to add some test text here.
+478000	480000	Test text.
+480000	482000	Can't type today. There we go.
+482000	485000	And you can see it's been added to the very end of that block.
+485000	488000	Now, this is all well and good.
+488000	493000	But if I go over to the live website, I'm going to see that it's probably not available.
+493000	496000	So I'm just going to scroll down.
+496000	499000	And looking at him say, okay, I progress from my side blah, blah, blah, blah.
+499000	501000	But there's no test text at the end.
+501000	505000	That's because you need to publish your changes every time you make an update.
+505000	508000	So right now, I've typed in test text.
+508000	511000	And in order to actually see that on the live website,
+511000	515000	and it's come up here, I need to click publish and update.
+515000	520000	And I come over here, refresh.
+520000	522000	And there it is, test text.
+522000	526000	And that could be like we've talked about any change, you know,
+526000	529000	whether that was a change to the hero text up here or the heading text up here,
+529000	532000	or the body text down here, that kind of thing.
+532000	536000	No matter what it is, you just edit it in the little box associated with it.
+536000	540000	You click enter and then you click update.
+540000	542000	Same goes for the images.
+542000	544000	You go over to graphic here.
+544000	547000	You can even see that there's a little preview of it.
+547000	551000	And then once I click on it, I'm going to be able to choose image.
+552000	556000	And then I'm going to be able to go over here where am I keeping the images,
+556000	560000	keeping them in media.
+560000	562000	And then inside of there, I'm going to go photos.
+562000	565000	And here's all of my PKC photos, of course.
+565000	569000	I would just like pick a different one and upload that.
+569000	570000	And that is where it would land.
+570000	572000	You would see it change live on the website.
+572000	574000	And just like I talked about with Carly,
+574000	576000	these are going to be automatically optimized as soon as you upload them.
+576000	580000	So you don't have to worry about the file size of the image that you're uploading.
+581000	585000	So that's how you edit any of the different text on the sections.
+585000	588000	So you can see if I come over here, click on this one.
+588000	590000	It's going to jump me back up to the top.
+590000	593000	And there's going to be all this stuff once again that I don't need to worry about.
+593000	594000	And then I'm going to scroll down.
+594000	597000	And I'm going to see once again, we have some light styling options.
+597000	599000	And we have some text options.
+599000	602000	The text options should usually be at the top.
+602000	606000	So in this case, I can show and hide this little illustration,
+606000	608000	which is the little bouncing ball in the back.
+608000	610000	I can show and hide the button.
+610000	613000	In case you need a section that doesn't have a button.
+613000	616000	And then it can also change the text on that button.
+616000	620000	And change the link for that text, all that stuff.
+620000	623000	Then once we're looking at that,
+623000	628000	we can of course also see the copy here.
+628000	631000	eyebrow text.
+631000	634000	And now we can see that the eyebrow text appears.
+634000	637000	But if I get rid of it, then it goes away.
+637000	641000	And it also kind of, you know, doesn't take up any space once it's gone,
+641000	643000	which is a nice touch.
+643000	646000	So that's how you would edit this section down here.
+646000	648000	We've already seen this, but this one has statistics.
+648000	651000	And you can see that those statistics live inside of a list.
+651000	653000	When I talk about the statistics,
+653000	655000	I'm talking about these elements down here,
+655000	658000	which you can turn on and off in this section with these show stats.
+658000	661000	No, yes, no, yes.
+661000	666000	And that will allow you to edit these options here.
+666000	669000	Now, you can see that these ones kind of exist in a list.
+669000	672000	And you might see this in a few different places.
+672000	677000	This being an important one, where basically it's like a group of like,
+677000	679000	oh, I'll just show you.
+679000	682000	If I click on it, we have a pairing of information.
+682000	689000	And then this list here is a list of many fields at once,
+689000	690000	if that makes sense.
+690000	693000	It's a list of multiple fields at once.
+693000	700000	So we have value and name that applies to statistic number one and statistic number two.
+700000	702000	Value is 700 plus.
+702000	704000	So if I say 7,000,
+704000	706000	that you can see, then it updates right there.
+706000	709000	And I would just have to publish those changes and get rid of that.
+709000	714000	And then name is the text that goes down here.
+714000	717000	And then that's the same for this element here.
+717000	719000	70, there it is.
+719000	721000	And junior members, there that is.
+721000	726000	So this exists a little bit differently because they're actually a list of groups of variables,
+726000	731000	really, instead of just being in this sort of layout here,
+731000	735000	where you can see them all in one organized list.
+735000	739000	These kind of exist in like a sub list of their very young.
+739000	741000	And then the same goes for the bullet points.
+741000	745000	So if I hit show here, or rather, that's the buttons.
+745000	747000	Bullet points, there we go.
+747000	750000	Now I'll turn off the statistics just so we can focus on that.
+750000	754000	You can see that it's once again hidden inside of this little menu here.
+754000	755000	And you just click on it.
+755000	759000	And then you go text and then description.
+759000	761000	And then I'm going to hide that again.
+761000	762000	Show bullets off.
+762000	766000	Show statistics back on.
+766000	768000	Just as another example, I'll click on this one here.
+768000	771000	And you can see that, again, underneath this component section,
+771000	773000	we can see all of the things that there are to edit.
+773000	777000	You'll never have to worry about any of the other settings here, just these ones.
+777000	782000	So photo number one, photo number two, photo number three, plain and simple.
+782000	786000	If I click on it, I can click on choose image and I can upload a new one.
+786000	788000	So it's all very straightforward.
+788000	791000	Under the find us section, same details as the others.
+791000	796000	You're going to see all of the options for what you can edit within a section from this little table.
+796000	800000	So eyebrow, which says location, you can see it's present right there.
+800000	803000	The find us also right there.
+803000	807000	I can write anything.
+807000	809000	Then once again, that's going to update.
+809000	811000	Go back, click enter.
+811000	813000	There you go.
+813000	817000	The map embed, that is where this link is coming from here.
+817000	821000	And then that might change in the future, but that's not something that's too difficult.
+821000	823000	You basically just have to copy this link from Google.
+823000	829000	But yeah, that's not something to worry about right now, because that will be pretty far out when you're editing that.
+829000	836000	But when the day does come, you basically just have to visit Google Maps, click on a location.
+836000	839000	And then there's going to be a button somewhere that says copy embed.
+839000	843000	Or you can Google how to get embed link from Google Maps.
+843000	844000	It's pretty simple.
+844000	847000	And then you'll just paste that in here.
+847000	851000	Now from there, once again, we have a list here of points.
+851000	853000	And that would be these items here.
+853000	855000	So there's a little map pin icon.
+855000	857000	You can see that there's the icon there.
+857000	859000	The heading and the description.
+859000	865000	And that is going right there.
+865000	871000	And then after that, you're going to take a look at the hours here, which can be edited just as you would expect.
+871000	873000	You just enter text in here.
+873000	875000	And all of that's pretty straightforward.
+875000	879000	So I'm just going to keep on pushing and make sure that I'm not missing any kind of other exceptions.
+879000	885000	The other option here is the sponsors or the other section here is the sponsor section.
+885000	889000	And you can see that all of them, once again, are in a relatively intuitive list.
+889000	891000	So gold sponsors list.
+891000	892000	That's the section up here.
+892000	897000	It can be seen up here, London Drugs, three point capital, Pickleball Depot.
+897000	899000	These are all of their logos.
+899000	903000	And these are all of the sections here.
+903000	906000	And you're able to edit each little panel and the link that it takes you to.
+906000	910000	And then you can see that for the gold, the silver, and the bronze.
+910000	912000	And you can add or remove these as you need to.
+912000	914000	And then importantly, you can also rearrange them.
+914000	918000	So for example, if you wanted to put Kobo at the bottom, you can do that.
+918000	921000	And you can see it updates down there at the bottom.
+921000	924000	So I can bring it back up right to where it was.
+924000	926000	Just going to make sure that put it back where it was.
+926000	928000	Ah, it was underneath bracket.
+928000	929000	There you go.
+929000	930000	Okay, cool.
+930000	934000	Now I'm going to show you one other method for updating things on the website.
+934000	936000	And this is going to be a really useful one as well.
+936000	942000	So what you're going to do is you're going to land here on the PKC Framer page.
+942000	946000	Like any any website that you're trying to edit or any page that you're trying to edit.
+946000	948000	So right now I'm on the homepage.
+948000	951000	I could go to membership ways to play any of that kind of stuff.
+951000	956000	But I'm going to stay on the homepage for now because it tends to be a good example one to look at.
+956000	960000	And I'm going to hit the play preview button here.
+960000	962000	And I'm going to look.
+962000	964000	Oh, I'm sorry.
+964000	966000	It's actually not on the play preview.
+966000	968000	You actually go to the live website.
+968000	970000	So if you click on publish.
+970000	973000	And then you click on the website link here.
+973000	977000	Which right now says wandering square, not framer.app, you know, whatever it is.
+977000	979000	And you come over here to the live website.
+979000	983000	You're going to see a little icon here that says edit content.
+983000	987000	This is actually the number one method that I.
+987000	992000	I might recommend that you use because it actually is a really easy way to edit things
+992000	996000	while kind of not having to worry about any of the other noise going on.
+996000	999000	So you click on here, you go edit content.
+999000	1002000	And then you can just kind of scroll down.
+1002000	1005000	And you can see a section that you want to edit.
+1005000	1007000	So let's see the clinics and coaching section.
+1007000	1008000	But click on that.
+1008000	1013000	Then the same panel that I just showed you actually appears all by itself over here.
+1013000	1017000	Which is super easy to edit because you don't get all of the extra noise that way.
+1017000	1024000	So for example, if I want to edit this section here and type in some body text.
+1024000	1026000	Then I can do so.
+1026000	1031000	And you can see it appears down here underneath the heading right where it's supposed to.
+1031000	1033000	And then I can edit that.
+1033000	1034000	And there we go.
+1034000	1038000	And then once I'm done, I would just hit finish and publish once again.
+1038000	1041000	But this is a really good way to edit the website visually.
+1042000	1044000	Ignore the issue happening with the navigation bar.
+1044000	1047000	I've explained that in other videos. It's just a tricky quirk.
+1047000	1049000	But it doesn't happen on the live site.
+1049000	1051000	That's the important part.
+1051000	1057000	And then once again, I can click on here and I can see all of the options that I was presented with before.
+1057000	1063000	The only difference here is that you aren't able to see some of the stylizing options that I showed you.
+1063000	1066000	And that's why I wanted to start with that version.
+1066000	1072000	So you can see that I've lost the ability to show statistics and to show buttons on this page.
+1072000	1076000	And that's a little bit weird. It's another limitation of framework.
+1076000	1081000	This menu is perfect just for editing text and that sort of thing.
+1081000	1090000	So if you just need to make a quick edit, editing like the eyebrow text or the heading or the body, then I would just do that here.
+1090000	1103000	So in this menu where you're basically just like clicking on the live site, it's a much easier way to just do an image swap or a text swap or that kind of thing.
+1103000	1105000	That pretty much covers it.
+1105000	1115000	I'm trying to think if there's any other sections here that would be a good example, but pretty much all of the sections on the website are going to look exactly like I showed you where if you click on it.
+1115000	1122000	This one is one of the ones where having the extra options is actually very important because not all of them are showing up here.
+1122000	1124000	So I'll show you that one as an example.
+1124000	1128000	But again, if you just click here, you can see like here's the text that appears down here.
+1128000	1131000	Here's the text that appears on the head of the card, all that stuff.
+1131000	1137000	So this is a really great way to make like a quick edit, but sometimes not everything is going to be available from this page.
+1137000	1140000	And that's why I showed it second.
+1140000	1148000	And if I wanted to edit those cards, once again, I would just come here and I would click on it, scroll down to where there's all of the settings here.
+1148000	1151000	And you can see that my list of cards is right here.
+1151000	1157000	And then I can click on those and I can edit the cards as I've been showing you up until now in this little pop out menu.
+1157000	1159000	And I can also rearrange them this way.
+1159000	1164000	So you can see I just swap to drop in the leagues, swap it back, super simple.
+1164000	1172000	So with that being said, that's actually going to cover all of the basic content editing as far as images and text goes.
+1172000	1178000	I'm now going to move on to editing more niche items.
+1178000	1187000	So for example, the coaches page, the coaches page is a standout because the coaches page is powered by the CMS.
+1187000	1196000	So I'm actually going to break this off into its own video now that I think about it.
+1196000	1202000	Yeah, I'm going to go ahead and I'm going to explain this one in another video. So we'll just leave it at that.
+1202000	1205000	So that has been how to edit the content on the website.
+1205000	1215000	And once again, just to show you on a different page, if I click on someone else, these all work exactly the same except with their own options, depending on the nature of the component.
+1215000	1220000	So if I come over here, I can see that there's a card list, each corresponds to one of these three.
+1220000	1226000	And then again, I can rearrange them all that same sort of stuff. I can edit the text within them.
+1226000	1231000	I can edit the image within them by clicking on the image. So super simple.
+1231000	1242000	All right, so I'm going to leave it at that and I will pick up where I left off in a following video that covers how to edit the coaches pages specifically.
+1242000	1245000	All right.
+1245000	1247000	Close that and...

@@ -1,0 +1,1529 @@
+WEBVTT
+
+00:00.000 --> 00:30.000
+Hey, PKC. So if you're watching this one, you're probably watching from the future where you guys have some kind of major update to make. So what I'm going to be talking about today is how to update the locations on your website. So all of these updates are going to be split into a couple of different videos. There's going to be ones on updating your memberships and ones on updating the locations. And so today we're going to be talking strictly about how if you now have more than one location, this is how you would go about updating it.
+
+00:30.000 --> 00:57.440
+So we're going to start off by logging into Framer and going into the PKC section here. Okay, so to start off, we're basically just going to be covering any mention of the new facility coming soon or any mention of their only being one location. So to start off, let's just go from top to bottom. So we're on the homepage here. And we can see that right off the bat, we have to update the announcement bar.
+
+00:57.440 --> 01:23.440
+Now there is an entire video on how to update the announcement bar, but it's as simple as updating any other piece of content. You can just ignore all of these style settings and then scroll down. And then here you have some messaging that you can change as well as a new link. So my recommendation would just be to flip this into being like new facility, open now, you know, something like that. And then
+
+01:24.160 --> 01:32.320
+having like the messaging across the board just kind of switch from one that's anticipating a new location to one that's excited that we're opening a new location.
+
+01:32.600 --> 01:41.520
+So I would just say new facility open now, something to that effect, maybe even an exclamation mark, you know, it's an exciting time. I'm going to undo that.
+
+01:41.920 --> 01:51.840
+And then of course, that's still going to take you to the new facilities page, but we're going to update that as we go forward as well. So step number one is going to be updating the announcements block here.
+
+01:52.640 --> 02:21.120
+Then we're going to move down the hero section and take a look down here where we have the location listed as Parkinson rec center. We also have the seasonal details listed here. Now, the fact that like the indoor facility is still going or the outdoor facility, rather, is still going to be seasonal is important. But at the same time, since we don't want to clutter up this space too much, I would recommend just getting rid of the seasonal details for the time being.
+
+02:21.360 --> 02:42.360
+And then having another location that we can add here. So we would just go click add underneath info points. That's where we have the details for in the hero section. So once again, we're coming over to the right style side. We're ignoring all of this stuff. We're scrolling down to where it says hero primary and then component.
+
+02:42.760 --> 02:52.360
+And then we go down to info points, which is what these little guys are called over here. It says Parkinson Recreation Center and the example point that I've now added.
+
+02:52.920 --> 03:01.120
+And then we're just going to go click into the new point. You can add another one by clicking add. You can remove them with the little X. So I'm going to add another one.
+
+03:01.520 --> 03:09.920
+And then I am going to click on this button here to select a new icon. And then I'm going to type in, I believe it would be pin.
+
+03:10.600 --> 03:20.120
+And then with pin, we're able to select another location here. So we're just going to grab the location icon. Perfect. And then for the text.
+
+03:20.120 --> 03:49.920
+We can write the I'm forgetting the name of it. I believe it's. Oh, forgive me for forgetting the name off the top of my head. But I believe it was on like Peno Street or Peno Avenue. So I'll just say for the sake of example, 55 Peno Avenue. Right. And then that can be one. And then for the other one where it says Parkinson Recreation Center.
+
+03:50.120 --> 04:06.000
+I might also change that to be an address or maybe even say indoor play indoor play Parkinson Recreation Center. And then we can have outdoor play.
+
+04:07.000 --> 04:14.000
+There. So I might do something like this where you actually specify that one of them is indoor play and the other one is outdoor play.
+
+04:15.000 --> 04:25.000
+It looks a little bit busier than it did before. But I don't think it's too bad. And I think it still gets the message across. So I think having something like that is definitely important. So just writing.
+
+04:26.000 --> 04:39.000
+Yeah, you can either put like indoor facility at Parkinson Rec Center and the outdoor facility here, or you can just do two addresses or something like that. But I think this is probably the right way to go about it.
+
+04:39.000 --> 04:53.000
+And then if you want, you can just add in if you look at the Parkinson's Rec Center example, you can see that we've added in a Google Maps link for where to find Parkinson's Recreation Center. So I would just go ahead and do that as well.
+
+04:53.000 --> 05:05.000
+Just go to Google copy the link to the address, paste it in here, and then click on open link and new tab set to yes. And then once you're done, it should look something like this.
+
+05:05.000 --> 05:20.000
+That indoor play happens here and the outdoor play happens here. And you can even make it a little bit more simple by saying indoor and outdoor like that to just keep things a little bit, you know, more lean.
+
+05:21.000 --> 05:32.000
+Or if you wanted to, you could also remove the address entirely and just say outdoor play facility or just outdoor facility.
+
+05:32.000 --> 05:46.000
+And then you could have the other one say indoor facility. There's a few different ways that you could do it. I recommend like maybe just keeping it the way that we had it where it just said like indoor and then outdoor.
+
+05:46.000 --> 05:53.000
+I think that's probably the one that makes most sense is indoor Parkinson's Rec Center, outdoor 55, you know, whatever the address is.
+
+05:53.000 --> 06:01.000
+So that's how to update the hero. I'm going to go back out of that, put it back to where it was. There we go.
+
+06:01.000 --> 06:08.000
+And once you've made the changes that you want to make, just make sure that you come over here, you click publish and then update.
+
+06:08.000 --> 06:11.000
+And then the changes will be live on the website.
+
+06:11.000 --> 06:25.000
+So now that we've updated the main announcement bar as well as the hero, we're going to also just go ahead and scroll down.
+
+06:25.000 --> 06:32.000
+We're just going to scroll down all the way past the let's play.
+
+06:32.000 --> 06:41.000
+You might want to add something to this list. If you wanted to add like indoor play to this list, that that could possibly be something to do.
+
+06:41.000 --> 06:46.000
+But then of course, we just have to design another one of these images. You can reach out to us for that.
+
+06:46.000 --> 06:51.000
+So yeah, it might be a great idea actually to add to this list as well.
+
+06:51.000 --> 06:58.000
+So to do that, you would just click in here and then you would just come over to the cards. You would add a new card.
+
+06:58.000 --> 07:06.000
+And then you would fill out all of the details. So say, for example, this is my new card and I wanted to call it indoor play.
+
+07:06.000 --> 07:16.000
+And then I would just pick the standard orange color here and then I bring it all the way up to the top.
+
+07:16.000 --> 07:23.000
+Orange color is a little bit off. I believe it was this one. This this component in particular is a little bit more complicated.
+
+07:23.000 --> 07:32.000
+It's a little bit more designed. So I would recommend reaching out to us to help with editing this one so that we can give you a new graphic and make sure everything lines up correctly.
+
+07:32.000 --> 07:38.000
+But you do technically have the control to edit yourself. So just to know that this is another point where you might need a new graphic here.
+
+07:38.000 --> 07:42.000
+And I do recommend adding, you know, a point for like outdoor and indoor play.
+
+07:42.000 --> 07:52.000
+So maybe you could reach out to us and we could talk about how to reframe this section and include both of those points here so that you can advertise that you have a new facility available by saying this is what you get out of it.
+
+07:52.000 --> 07:58.000
+You get indoor play and now there's outdoor player, your round activities. So possibly this section could use a nice little tone switch.
+
+07:58.000 --> 08:03.000
+So you can definitely reach out to us for that.
+
+08:03.000 --> 08:08.000
+I'm going to keep on scrolling here. Nothing, nothing, nothing.
+
+08:08.000 --> 08:15.000
+Of course, if this were to change, then you can go ahead and change that but to my knowledge public courts would still be available.
+
+08:15.000 --> 08:18.000
+Maybe the messaging around it needs to change though.
+
+08:18.000 --> 08:25.000
+Now the next thing that we're going to land on here is the call to action. Right now it says new expansion coming soon.
+
+08:25.000 --> 08:36.000
+So you would just want to change that to new expansion open now. I can show you what that looks like new or even just new facility open now.
+
+08:36.000 --> 08:47.000
+And obviously you guys have more than one, you know, upcoming expansion. It's the new facility and it's also the expansion to the current outdoor courts.
+
+08:47.000 --> 08:55.000
+And so if you're updating these one at a time, then I would just recommend saying like, for example, the outdoor courts are now open open.
+
+08:55.000 --> 09:16.000
+So you would say something like new expansion or new outdoor courts available.
+
+09:16.000 --> 09:20.000
+You know, something like that that speaks to the upgrade that has happened.
+
+09:20.000 --> 09:30.000
+And then if later down the road, you're announcing the new facility, then you would instead change it to like new facility open now.
+
+09:30.000 --> 09:36.000
+Something like that, something that's very actionable. And again, you can reach out to us for help with this copy if you need to.
+
+09:36.000 --> 09:43.000
+But this is something where depending on the announcement you're making, you're just going to want a short punchy headline that speaks to what is happening.
+
+09:43.000 --> 09:50.000
+So if the outdoor court expansion happens first, then you would come down here and you would speak to that.
+
+09:50.000 --> 09:55.000
+And if the new facility opens first, then you would come down here and you would speak to that instead.
+
+09:55.000 --> 10:04.000
+So I'm going to go ahead and undo that.
+
+10:04.000 --> 10:07.000
+Maybe it's easier if I go here.
+
+10:07.000 --> 10:13.000
+There we go. And I'm just hitting Control Z. Okay, perfect.
+
+10:13.000 --> 10:18.000
+The other thing you are going to want to do in this section is you're going to want to change the link.
+
+10:18.000 --> 10:26.000
+So if ever you're announcing something else, for example, right now it just says learn more and it takes you to the new expansion page.
+
+10:26.000 --> 10:34.000
+But if you ever want to change what that is redirecting to, then you would just come over here with the button link and you would select new facilities.
+
+10:34.000 --> 10:45.000
+So say, for example, you're announcing specifically the outdoor expansion, then you might click on here and select the expansion or the new facility, depending on which one is being announced.
+
+10:45.000 --> 10:51.000
+So if it was the expansion, you would click there and then that way the link would anchor you straight to that part of the page.
+
+10:51.000 --> 10:58.000
+Now with that being said right now for the time being, you're probably going to keep pointing people towards the new facility page.
+
+10:58.000 --> 11:02.000
+But if that ever changes and we add a new page, then that could be changed in the future.
+
+11:02.000 --> 11:23.000
+The other thing is that this is a really big deal, you know, like if it's new outdoor courts available available now, you know, if say, for example, you're making a statement like that with new outdoor courts being available, I would even move it up a little bit.
+
+11:23.000 --> 11:31.000
+And the way that you would move it up is you would come over here to where it says layers click on that and you can see that I've selected the banner.
+
+11:31.000 --> 11:38.000
+So I'm going to take the banner and I'm going to drag it all the way up to maybe about here.
+
+11:38.000 --> 11:45.000
+And then it had you can see that every section is a section and then a gap and then a section and then a gap.
+
+11:45.000 --> 11:50.000
+And so I just need to take the cap that went along with it, move it up there.
+
+11:50.000 --> 11:57.000
+And there you go, just bring it a little bit higher on the page so that you can announce that, you know, exciting new change sooner.
+
+11:57.000 --> 12:02.000
+And then we can kind of reframe the rest of it. Feel free to reach out to us for this kind of styling change.
+
+12:02.000 --> 12:13.000
+I don't recommend doing this like willy nilly, but definitely like come ask us if you want these kinds of changes made because I think it could make a big difference in making these kinds of announcements.
+
+12:13.000 --> 12:17.000
+And then, you know, because if it were me, I might like rearrange a couple of things.
+
+12:17.000 --> 12:26.000
+I might like do this instead, you know, have it be like separate those little icons because they're kind of busy, but again, these are all design decisions.
+
+12:26.000 --> 12:33.000
+So all that is to say, if you want to reach out to us to rearrange the page and make the announcement even louder, then you can absolutely do that.
+
+12:33.000 --> 12:39.000
+If not, then the tools are in your control to do it yourself as well, but I would recommend having some design input on that.
+
+12:39.000 --> 12:42.000
+So I'm just going to back out of everything.
+
+12:42.000 --> 12:47.000
+Biggest thing with having the design input is just making sure that all of the flow of the page still makes good sense.
+
+12:47.000 --> 13:00.000
+And, you know, you're still, you're still following all good design practices and making sure the page isn't too cluttered or anything like that.
+
+13:00.000 --> 13:08.000
+Just going to keep undoing here everything that I did.
+
+13:08.000 --> 13:14.000
+For some reason, I didn't move back these sections, so I just got to go ahead and do that myself.
+
+13:14.000 --> 13:16.000
+Yeah, looks right. Okay.
+
+13:16.000 --> 13:24.000
+So now that we have the new expansion coming soon, updated, possibly moved, changed the copy, changed the heading, that sort of thing.
+
+13:24.000 --> 13:25.000
+Maybe you've changed the button.
+
+13:25.000 --> 13:32.000
+We're just going to keep on going down the main homepage.
+
+13:32.000 --> 13:38.000
+And then the other thing that you're going to have to change is the location, because now it's very possible that you might now have two locations.
+
+13:38.000 --> 13:47.000
+So the way that this one works is you're going to go ahead and come over here to the Layers tab and go all the way down to where it says Feature Location.
+
+13:47.000 --> 13:55.000
+And then with this one selected by clicking on it or by clicking Feature Location over here, you're actually going to come over to the right side here,
+
+13:55.000 --> 13:58.000
+and then you're going to see where it says Styles Visible.
+
+13:58.000 --> 14:00.000
+You're actually going to turn it off by saying no.
+
+14:00.000 --> 14:02.000
+And then the section is going to disappear.
+
+14:02.000 --> 14:07.000
+And then you're going to come back over here and you're going to see one that says Feature Two Locations.
+
+14:07.000 --> 14:09.000
+And you're going to click on that.
+
+14:09.000 --> 14:11.000
+You're going to come right back over here where it says Visible.
+
+14:11.000 --> 14:13.000
+And you're going to click Yes.
+
+14:13.000 --> 14:18.000
+And now you have this section here that is built to house more than one location.
+
+14:18.000 --> 14:24.000
+And so once you have that, you can click on it and then just fill out all of the necessary details.
+
+14:25.000 --> 14:27.000
+The headings should all be correct already.
+
+14:27.000 --> 14:30.000
+It's going to say the outdoor play and the indoor play.
+
+14:30.000 --> 14:32.000
+You can switch those around if you want.
+
+14:32.000 --> 14:36.000
+All you would have to do is mention that, you know,
+
+14:36.000 --> 14:44.000
+change the title here to say indoor play and then just change the map here to point to the right location.
+
+14:44.000 --> 14:47.000
+And then change all of these details accordingly.
+
+14:47.000 --> 14:51.000
+And I think by the time you watch this, I'm actually going to switch them around.
+
+14:51.000 --> 14:56.000
+So let me just go ahead and do that because by default, if you guys are announcing a new location,
+
+14:56.000 --> 14:58.000
+the indoor one should be first.
+
+14:58.000 --> 15:00.000
+So I'm just going to do that now.
+
+15:00.000 --> 15:01.000
+Okay.
+
+15:01.000 --> 15:02.000
+So sorry.
+
+15:02.000 --> 15:03.000
+I hit it once more.
+
+15:03.000 --> 15:04.000
+But there we go.
+
+15:04.000 --> 15:07.000
+So that I didn't change anything.
+
+15:07.000 --> 15:11.000
+I just made it so that when you guys first look at it, you'll see that indoor play is first because,
+
+15:11.000 --> 15:16.000
+of course, you would want the new facility to be the one that's mentioned first because it's brand new.
+
+15:16.000 --> 15:19.000
+So yeah, you now have a section here that works with two different locations.
+
+15:19.000 --> 15:22.000
+And all you have to do is just go through and fill out all the details.
+
+15:22.000 --> 15:26.000
+You can see if you come over here to the style section, you scroll down.
+
+15:26.000 --> 15:29.000
+Then you're going to see everything that you would normally expect to see.
+
+15:29.000 --> 15:35.000
+So the little eyebrow text up here and the heading here where it says indoor play.
+
+15:35.000 --> 15:40.000
+And then here you can see that there's a couple of points where it says Parkinson rec center.
+
+15:40.000 --> 15:41.000
+There's the address.
+
+15:41.000 --> 15:44.000
+Of course, you would change this to be the new one.
+
+15:44.000 --> 15:49.000
+And then where it says active year round, that would be correct for the indoor facility, I assume.
+
+15:49.000 --> 15:52.000
+But it would be incorrect for the other ones.
+
+15:52.000 --> 15:58.000
+You just have to update that and then just change all of the hours to match your actual facilities.
+
+15:58.000 --> 16:06.000
+And then you just scroll down and it's a little bit weird, but basically it's just the same variables and the same fields to fill out a second time.
+
+16:06.000 --> 16:11.000
+So you can see that here is once again the heading heading to so outdoor play.
+
+16:11.000 --> 16:12.000
+There it is.
+
+16:12.000 --> 16:14.000
+And then the map for number two.
+
+16:14.000 --> 16:18.000
+And then the points for number two, which exists right there and there.
+
+16:18.000 --> 16:22.000
+And then the hours all for the second one as well.
+
+16:22.000 --> 16:27.000
+And then once that's done, it'll be good to go and you'll have two locations on the homepage.
+
+16:27.000 --> 16:33.000
+So for the time being, I am just going to go back up to once again visible and click no.
+
+16:33.000 --> 16:38.000
+And then come over here to feature location and click visible.
+
+16:38.000 --> 16:39.000
+Yes, bring that back.
+
+16:39.000 --> 16:43.000
+So all that is to say that you're going to have to update that location.
+
+16:43.000 --> 16:53.000
+Next, I'm going to go ahead and move on to a big topic, which is the new facilities page, which of course is going to have lots of different changes.
+
+16:53.000 --> 16:58.000
+That mostly refer to like the tone and the framing of everything.
+
+16:58.000 --> 17:01.000
+So first of all, it's going to be the hero section.
+
+17:01.000 --> 17:03.000
+We're going to want this to be instead of coming soon.
+
+17:03.000 --> 17:06.000
+Of course, open now, something like that.
+
+17:06.000 --> 17:11.000
+So new facility, new facility, open now.
+
+17:11.000 --> 17:16.000
+Or even new expansion available now or that kind of thing.
+
+17:16.000 --> 17:20.000
+Just going to go back.
+
+17:20.000 --> 17:21.000
+Change that.
+
+17:21.000 --> 17:22.000
+So that one's going to be up to you.
+
+17:22.000 --> 17:26.000
+But again, it's just something that relates to like, hey, it's not upcoming.
+
+17:26.000 --> 17:28.000
+It's ready.
+
+17:28.000 --> 17:32.000
+And then in the description here, you're going to want to change that text as well.
+
+17:32.000 --> 17:36.000
+Saying something about how, you know, the expansion is ready.
+
+17:36.000 --> 17:37.000
+Come check it out.
+
+17:37.000 --> 17:39.000
+Something that's very inviting.
+
+17:39.000 --> 17:43.000
+Again, you can reach out to us if you need like marketing tips on what kind of language to use.
+
+17:43.000 --> 17:46.000
+But yeah, you're just going to want to update the hero.
+
+17:46.000 --> 17:54.000
+And then in addition to that, if the time comes that you have an image to show here of hopefully the new facility, then you just come over here to where it says layout.
+
+17:54.000 --> 18:01.000
+When you click on the hero, you scroll down, you come here where it says hero secondary layout and then go from no image to image.
+
+18:01.000 --> 18:11.000
+And then you can add a picture here using the little image button right there to kind of show whatever the image might be of the new facility once you have some media.
+
+18:11.000 --> 18:13.000
+So I'm going to go back to no image.
+
+18:13.000 --> 18:14.000
+So there you go.
+
+18:14.000 --> 18:16.000
+You would start by updating the hero section.
+
+18:16.000 --> 18:17.000
+All right.
+
+18:17.000 --> 18:20.000
+And then moving down the page, we're just going to keep updating everything.
+
+18:20.000 --> 18:24.000
+So right now, I'm just going to keep assuming that you are updating it for both locations.
+
+18:24.000 --> 18:29.000
+And then once I'm done here, I'll talk about what you can do if only one of those developments is ready first.
+
+18:29.000 --> 18:34.000
+So for example, the outdoor facility once that is ready to go.
+
+18:34.000 --> 18:40.000
+Or if the expansion to the indoor facility is ready first, I'm forgetting what the timeline is off the top of my head.
+
+18:40.000 --> 18:43.000
+But right now, I'm going to be talking about when both of them are ready.
+
+18:43.000 --> 18:47.000
+And then after that, I will talk about when only one of them is ready.
+
+18:47.000 --> 19:03.000
+So to start off, or to keep going here basically on the what's to come section, you're going to want to update the title here and maybe call it something more general like announcements.
+
+19:03.000 --> 19:07.000
+Maybe there we go.
+
+19:08.000 --> 19:10.000
+Yeah, I would just call it announcements.
+
+19:10.000 --> 19:20.000
+And then I would say that if this were to say like new facility open now, then one of them could be instead of building a new indoor facility.
+
+19:20.000 --> 19:25.000
+You could click over here and then open up the item here.
+
+19:25.000 --> 19:32.000
+And then where it says building a new indoor facility, you would of course put indoor facility open now.
+
+19:33.000 --> 19:35.000
+Or maybe not an explanation.
+
+19:35.000 --> 19:40.000
+But the idea here is that this section would become a little bit more general.
+
+19:40.000 --> 19:55.000
+So instead of saying what's to come, it would instead say something like announcements or new expansions, something like that.
+
+19:55.000 --> 19:58.000
+Maybe new expansions would be even better.
+
+19:58.000 --> 20:04.000
+And then for the indoor facility, we would just say indoor facility open now.
+
+20:04.000 --> 20:14.000
+And then for the expanding our current facility, we would say new outdoor courts available.
+
+20:14.000 --> 20:24.000
+Something like that where we would change the language and we would change what's being talked about in the body text here to kind of reframe it around not what is upcoming, but what has happened.
+
+20:24.000 --> 20:29.000
+And I'm just going to back out of that.
+
+20:29.000 --> 20:32.000
+So there you go. You would change this to be a little bit more general.
+
+20:32.000 --> 20:37.000
+You would have the heading say something more instead of like what's to come.
+
+20:37.000 --> 20:41.000
+It could be, you know, rather, it should be okay.
+
+20:41.000 --> 20:45.000
+So if there is one new expansion coming.
+
+20:45.000 --> 20:51.000
+And you have multiple.
+
+20:51.000 --> 20:54.000
+Sorry, just losing my words here for a moment.
+
+20:54.000 --> 20:58.000
+Okay, so now we're going to start off with the new facilities page.
+
+20:58.000 --> 21:01.000
+This one is going to be a much bigger change.
+
+21:01.000 --> 21:06.000
+And I'm going to go through it like piece by piece to kind of break down what's going to be needed.
+
+21:06.000 --> 21:12.000
+And I'm going to cover all of the options for if only one of these developments is ready.
+
+21:12.000 --> 21:15.000
+And then if two of them are ready.
+
+21:15.000 --> 21:21.000
+So for example, the indoor facility is going to come after the expansions to the outdoor facility.
+
+21:21.000 --> 21:25.000
+So you're going to have to update this at one point when only one of them is ready.
+
+21:25.000 --> 21:29.000
+And then later on, you're going to have to update it for when both of them are ready.
+
+21:29.000 --> 21:35.000
+And so I'm going to go through this with the perspective that one of them is ready to announce.
+
+21:35.000 --> 21:42.000
+And then afterwards, I'm going to show you what it's like if two of them were to be announced.
+
+21:42.000 --> 21:45.000
+So the first thing that I would change is in the hero section.
+
+21:45.000 --> 21:48.000
+I would rename this page entirely.
+
+21:48.000 --> 22:01.000
+And instead of calling it new facilities, I would actually call it new expansions.
+
+22:01.000 --> 22:17.000
+Or rather like new, rather than new expansions, I would just say new facility, new facility, open now, exclamation mark.
+
+22:17.000 --> 22:23.000
+And then in the body text here in the paragraph, I would talk about how one of them is ready.
+
+22:23.000 --> 22:25.000
+And another one is still coming soon.
+
+22:25.000 --> 22:31.000
+So you might not need that exclamation mark. I keep putting them in there.
+
+22:31.000 --> 22:36.000
+And then if you have an image of that new facility or of the new courts, then I would just go over here to layout.
+
+22:36.000 --> 22:38.000
+And I would go from no image to image.
+
+22:38.000 --> 22:46.000
+And of course, you can now upload an image of either the indoor courts or the outdoor, either the indoor facility or the outdoor courts.
+
+22:46.000 --> 22:48.000
+And just kind of show it off here.
+
+22:48.000 --> 22:52.000
+So yeah, ideally, we will be adding an image to the section.
+
+22:52.000 --> 22:56.000
+And then I'm just going to move on from there.
+
+22:56.000 --> 23:01.000
+Okay. And then after we have that done, I'm actually going to make the changes live here.
+
+23:01.000 --> 23:13.000
+So if it's a new facility that we're announcing, then we're just going to say new facility, open now.
+
+23:13.000 --> 23:19.000
+Okay. And then we're going to change the body text here to again, just say that like one of them is ready.
+
+23:19.000 --> 23:31.000
+And then instead of the section saying what's to come, the section would say something more like.
+
+23:31.000 --> 23:35.000
+Okay. So now we're taking a look at the new facilities page.
+
+23:35.000 --> 23:38.000
+I've created a copy of it here. So don't worry about that.
+
+23:38.000 --> 23:44.000
+But I'm basically just going to be editing it with you live so that I can show you what kind of changes we need to make.
+
+23:44.000 --> 23:51.000
+So first of all, I'm going to talk about what the page should look like if you're announcing only one of these new developments.
+
+23:51.000 --> 23:56.000
+And then afterwards, I'm going to show you what it would look like if you're announcing two of these new developments.
+
+23:56.000 --> 24:03.000
+Because of course the outdoor facilities are going to be ready before the new launch of the indoor facility.
+
+24:03.000 --> 24:09.000
+So we're going to start by switching this around to announce one of them and have the other be coming soon.
+
+24:09.000 --> 24:14.000
+And then we're going to look at what it would look like if both of them are ready at the same time.
+
+24:14.000 --> 24:20.000
+So there's going to be multiple stages because of course you guys are going to have to launch more than one.
+
+24:20.000 --> 24:23.000
+Like in sort of stages because they're ready at different times.
+
+24:23.000 --> 24:26.000
+So to start off, we're going to look at the hero section here.
+
+24:26.000 --> 24:29.000
+Again, this is going to be if one of these expansions is ready.
+
+24:29.000 --> 24:33.000
+So say, for example, it is the new outdoor courts available.
+
+24:34.000 --> 24:41.000
+So we're going to come over here and we're going to click on the hero section and scroll down on the style section until we get to hero secondary.
+
+24:41.000 --> 24:51.000
+Now, if you have images of the new courts, then I would encourage you to select from no image to image underneath the layout settings and then add a picture in of what the courts look like.
+
+24:51.000 --> 25:01.000
+Then under the title, instead of new facility coming soon, it could be new facilities available now.
+
+25:01.000 --> 25:06.000
+So new facilities available now or new facilities open now, something like that.
+
+25:06.000 --> 25:15.000
+And then in the body text, I want you to mention that there is a new expansion being announced like we have new outdoor courts available.
+
+25:15.000 --> 25:21.000
+And there's something even more exciting to come, which is a new facility of our own coming very soon.
+
+25:21.000 --> 25:23.000
+So you kind of want to talk about both right now.
+
+25:23.000 --> 25:29.000
+Right now, it says we're undergoing two massive expansions in our offerings for both indoor and outdoor play.
+
+25:29.000 --> 25:39.000
+Instead, it would say something more to the effect of we're happy to announce our new outdoor courts and in the future, there's still a new facility to come.
+
+25:39.000 --> 25:42.000
+Something like that where we're kind of hitting on both of them still.
+
+25:42.000 --> 25:47.000
+And we're excited about the new chapter of the organization. That sort of thing is still a great message.
+
+25:47.000 --> 25:51.000
+We're going to scroll down from here and we're going to see the what's to come section.
+
+25:51.000 --> 26:00.000
+Now, this is how it looked before when you guys didn't have any of these expansions ready yet, but now you have one ready.
+
+26:00.000 --> 26:08.000
+So we're going to go ahead and we're going to change this from what's to come to announcements.
+
+26:08.000 --> 26:15.000
+And then under the article list, we're going to click on the first one and we're going to see that it says building a new indoor facility.
+
+26:15.000 --> 26:19.000
+Now, my assumption is that the outdoor facility is going to be ready first.
+
+26:19.000 --> 26:25.000
+So we're actually going to click on this and we're going to drag and drop it down below so that it now becomes second.
+
+26:25.000 --> 26:28.000
+And then the expanding our outdoor facility is first.
+
+26:28.000 --> 26:39.000
+And then we're going to click on that one and we're going to update it to new outdoor courts available now.
+
+26:40.000 --> 26:43.000
+And then we're going to have that be right there.
+
+26:43.000 --> 26:49.000
+And then we're going to update the body text here to say new outdoor courts available now, blah, blah, blah.
+
+26:49.000 --> 26:54.000
+You know, the specifics of what it will offer, for example, right now it says 24 new pickable courts.
+
+26:54.000 --> 26:58.000
+If that's still the case, then, you know, please keep that, you know, factual.
+
+26:58.000 --> 27:05.000
+And then I would update this picture as well to actually include a photo of those courts, as well as this one.
+
+27:05.000 --> 27:10.000
+So if you have a new picture of the facility and construction or if it's ready or that kind of thing.
+
+27:10.000 --> 27:13.000
+So this section is now going to be announcements.
+
+27:13.000 --> 27:18.000
+Now we're going to move on from there and we're going to say benefits for members and visitors.
+
+27:18.000 --> 27:20.000
+Now this one, we're going to go through a pretty big change.
+
+27:20.000 --> 27:22.000
+So let me walk through what I mean.
+
+27:22.000 --> 27:25.000
+We're going to split up the page a little bit more than we had before.
+
+27:25.000 --> 27:33.000
+So first of all, what we're going to do is we're going to take this and we're going to move it up.
+
+27:33.000 --> 27:37.000
+We're going to take this and we're going to move it to here.
+
+27:37.000 --> 27:42.000
+And I'm going to click over to my layers and I did that by just clicking and dragging it.
+
+27:42.000 --> 27:45.000
+Now you can see that there's these section gaps here.
+
+27:45.000 --> 27:48.000
+So I'm going to every section you might have noticed this in other videos.
+
+27:48.000 --> 27:53.000
+Each one of them has the section and then a gap and then a section and then a gap.
+
+27:53.000 --> 27:58.000
+So I just need to take the gap that goes with it, put one there.
+
+27:59.000 --> 28:01.000
+And then we need to just add in another gap.
+
+28:01.000 --> 28:09.000
+So I'm going to copy it with control C, come over here and click control V.
+
+28:09.000 --> 28:16.000
+It's moved me around a little bit. Sorry.
+
+28:16.000 --> 28:17.000
+There we go.
+
+28:17.000 --> 28:19.000
+So it's there, but it's not showing up.
+
+28:19.000 --> 28:26.000
+So I just have to come over here to where it says section gap and go over to spacing and then select 200 to give it a little bit more space.
+
+28:26.000 --> 28:29.000
+And then I'm going to shrink this one down as well.
+
+28:29.000 --> 28:30.000
+So there you go.
+
+28:30.000 --> 28:34.000
+Now we've like sort of changed the flow of the page where it says announcements.
+
+28:34.000 --> 28:40.000
+And then we have building a new indoor facility and then one for expanding our outdoor facility.
+
+28:40.000 --> 28:45.000
+Now what I'm going to do is I actually meant to put the outdoor facility first.
+
+28:45.000 --> 28:47.000
+So I'm going to switch those around.
+
+28:47.000 --> 28:49.000
+So I'm going to click and drag it up.
+
+28:49.000 --> 28:55.000
+Bring that one in and then bring this one down.
+
+28:55.000 --> 28:56.000
+So there you go.
+
+28:56.000 --> 29:04.000
+Now the outdoor facility is first and the indoor facility comes after.
+
+29:04.000 --> 29:07.000
+Okay. So now what we're going to do is we're going to talk about the new facilities page.
+
+29:07.000 --> 29:09.000
+Now this one's going to have a lot of changes to make.
+
+29:09.000 --> 29:13.000
+And I'm going to talk about it in a couple of different stages.
+
+29:13.000 --> 29:14.000
+Right?
+
+29:14.000 --> 29:18.000
+Because you guys aren't going to be your.
+
+29:18.000 --> 29:28.000
+Okay.
+
+29:28.000 --> 29:32.000
+Okay. So now we're going to take a look at the new facilities page.
+
+29:32.000 --> 29:39.000
+Now the new facilities page has a couple of different like.
+
+29:39.000 --> 29:44.000
+Okay. How do I want to say this?
+
+29:44.000 --> 29:47.000
+Okay. So now we're going to be taking a look at the new facilities page.
+
+29:47.000 --> 29:53.000
+And the new facilities page is of course entirely based around your locations.
+
+29:53.000 --> 30:01.000
+So we need to make sure that it's ready to be easily updated and that it has like basically two different versions.
+
+30:01.000 --> 30:02.000
+Okay.
+
+30:02.000 --> 30:10.000
+I need to like walk in.
+
+30:10.000 --> 30:14.000
+Okay. So now we're going to be looking.
+
+30:14.000 --> 30:19.000
+Okay. So now we're going to be looking at the new facilities coming soon page.
+
+30:19.000 --> 30:27.000
+This one is unique because it's obviously totally dependent on the number of locations you have and the announcements you're making.
+
+30:27.000 --> 30:29.000
+Like that's the whole point behind the page.
+
+30:29.000 --> 30:31.000
+Like this is the page where it's being talked about.
+
+30:31.000 --> 30:35.000
+And so we need to be prepared to have some different versions of it.
+
+30:35.000 --> 30:39.000
+So I've done so and there's actually a couple of versions of it that you can use.
+
+30:39.000 --> 30:42.000
+So to start off with, I'm going to just take a look at the main page here.
+
+30:42.000 --> 30:44.000
+And I'm going to show you what it's all about.
+
+30:44.000 --> 30:51.000
+And then I'm going to be showing you the version for when one of the new facilities is ready to be announced.
+
+30:51.000 --> 30:55.000
+And then when the other of the two is ready to be announced.
+
+30:55.000 --> 30:58.000
+So once you have one announcement or two announcements.
+
+30:58.000 --> 31:04.000
+So my assumption here is that the outdoor facilities are going to be ready before the indoor facility.
+
+31:04.000 --> 31:07.000
+I believe that's true, but if not, you can always edit the content.
+
+31:07.000 --> 31:09.000
+So I'm going to start off.
+
+31:09.000 --> 31:12.000
+This is exactly what your new facilities page looks like.
+
+31:12.000 --> 31:18.000
+So we're just going to scroll down here and we're going to see obviously what's to come building a new indoor facility, expanding our outdoor facility.
+
+31:18.000 --> 31:23.000
+Right now all of the framing is based around the fact that this hasn't happened yet.
+
+31:23.000 --> 31:28.000
+And we need to change it for the time when it has happened.
+
+31:28.000 --> 31:34.000
+So what we get what we have here is if you come over to the pages tab, you're going to see new facilities.
+
+31:34.000 --> 31:41.000
+And then you're going to see these draft pages here that say new facility announcement one and new facility announcement two.
+
+31:41.000 --> 31:44.000
+So we're going to take a look at the first one.
+
+31:44.000 --> 31:45.000
+Number one.
+
+31:45.000 --> 31:50.000
+Now this is the page that you are going to use once the outdoor facilities are ready.
+
+31:50.000 --> 31:58.000
+Or once the first of those two is ready in case that it's not true that the outdoor one is ready first.
+
+31:58.000 --> 32:06.000
+So once either the outdoor facilities or the new indoor facility is ready, this is the layout that you're going to use.
+
+32:06.000 --> 32:11.000
+So you come over here to the new facilities dash announcement one once you're ready to make that change.
+
+32:11.000 --> 32:14.000
+Now the whole page has been laid out for you as already.
+
+32:14.000 --> 32:18.000
+However, there is going to be some copy changes that you need to make.
+
+32:18.000 --> 32:20.000
+I've pretty much only changed the titles.
+
+32:20.000 --> 32:25.000
+And so the body text is still going to need your input and some final details.
+
+32:25.000 --> 32:31.000
+So I'm going to click on the hero section here and I'm going to bring out the side panel as I've been doing.
+
+32:31.000 --> 32:36.000
+And then I'm going to scroll past all of the all of the style settings here until I get to the content.
+
+32:36.000 --> 32:39.000
+So first up, you can see that I've added an image.
+
+32:39.000 --> 32:47.000
+It's going to be really ideal to take a picture of either the new development or the new courts and just kind of show exactly what it is.
+
+32:47.000 --> 32:51.000
+We want to be very visual here because the picture is going to tell a thousand words.
+
+32:51.000 --> 32:54.000
+So ideally we want to launch when an image is ready.
+
+32:54.000 --> 32:57.000
+And then we're going to say here new facilities open now.
+
+32:57.000 --> 33:01.000
+And then underneath that we're going to have this body text right now.
+
+33:01.000 --> 33:06.000
+It says we're undergoing two massive expansions in our in both our outdoor and indoor play.
+
+33:06.000 --> 33:11.000
+So what you want to do is you want to update this paragraph to say,
+
+33:11.000 --> 33:14.000
+this is what's new and this is what's still upcoming.
+
+33:14.000 --> 33:19.000
+We're very excited because right now it's these are the two things that are coming.
+
+33:19.000 --> 33:20.000
+We're very excited.
+
+33:20.000 --> 33:27.000
+But now you want to talk about how the outdoor facilities are open now and we've added 24 new courts.
+
+33:27.000 --> 33:33.000
+And still to come is going to be a brand new indoor facility that we're going to be using as well.
+
+33:33.000 --> 33:36.000
+And we're excited for both of them.
+
+33:36.000 --> 33:41.000
+So you want to update this text to mention both and just keep mentioning how excited you are.
+
+33:41.000 --> 33:44.000
+We're going to scroll down.
+
+33:44.000 --> 33:47.000
+And then here we can see that this has been reframed to announcements.
+
+33:47.000 --> 33:55.000
+And we can see that new outdoor coat new outdoor courts open now is the title of the first block here.
+
+33:55.000 --> 33:58.000
+And then new indoor facility coming soon is here.
+
+33:58.000 --> 34:03.000
+And you can see with the language of announcements and this one saying open now.
+
+34:03.000 --> 34:04.000
+This one saying coming soon.
+
+34:04.000 --> 34:10.000
+We've kind of bent the page and made it more flexible and made it kind of work with the new narrative,
+
+34:10.000 --> 34:13.000
+which is one's ready, one is not ready.
+
+34:13.000 --> 34:16.000
+And we still need to be able to talk about both of them in one place.
+
+34:16.000 --> 34:20.000
+So the new courts open now is going to be on the left side.
+
+34:20.000 --> 34:24.000
+I suggest that you first update this image to reflect that there's new courts.
+
+34:24.000 --> 34:29.000
+And then also once the time comes that you can update this one, update it as well.
+
+34:29.000 --> 34:32.000
+But of course, if it's not ready yet, then don't include anything.
+
+34:32.000 --> 34:34.000
+You can just keep it as is.
+
+34:34.000 --> 34:36.000
+So the new courts open now.
+
+34:36.000 --> 34:39.000
+You're going to want to keep these as is pretty much unless you feel like changing them.
+
+34:39.000 --> 34:42.000
+But I strongly recommend keeping them as is.
+
+34:42.000 --> 34:47.000
+Or if you do want to change them, just make sure that you change these headings as well,
+
+34:47.000 --> 34:50.000
+because I've made the match very intentionally these things match.
+
+34:50.000 --> 34:56.000
+So now you're just going to want to update the body text to reflect what you want to say.
+
+34:56.000 --> 34:59.000
+So it says our current home is expanding Parkinson's recreation center.
+
+34:59.000 --> 35:03.000
+Of course, now that would be our home has expanded.
+
+35:03.000 --> 35:08.000
+Or, you know, our facilities have expanded something like that.
+
+35:08.000 --> 35:10.000
+And we're just going to scroll down here.
+
+35:10.000 --> 35:15.000
+We're going to scroll down so where we are now looking at the new indoor courts open now.
+
+35:15.000 --> 35:24.000
+So this one is really important because it basically is just going to have a bit of a different structure to it than it did before.
+
+35:24.000 --> 35:27.000
+You can see if you zoom out and you look at the rest of the page,
+
+35:27.000 --> 35:32.000
+I've kind of broken up how things are, how this page works compared to the original.
+
+35:32.000 --> 35:37.000
+You see the original had these ones, I'm looking at the original now,
+
+35:37.000 --> 35:39.000
+and had these all kind of together like this.
+
+35:39.000 --> 35:43.000
+And now, if you look at this one, you can see that it's different.
+
+35:43.000 --> 35:49.000
+And the reason for that is that we now have the room to explain the new outdoor courts open now.
+
+35:49.000 --> 35:53.000
+Talk about what the changes are and what that means for the new members.
+
+35:53.000 --> 35:58.000
+You know, just updating this copy as needed, but it should be pretty much the same information,
+
+35:58.000 --> 36:02.000
+but a different tone or, you know, new information if you have it.
+
+36:02.000 --> 36:06.000
+And then just going down here and talking about what the benefits are for the members and visitors.
+
+36:06.000 --> 36:08.000
+So this is really important.
+
+36:08.000 --> 36:13.000
+You basically don't want this to talk about the indoor courts.
+
+36:13.000 --> 36:17.000
+So I'm even going to remove that point about the indoor courts,
+
+36:17.000 --> 36:20.000
+remove the point about dedicated facilities,
+
+36:20.000 --> 36:24.000
+and remove the point about your round operation.
+
+36:24.000 --> 36:33.000
+So this is actually going to be just dedicated towards the new outdoor courts.
+
+36:33.000 --> 36:37.000
+These are the benefits specifically for the outdoor courts.
+
+36:37.000 --> 36:43.000
+So what I'm going to do here is I'm going to say benefits for.
+
+36:43.000 --> 36:47.000
+So what I've done here is I've made it say new outdoor courts in the eyebrow,
+
+36:47.000 --> 36:49.000
+and then benefits for members.
+
+36:49.000 --> 36:53.000
+So what we're talking about is specifically the outdoor courts,
+
+36:53.000 --> 36:56.000
+specifically what is open now.
+
+36:56.000 --> 36:59.000
+So we say benefits for members and then we're talking about what that means.
+
+36:59.000 --> 37:06.000
+So new programming, you know, maybe this one could be the exact number of outdoor courts.
+
+37:06.000 --> 37:11.000
+So I'll just put 24 outdoor courts, something like that.
+
+37:11.000 --> 37:16.000
+And then what that means and, you know, how their experience will change because of it.
+
+37:16.000 --> 37:18.000
+And just talk about the new upgrades.
+
+37:18.000 --> 37:22.000
+And then after that is where we're going to talk about the new indoor facility coming soon,
+
+37:22.000 --> 37:25.000
+because there's still room to discuss the new,
+
+37:25.000 --> 37:28.000
+the new facilities coming soon.
+
+37:28.000 --> 37:34.000
+But we just need to space it a little bit further down.
+
+37:34.000 --> 37:36.000
+So now here we go.
+
+37:36.000 --> 37:42.000
+I'm just going to be looking at the.
+
+37:42.000 --> 37:45.000
+Okay, so now from the benefits for members,
+
+37:45.000 --> 37:49.000
+I'm just going to scroll down and I'm going to look at the new indoor facilities coming soon.
+
+37:49.000 --> 37:53.000
+So once again, this is clearly labeled as coming soon.
+
+37:53.000 --> 37:56.000
+And we're just going to say that it's, you know,
+
+37:56.000 --> 37:59.000
+relating specifically to the indoor facility.
+
+37:59.000 --> 38:03.000
+So just make sure that you kind of keep this same general message in the heading text.
+
+38:03.000 --> 38:06.000
+And then we can just go ahead and probably keep this copy pretty much the same,
+
+38:06.000 --> 38:08.000
+unless you have new information to add.
+
+38:08.000 --> 38:12.000
+And then as we always did, we can have some frequently asked questions at the bottom.
+
+38:13.000 --> 38:17.000
+And now if you are wanting to have like,
+
+38:17.000 --> 38:22.000
+if you guys are opening up your facility to have new membership capacity,
+
+38:22.000 --> 38:25.000
+and you want to now be more inviting to new members,
+
+38:25.000 --> 38:28.000
+then we'll have to update the footer as well.
+
+38:28.000 --> 38:33.000
+But there's going to be a dedicated video just on how to do that that you can find in the guide.
+
+38:33.000 --> 38:35.000
+So that pretty much covers the page.
+
+38:35.000 --> 38:41.000
+If you have one announcement to make and one that is still upcoming.
+
+38:41.000 --> 38:46.000
+The last step here that you're going to need to know is with the new facilities announcements,
+
+38:46.000 --> 38:49.000
+you're then going to come over here to where it says new facility.
+
+38:49.000 --> 38:52.000
+And you're going to right click on that in the pages tab.
+
+38:52.000 --> 38:55.000
+And then you're going to say replace this page with.
+
+38:55.000 --> 38:57.000
+And then you're going to click on that.
+
+38:57.000 --> 39:01.000
+And you're going to say replace this page with new facility announcements one.
+
+39:01.000 --> 39:04.000
+And then you're going to click on replace.
+
+39:04.000 --> 39:06.000
+Now, once you go ahead and do that,
+
+39:06.000 --> 39:09.000
+it's actually going to switch all of the content around.
+
+39:09.000 --> 39:14.000
+And it's going to fully replace the page with the existing one.
+
+39:14.000 --> 39:17.000
+Or with rather the announcement one version.
+
+39:17.000 --> 39:19.000
+And so that's how you would go about it.
+
+39:19.000 --> 39:23.000
+And then you would just do that and then update all the content if you haven't already.
+
+39:23.000 --> 39:25.000
+And then come over here and click on publish.
+
+39:25.000 --> 39:27.000
+I'm just going to undo that for the time being.
+
+39:27.000 --> 39:34.000
+And I'm going to keep on moving and explain to you the version for when there is two announcements to make.
+
+39:34.000 --> 39:39.000
+So I'm going to come over here.
+
+39:39.000 --> 39:43.000
+This is what the page will look like if all of the new facilities are open.
+
+39:43.000 --> 39:47.000
+So once again, you're going to have an image ideally of the new indoor facility.
+
+39:47.000 --> 39:51.000
+And then you're also going to change the title here to new facilities open now.
+
+39:51.000 --> 39:55.000
+And then you're going to scroll down and this section is now called what's new.
+
+39:55.000 --> 39:59.000
+The new indoor facility open now and new outdoor courts open now.
+
+39:59.000 --> 40:01.000
+And you're going to just have those be super clear.
+
+40:01.000 --> 40:09.000
+You can even just say, you know, at a certain point you could probably even remove open now from both of them.
+
+40:09.000 --> 40:14.000
+So I might even recommend doing that like new indoor facility.
+
+40:14.000 --> 40:19.000
+And then new open courts could probably just be like that because we put open now in the title.
+
+40:19.000 --> 40:21.000
+So we probably don't have to do it too much.
+
+40:21.000 --> 40:24.000
+But new indoor facility and new outdoor courts.
+
+40:24.000 --> 40:27.000
+And then just update the body text here as necessary.
+
+40:27.000 --> 40:30.000
+And just make sure that you mentioned the location specifically.
+
+40:30.000 --> 40:36.000
+You added a little tag here just to remind you to do so when it comes down to editing the body text here.
+
+40:36.000 --> 40:38.000
+But it's really important that you be specific.
+
+40:38.000 --> 40:40.000
+And you say that new indoor facility.
+
+40:40.000 --> 40:47.000
+And then you start off with the name or the address or just make sure that it's included very prominently so that people understand that it's two separate locations.
+
+40:47.000 --> 40:53.000
+Like for the new outdoor courts, you can specifically reference Parkinson's recreation center like we've already been doing.
+
+40:53.000 --> 40:57.000
+And then for the new outdoor courts, you can mention the actual address.
+
+40:57.000 --> 41:10.000
+And then scrolling down, I just want you to pick three very fun images that kind of work in this little in this little view here that kind of show people what's going on with the new indoor facility and possibly one of the outdoor courts as well.
+
+41:10.000 --> 41:14.000
+So I think two pictures of indoor and one picture of the outdoor.
+
+41:14.000 --> 41:21.000
+And you can of course just come over here towards this content photos and just add in those photos by clicking on these options and then clicking choose image.
+
+41:21.000 --> 41:25.000
+So we just want to be very visual here and give people a window into the new facilities.
+
+41:25.000 --> 41:27.000
+Benefits for members and visitors.
+
+41:27.000 --> 41:32.000
+You guys are probably going to have some new information now about what this means for the members and the visitors.
+
+41:32.000 --> 41:38.000
+So just go ahead and you know scratch out the necessary ones and replace it with the important data.
+
+41:38.000 --> 41:49.000
+And otherwise keep the important ones and you know be as specific as possible and strictly just you know talked about like what is an actual benefit that somebody gets out of this.
+
+41:49.000 --> 41:56.000
+So for example like dedicated facilities new outdoor courts like what do I get you know I get new outdoor courts awesome.
+
+41:56.000 --> 41:59.000
+So just being like really succinct really concise.
+
+41:59.000 --> 42:09.000
+And then scrolling down we're just going to break it down as we already have been doing just to give people a bit of a you know some announcements or some more information about the actual developments.
+
+42:09.000 --> 42:17.000
+So where it says new indoor facility open now we're just going to be talking about it as we already did and just make sure you update this copy as you feel you need to.
+
+42:17.000 --> 42:22.000
+But I still think it's good and important to keep because it still kind of talks about how it's a big deal for you guys.
+
+42:22.000 --> 42:31.000
+And I think it's like adds a nice like homie feel to it and it also elaborates on the project and gives people a little bit of a window into the business itself.
+
+42:31.000 --> 42:40.000
+And you know the progress that it took to get here why it's a big deal the fact that it's unlocking your long play in just a light that's very conversational and nice.
+
+42:40.000 --> 42:46.000
+And I also just want you to once again mention the exact location in the body text underneath the headings.
+
+42:46.000 --> 42:51.000
+Then I'm going to scroll down here and also just say new outdoor courts open now.
+
+42:51.000 --> 42:57.000
+And then we're also just going to mention the location right inside of the body text there once more.
+
+42:57.000 --> 43:03.000
+And then once again I've actually changed this banner here to now say become a member today.
+
+43:03.000 --> 43:12.000
+This is an assumption that I've made where if you have these new options available and this new space available you're probably going to be opening up the memberships as well.
+
+43:12.000 --> 43:25.000
+So I've gone ahead and have changed this banner to say become a member today so that the main call to action is now to get people interested.
+
+43:25.000 --> 43:33.000
+And you're just going to be able to like see memberships or just go straight over to the memberships and like learn more about them straight from this button here.
+
+43:33.000 --> 43:38.000
+And if this is not the case then we can also update this you can edit the content and put it back to the way that it was.
+
+43:38.000 --> 43:47.000
+And for more information on how to update all of the membership details across the website when it comes time to do so there will be a separate video based on just that.
+
+43:47.000 --> 43:54.000
+Lastly you can update some frequently asked questions based on what questions you find people are asking and what you think would be important to share.
+
+43:54.000 --> 44:02.000
+And of course this applies to the other page as well once it comes down to sorry I've just switched back to the announcements number one version.
+
+44:02.000 --> 44:10.000
+And if you go down to the bottom we also have a frequently asked questions and you can just fill that out with whatever you think people are asking and whatever is most important.
+
+44:10.000 --> 44:19.000
+So going back up to the top of the page that's mainly it your the layout has been corrected for you and you're just going to want to update the text and images as you see fit.
+
+44:19.000 --> 44:25.000
+But then also do please keep the messaging tips and all of the you know structure of the page intact.
+
+44:25.000 --> 44:29.000
+And then lastly you're going to come over here to where it says new facilities you're going to right click on that.
+
+44:29.000 --> 44:37.000
+And then you're going to place once again replace this page with and then you're going to select new facilities announcement page two.
+
+44:37.000 --> 44:42.000
+So that concludes the look at the new facilities and what to do to update those.
+
+44:42.000 --> 44:49.000
+Continuing to push forward here there's actually a couple of other sections still to go but that one is going to be the most important.
+
+44:49.000 --> 44:55.000
+So let's just take a look then at the about us which I believe is going to be next.
+
+44:55.000 --> 45:09.000
+Now about us might have some general updates that you want to make to the copy to kind of speak to the fact that there's like a new facility but ultimately this should all pretty much be the exact same unless you feel like mentioning it somewhere.
+
+45:09.000 --> 45:22.000
+Until we get to the very end where we originally had it saying new facility coming soon and I would just change this to say new facilities open now and then change the eyebrow text to say announcement.
+
+45:22.000 --> 45:27.000
+And then learn more could take you right over there to the same page you wouldn't have to change the learn more.
+
+45:27.000 --> 45:40.000
+And I do encourage you to change the graphic or the picture that's used here to be one that is representative of either the new outdoor courts or the new location depending on which one is being announced.
+
+45:40.000 --> 45:46.000
+Next up after that I'm just going to take a look at the guest and visitor policy page.
+
+45:46.000 --> 45:58.000
+This one says learn more about our future expansion so you're just going to want to update that text here and if the guest and visitor policy changes at all because of the new expansions then be sure to update it here.
+
+45:58.000 --> 46:13.000
+And then lastly is the navigation bar so the navigation bar may change because if we go ahead and we look if I open up the preview we can see that underneath club it says new facility coming soon.
+
+46:13.000 --> 46:29.000
+And then also in the footer it says new facility coming soon and so we just need to update those in the navigation bar to make sure that they reflect the new page which is either going to be let me just go back up to the top here.
+
+46:29.000 --> 46:39.000
+It's either going to be new facilities open now or I believe the same yeah actually it's just going to be new facilities open now because whether it's one or multiple.
+
+46:39.000 --> 46:56.000
+You can still say new facilities and it's still a catchy title so in order to do that you can also refer of course to the video that's dedicated to updating the navigation bar but what you're going to do is you're going to come over here from canvas on the top left and you're going to go to CMS.
+
+46:56.000 --> 47:02.000
+Then you're going to go all the way down to our club and you're going to click on open.
+
+47:02.000 --> 47:13.000
+Then from there you're going to see the option that says new facility coming soon and you're just going to click on this and say new facility open now and then hit enter and you are all done.
+
+47:13.000 --> 47:23.000
+So you just have to edit that and then you're all done I'm just going to control Z and undo it close out of that and then I just have to update it in the footer as well which is going to be under the club section.
+
+47:23.000 --> 47:31.000
+So I just see footer club open that up and then you're also going to see the option that says new facility coming soon.
+
+47:31.000 --> 47:40.000
+So you just once more have to double click on that and then edit it to say new facility open now and that's just going to make it a little bit more exciting.
+
+47:40.000 --> 47:45.000
+So that concludes all of the changes that need to be done when it's time to announce your new facility.
+
+47:45.000 --> 47:57.000
+You're basically going to be updating some content on the homepage as well as the announcement bar and the navigation bar and then you're also going to be changing the new facilities page pretty dramatically but those versions are prepared for you already.
+
+47:57.000 --> 48:11.000
+And then lastly we are going to be updating the about us which has a brief mention of it the guest and visitors page which also has a brief mention and lastly the navigation bar which I believe I already mentioned.
+
+48:11.000 --> 48:19.000
+So there you go that concludes how to launch the new locations and otherwise congratulations that's awesome.
+
+48:19.000 --> 48:26.000
+So I hope this video made sense and if you have any questions left please do feel free to reach out to us.
+

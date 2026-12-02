@@ -1,0 +1,14 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Edit SEO Settings",
+  "previewSrc": "/videos/seo-settings-needs-edit.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What SEO settings control" },
+    { "time": "0:41", "title": "Site title and description" },
+    { "time": "2:09", "title": "Page titles and descriptions" },
+    { "time": "3:50", "title": "Social preview image" },
+    { "time": "4:39", "title": "New pages and settings to skip" }
+  ]
+}

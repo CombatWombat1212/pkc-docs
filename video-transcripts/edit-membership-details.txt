@@ -1,0 +1,82 @@
+Hey, PKC. Today, I'm going to be showing you how to update the pricing section if the time ever comes for you to have to change the details of your memberships, or the names of them, like any of the features included with them, or the pricing, or possibly even add new memberships, or remove membership plans. I'm going to show you how to handle all that stuff. So, to start off with, you're going to be on the Projects page, and you're just going to click into PKC.
+I guess things here are just changing details and possibly adding or removing membership plans if the day ever comes that you need to do so. So, we're going to start off on the homepage here, as we always do. And then I'm going to have you come down here to Memberships. Now, first off, this is going to be very similar to the editing content process, which of course there's a whole video on. So, to start off with, I'm going to go down, down, down, all the way to the membership pricing section. I'm going to click on that.
+And just like in the process of editing content, I'm going to expand my little window over here on the right side, and then I'm going to scroll down, and I'm going to get to all of the different settings for this component. And that includes a couple of different options that are unique to this component. So, the first one here we can see is the variant. Now, I'm going to revisit that in a moment. This is going to be important once we add or remove cards.
+You can also trigger, you can ignore, title, you can ignore, and then down here we can see the card list. So, if I click on that, we can see that these are all of the details for the membership plans that exist now.
+So, if you need to change any of the details, for example, of the adult membership or the junior membership, then you can edit any of this content right here. So, adult membership, right there, here's the price, the units. So, that is this value here.
+example, if you ever want to change it to being like a monthly plan, then I
+could say 20 per month, or I might keep it under case or lower case just for
+the style of it, or you can also do MO as a shorthand for month. So that's just
+a couple of options about what you can do there. So if you were to change it to
+monthly, I would use MO all lower case and then just change the price. Features,
+this little bullet list here that exists under this tab right there, edit content,
+and then you can go in, you can change any of these that you need to, and then of
+course once you've made all of your content changes, you can go ahead and click
+on the publish button. Now outside of that, there's a couple of other styling
+options that aren't as important that we can talk about in other videos. Like for
+example, how to, I'm not remembering the title of it, but basically how to open
+up your company to welcoming new members. And there I might talk about how to
+show these buttons here, because then they would be like redirects to go sign
+up. So when it's time to actually open up to new members, you might turn these
+buttons back on, but right now we don't really need to do that. And then beyond
+that, we can also show and add these links down here. And this is important for
+certain instances, like for example, with the junior programs, it allows you to
+link over to the junior programs page where there's more information. But for the
+most part, you don't have to change any of that stuff. So the main content here
+is the title of the membership, which is right there, and then the amount and the
+unit there and there, and then the features, which is the bullet list of
+details there. So if you ever want to add or remove a card, I'm going to run you
+through how to do it. So first off, what I'm going to do is I am going to click
+the little ad button right here, and you're going to see that new card pops up.
+And by default, I'm just going to switch the primary to know. So if by any
+chance, this appears and it is set to yes, then just make sure that it is
+turned to know. And that's just because for styling reasons, we want only one
+of them to be primary, because if multiple are primary, then it just looks a
+little bit messy. The idea is to that is for that to make one of them stand out
+among the others. And then once you have that, you're going to notice that
+they're kind of appearing in a bit of a pyramid here. There's one two at the
+top and then one in the middle. Of course, you might not mind the look of
+this, but the idea ideally, if there's three of them, is that we actually go for
+this view instead. If you come over here to variant, you can see that the option
+says two cards. So if I go down here and I click on three cards, then you can see
+that it gives it some more room and it stacks them all in a row. And so this is
+what we want to have if you end up launching a third membership option and you
+now have, you know, three memberships. If you have four memberships, like I
+remember when I was looking at some of your competitors, there was some that
+had like four or five or six memberships. Of course, I don't, I can't speak to
+whether or not that's like, you know, the business decision behind that or the
+user experience behind that without knowing more information. But if the time
+comes that you need to add more membership tiers, then this is how you would do
+it. So just like I had there, you would come in under the list of cards here,
+we have the adult membership, the junior membership, and then we have the
+new one that we just added. So say, for example, this one is going to be the
+silver membership, which of course doesn't make sense with our current scheme,
+but it's just for the sake of an example. And then this one is actually going to
+be $20 per month, which yes, MO once again. Again, obviously, this would be
+confusing because they should all be using the same units and have similar
+information down here that can be used to compare against so that people can
+consume this information very easily. But if that's not the case and like
+something needs to change, then you can just go in here and you can add it
+anything that you want. So this is what it looks like when you have three
+memberships. And then of course, you could just publish this and go right ahead
+and use it. Nothing would change or this change would be made. And then you
+could move on. But if you want to have four, then you would come down here
+and you would select four. Now right now, you can see that stacking them
+two and then one at the bottom. And that's just because we have to go in and we
+have to add the fourth. And now there's four. And then if you want a fifth one,
+we can go down here, select five cards. And you can see it gets a little wonky
+for a moment there. But that's just because it is waiting for that fifth card.
+And then you can go ahead and you can fill these out as you would want. And if I go
+ahead and preview this, I'm just going to scroll down.
+You can see it works exactly as you would expect. And it looks exactly as you
+would expect. And I can expand and it's perfectly responsive. And then I can go
+down to the mobile version and that works too. Perfect, right? So it's all
+totally built for you if you ever need to expand this list. So what I'm going to
+do now is if I were done and I finished and I added all of the content and I
+added, you know, links or got rid of these links that aren't being used, I
+would just go ahead, click publish and then click update. But since I'm not
+going to do that, I'm just going to go Ctrl Z until we're back to where we left
+it, ready for launch. Oops, we went back one step too far. Let me just
+change that. And then I'll just get rid of that one.
+There we go. And the rest of the content is exactly how we had it.
+So this has been how to update your membership pricing details or to add new
+membership tiers or remove membership tiers.

@@ -1,0 +1,12 @@
+{
+  "provider": "vimeo",
+  "id": "1251877617",
+  "hash": "",
+  "title": "Update Board Members",
+  "previewSrc": "/videos/edit-board-members.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "Finding the board members section" },
+    { "time": "0:35", "title": "Editing and reordering board members" },
+    { "time": "1:12", "title": "Publishing" }
+  ]
+}

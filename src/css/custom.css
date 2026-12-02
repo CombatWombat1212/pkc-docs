@@ -209,3 +209,24 @@
 .theme-admonition [class*='admonitionIcon'] {
   display: none;
 }
+
+/* Sidebar category chevron in Orange 500 (Infima's default is grey). */
+:root {
+  --ifm-menu-link-sublist-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16px' height='16px' viewBox='0 0 24 24'><path fill='%23b03111' d='M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z'></path></svg>");
+}
+
+/* Breadcrumbs: Orange 500 chevrons and the brand hover fill (Infima defaults are grey). */
+:root {
+  --ifm-breadcrumb-separator: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'><polygon fill='%23b03111' points='79.093,0 48.907,30.187 146.72,128 48.907,225.813 79.093,256 207.093,128'/></svg>");
+  --ifm-breadcrumb-separator-filter: none;
+  --ifm-breadcrumb-item-background-active: var(--pkc-orange-200);
+}
+
+a.breadcrumbs__link:hover {
+  background: var(--pkc-orange-200);
+  color: var(--pkc-text);
+}
+
+.breadcrumbs__item:not(:last-child)::after {
+  opacity: 1;
+}

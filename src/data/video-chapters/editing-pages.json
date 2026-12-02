@@ -1,0 +1,16 @@
+{
+  "provider": "vimeo",
+  "id": "1251883745",
+  "hash": "",
+  "title": "Edit Pages",
+  "previewSrc": "/videos/edit-content.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "1:10", "title": "Selecting a section and its settings" },
+    { "time": "3:19", "title": "Editing text and publishing" },
+    { "time": "6:52", "title": "Variants and show/hide options" },
+    { "time": "8:27", "title": "Lists and images" },
+    { "time": "13:30", "title": "Finding the right field" },
+    { "time": "15:13", "title": "Edit Content on the live site" }
+  ]
+}

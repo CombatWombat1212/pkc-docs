@@ -1,0 +1,335 @@
+WEBVTT
+
+00:00.000 --> 00:30.000
+Hey, PKC. So right now I'm going to go through the basics of how to use Framer and the basics of where everything is. And then there's going to be separate videos that kind of dive deeper into the relevant topics that you have to worry about. But to start off, I'm just going to show you like how it works, where everything kind of is. So I'm going to begin by going just back here so that we can start from the project view. Once you log in, this is probably what you're going to be looking at.
+
+00:30.000 --> 00:52.000
+Now I've used Framer a little bit. These are like a couple of other projects that I have. And then this is a backup of the current website, but you guys are only going to see one. And it'll probably be labeled PKC. So once you see that, you can click into it and you'll be able to see the full website.
+
+00:53.000 --> 01:08.000
+Now I'm going to explain all of the different main things that you have to do here. So first and foremost, you're going to see this main canvas here, where the website kind of lives, the visual representation of the website lives here in the middle.
+
+01:09.000 --> 01:19.000
+What you're going to want to do is you can either hold control and zoom in order to zoom in and out, or you can use the zoom controls here at the bottom.
+
+01:19.000 --> 01:30.000
+And you can say zoom in or zoom out. And that'll kind of let you just zoom in or zoom out as needed. And then if you have a mouse like I do, you can click in the middle mouse button here.
+
+01:31.000 --> 01:44.000
+And then you'll be able to like drag and pull and pan across the screen and like see all of the different sections or you can click on the little pan icon down here and then click and drag or you can hold space bar.
+
+01:44.000 --> 01:57.000
+And then you'll also be able to click and drag. So that's pretty much it. You can also scroll to like move up and down, but that'll allow you to pan and zoom and scroll and move around.
+
+01:57.000 --> 02:02.000
+So that's all you need to know in order to like navigate the canvas really.
+
+02:02.000 --> 02:11.000
+So once you're navigating the canvas, you're going to see two things. You're going to be seeing this desktop view here, but then you're also going to see the phone view on the side.
+
+02:11.000 --> 02:24.000
+Basically, Framer needs for there to be this little phone section here in order to fix a problem that happens with mobile screens, but you can ignore it entirely.
+
+02:24.000 --> 02:34.000
+It looks weird. It's not actually going to look like this when you preview it and there's stuff all over the place and all that stuff like it's just not correct.
+
+02:34.000 --> 02:44.000
+It just needs to exist in order to fix an issue. You'll never have to interact with it and you'll never have to update it for any reason, anything like that. You'll never have to touch it.
+
+02:44.000 --> 02:51.000
+So don't worry about the phone view. You're going to see that on every page and every single time you can completely ignore it.
+
+02:51.000 --> 02:58.000
+What you are going to be focused on is the desktop view, which also sometimes will have weird little quirks that you might notice.
+
+02:58.000 --> 03:07.000
+As long as they are not on the live part of the website, then don't worry about them because they might just be weird things that Framer does.
+
+03:07.000 --> 03:13.000
+It's unfortunately a little bit quirky. An example of that is how you see two navigation bars here.
+
+03:13.000 --> 03:22.000
+On the website, once you load it up, you don't actually see that. It just has problems with displaying things exactly as they are sometimes.
+
+03:22.000 --> 03:31.000
+So don't worry about that. Just worry about you're mostly going to be here to edit the content or to change things around, so that's all you need to worry about.
+
+03:31.000 --> 03:35.000
+So once again, that's how you control the document. That's how you move around.
+
+03:35.000 --> 03:40.000
+And then when you want to go from page to page, you're going to see that over here in the pages section.
+
+03:40.000 --> 03:45.000
+If I click on Memberships, I'm going to be taken to the Memberships page. I'm going to zoom out.
+
+03:45.000 --> 03:48.000
+Again, ignoring the phone version. Don't need to worry about that.
+
+03:48.000 --> 03:56.000
+I'm going to be looking at the desktop version here and I can see all of the content as it exists on the Membership version of the page.
+
+03:57.000 --> 04:03.000
+And I'll be able to see everything that's there. And in another video, I'll show you how to make changes to it.
+
+04:03.000 --> 04:09.000
+So from there, I can also go to Ways to Play. That's another one of the pages. And I can see everything that's on there.
+
+04:09.000 --> 04:18.000
+And then for the coaches, this one has two. So if I click a little drop down, I can click on the top level one, which is the coaches page where they're all listed.
+
+04:18.000 --> 04:25.000
+And then I can also click on the sort of inner page or the single coach page or the coach profile page.
+
+04:25.000 --> 04:31.000
+These are kind of different names for the same thing. And then you'll be able to see the coach profile page.
+
+04:31.000 --> 04:38.000
+Now, once again, you're not going to have to worry about this. I'll show you where this content is edited in another video.
+
+04:38.000 --> 04:42.000
+It's a little bit different for the coaches page. And that'll be explained later.
+
+04:43.000 --> 04:50.000
+Also, notice here is that there's a bit of a visual, visual glitch. And again, this is not something that you have to worry about.
+
+04:50.000 --> 04:54.000
+It's just kind of the way that Framer works in the way that it's set up. It's a little bit quirky.
+
+04:54.000 --> 04:57.000
+So this is just if you need to see everything that's here.
+
+04:57.000 --> 05:02.000
+So you can keep going. You can see all of the different pages and kind of see where everything is.
+
+05:02.000 --> 05:08.000
+But ultimately, we hope that you guys won't be like designing pages yourself or rearranging things all the time.
+
+05:09.000 --> 05:13.000
+You're pretty much just going to be editing content. And that's going to be covered in another video.
+
+05:13.000 --> 05:17.000
+So this is just in case you need to be able to look around and see where things are.
+
+05:17.000 --> 05:22.000
+Now, the other thing that you might need to see is in the layers tab.
+
+05:22.000 --> 05:28.000
+Again, this is not something that's super important. But if you ever need to see the breakdown of the different layers on each page,
+
+05:28.000 --> 05:33.000
+then I can just show you what that looks like. So if I'm on the home page, for example, and I click on layers,
+
+05:34.000 --> 05:38.000
+and then I go into desktop every single one of the sections that you see here.
+
+05:38.000 --> 05:44.000
+Let's play clinics and coaching all of the publicly accessible courts for the nonmembers.
+
+05:44.000 --> 05:48.000
+These are all sections that exist on the actual document.
+
+05:48.000 --> 05:53.000
+So if I click on clinics and coaching, you can see that this section highlights over here.
+
+05:53.000 --> 05:58.000
+That's because content feature card is the sort of name for this section.
+
+05:59.000 --> 06:07.000
+This one here is called content carousel because that's what these sections are usually called when you have a bunch of different cards that kind of slide together in a row.
+
+06:07.000 --> 06:11.000
+Those are called carousels in the web, not something that's super important.
+
+06:11.000 --> 06:15.000
+But just to show you that everything is real. It's on the page.
+
+06:15.000 --> 06:19.000
+It's a thing that can be edited. You guys, you know, own all of this stuff.
+
+06:19.000 --> 06:21.000
+You won't have to.
+
+06:22.000 --> 06:30.000
+But this is just so that you know, like it's all technically under your control if it ever needs to be edited or that sort of thing.
+
+06:30.000 --> 06:35.000
+But again, you guys won't be designing new sections or designing new pages, mostly just changing stuff that's already there.
+
+06:35.000 --> 06:39.000
+So you won't have to worry about that. It's just to communicate that.
+
+06:39.000 --> 06:43.000
+These are all the pieces of this product that you guys have now.
+
+06:43.000 --> 06:48.000
+Now another way to see these is if you go over to the section guide here.
+
+06:48.000 --> 07:03.000
+Now design pages are pages that aren't actually on the website and are just kind of used as like a little visual document to help with visualizing certain things without actually seeing them on the website.
+
+07:03.000 --> 07:06.000
+So for an example of that, the section guide.
+
+07:06.000 --> 07:08.000
+This is the only one you don't have to worry about.
+
+07:08.000 --> 07:10.000
+Email assets is not important.
+
+07:11.000 --> 07:17.000
+The section guide shows you every single section that we have designed and built for the website.
+
+07:17.000 --> 07:23.000
+And you can see here that all of them are these sort of reusable Lego blocks.
+
+07:23.000 --> 07:27.000
+And these are kind of where they all live.
+
+07:27.000 --> 07:35.000
+This is just kind of showing you showing you again that these are all pieces that are under your control if ever need be.
+
+07:35.000 --> 07:43.000
+But again, you guys won't be designing them or editing them or doing much else other than like just changing the text on them and rearranging them.
+
+07:43.000 --> 07:50.000
+But it's just a nice way to show you everything that has been included in the website and all of the different pieces that can be reused.
+
+07:50.000 --> 07:52.000
+So it's just a nice little visual guide.
+
+07:52.000 --> 07:56.000
+Again, nothing actionable. Nothing to do here really.
+
+07:56.000 --> 08:10.000
+Now, the only other thing that I want to talk about, again, aside from editing content, which is going to be its own whole video is going to be the section up here where you can see that Canvas is selected.
+
+08:10.000 --> 08:14.000
+Now, CMS is the content management system.
+
+08:14.000 --> 08:19.000
+It has the tables for different data that is used on the website.
+
+08:19.000 --> 08:29.000
+For you guys, the only things that are controlled with the CMS are the board members, or sorry, not the board members, the coaches.
+
+08:29.000 --> 08:33.000
+The coaches are edited, not on the page, but in the CMS.
+
+08:33.000 --> 08:35.000
+Again, that will be its own video.
+
+08:35.000 --> 08:43.000
+But that's how you go there if you ever need to edit something that relates to the coaches or the other one is the navigation bar.
+
+08:43.000 --> 08:56.000
+So the content management system, as far as you guys need to know, is to edit the coaches and to edit the nav bar and also the footer section down here.
+
+08:56.000 --> 09:01.000
+The other options here, localization, that's for translating the website into different languages.
+
+09:01.000 --> 09:09.000
+You guys aren't exactly like, it's not going to be super relevant for your business, so no issues there.
+
+09:09.000 --> 09:17.000
+Analytics, I haven't yet dove into too deeply myself, but it's good for tracking users on the website and that kind of thing.
+
+09:17.000 --> 09:25.000
+Again, that's not really something that I've explored too deeply, so I'm not going to go into it so much now, but Framer does include options for that.
+
+09:25.000 --> 09:27.000
+And then settings.
+
+09:27.000 --> 09:37.000
+Settings is the last one that I'm going to talk about here where basically if you ever need to change things that relate to the SEO, the search engine optimization of the website.
+
+09:37.000 --> 09:39.000
+This is where you're going to go to do that.
+
+09:39.000 --> 09:41.000
+Again, you probably won't ever have to.
+
+09:41.000 --> 09:48.000
+These are all just for the sake of explanation and for the sake of making sure that you guys do have the information if you ever need it.
+
+09:48.000 --> 09:56.000
+But I highly doubt that you will, this will likely be things that we maintain for you or going forward.
+
+09:56.000 --> 10:02.000
+You guys won't have to worry about this part, but this is the title that appears on the top of the page.
+
+10:02.000 --> 10:06.000
+So you can see here, this one is called PKC-Framer.
+
+10:06.000 --> 10:12.000
+So when you land on the homepage, it's going to be called Pickleball, Colonna Club, come play with us, you know, standard name.
+
+10:12.000 --> 10:17.000
+And then when people see it on Google, this is the result that they might see.
+
+10:17.000 --> 10:24.000
+And the description that they see on Google, the little paragraph underneath the blue link is also customizable right here.
+
+10:24.000 --> 10:35.000
+The only other really thing to worry about there is the image that appears if you were to send this to somebody with a text or post it on social media.
+
+10:35.000 --> 10:44.000
+This is the little image preview that appears and we've designed you guys some, you know, some pre-made images that go here.
+
+10:44.000 --> 10:48.000
+And then for each individual page, these are customizable once more.
+
+10:48.000 --> 10:52.000
+So the membership's page is called Memberships, Dash, Pickleball, Colonna Club.
+
+10:52.000 --> 10:56.000
+This is a standard naming convention for websites. This is the description here.
+
+10:56.000 --> 10:58.000
+And then here's the title card.
+
+10:58.000 --> 11:07.000
+Again, you can see the title card changes if I go to ways to play or coaches or this one here, coaches and clinics or support us.
+
+11:07.000 --> 11:14.000
+That sort of thing, each one has its own little title card and it has a customizable description and customizable title.
+
+11:14.000 --> 11:17.000
+Again, you guys don't have to worry about that too much.
+
+11:17.000 --> 11:26.000
+So I'm just going to go back to the canvas and stay tuned for the video that is entirely focused on editing content.
+
+11:26.000 --> 11:36.000
+Editing content is something that's going to occur down here in the style section and there's going to be like some sections that you have to ignore as you go.
+
+11:36.000 --> 11:40.000
+So we're going to get more into that in its own video.
+
+11:40.000 --> 11:54.000
+But basically the way that it works is if you click on a section and then you scroll past this stuff here and you go down to the main content section here or the main component section here that you can change every detail of that component and all of the text on it.
+
+11:54.000 --> 11:59.000
+The images on it, the links that are used, all of that stuff. So there's going to be a whole video diving into that.
+
+11:59.000 --> 12:07.000
+So for the time being, this has been your lay of the land of the framework basics where to go to interact with all of the different components.
+
+12:07.000 --> 12:13.000
+But ultimately, this is not something that you guys are going to be doing very frequently or very commonly.
+
+12:13.000 --> 12:16.000
+So you don't have to worry about it too much.
+
+12:16.000 --> 12:24.000
+The only other questions that remain are if you ever make a change and you need to publish those changes that would be done right here with this publish button.
+
+12:24.000 --> 12:34.000
+And if you ever need to preview the website, you can preview it here by pressing play and then that will kind of give you this perspective live preview of the website.
+
+12:34.000 --> 12:40.000
+So all that is to say, again, not something that you'll be doing every day.
+
+12:40.000 --> 12:44.000
+So there you go. That is your lay of the land for the inside of framework.
+

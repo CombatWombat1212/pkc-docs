@@ -1,0 +1,7 @@
+# Kept out of Vercel uploads. static/videos is the TEMPORARY local preview (about 1.1 GB).
+node_modules
+build
+.docusaurus
+static/videos
+video-transcripts
+.env*

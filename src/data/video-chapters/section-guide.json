@@ -1,0 +1,13 @@
+{
+  "provider": "vimeo",
+  "id": "1251882631",
+  "hash": "",
+  "title": "Section Guide",
+  "previewSrc": "/videos/section-guide.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What the section guide is" },
+    { "time": "0:59", "title": "Sections and their options" },
+    { "time": "2:32", "title": "Hero sections" },
+    { "time": "3:57", "title": "Image and text sections" }
+  ]
+}

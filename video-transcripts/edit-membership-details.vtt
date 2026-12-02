@@ -1,0 +1,248 @@
+WEBVTT
+
+00:00.000 --> 00:30.000
+Hey, PKC. Today, I'm going to be showing you how to update the pricing section if the time ever comes for you to have to change the details of your memberships, or the names of them, like any of the features included with them, or the pricing, or possibly even add new memberships, or remove membership plans. I'm going to show you how to handle all that stuff. So, to start off with, you're going to be on the Projects page, and you're just going to click into PKC.
+
+00:30.000 --> 01:00.000
+I guess things here are just changing details and possibly adding or removing membership plans if the day ever comes that you need to do so. So, we're going to start off on the homepage here, as we always do. And then I'm going to have you come down here to Memberships. Now, first off, this is going to be very similar to the editing content process, which of course there's a whole video on. So, to start off with, I'm going to go down, down, down, all the way to the membership pricing section. I'm going to click on that.
+
+01:00.000 --> 01:27.640
+And just like in the process of editing content, I'm going to expand my little window over here on the right side, and then I'm going to scroll down, and I'm going to get to all of the different settings for this component. And that includes a couple of different options that are unique to this component. So, the first one here we can see is the variant. Now, I'm going to revisit that in a moment. This is going to be important once we add or remove cards.
+
+01:27.640 --> 01:39.600
+You can also trigger, you can ignore, title, you can ignore, and then down here we can see the card list. So, if I click on that, we can see that these are all of the details for the membership plans that exist now.
+
+01:39.600 --> 01:55.320
+So, if you need to change any of the details, for example, of the adult membership or the junior membership, then you can edit any of this content right here. So, adult membership, right there, here's the price, the units. So, that is this value here.
+
+01:55.320 --> 01:58.960
+example, if you ever want to change it to being like a monthly plan, then I
+
+01:58.960 --> 02:08.560
+could say 20 per month, or I might keep it under case or lower case just for
+
+02:08.560 --> 02:14.320
+the style of it, or you can also do MO as a shorthand for month. So that's just
+
+02:14.320 --> 02:17.760
+a couple of options about what you can do there. So if you were to change it to
+
+02:17.760 --> 02:22.920
+monthly, I would use MO all lower case and then just change the price. Features,
+
+02:22.920 --> 02:29.360
+this little bullet list here that exists under this tab right there, edit content,
+
+02:29.360 --> 02:33.160
+and then you can go in, you can change any of these that you need to, and then of
+
+02:33.160 --> 02:36.720
+course once you've made all of your content changes, you can go ahead and click
+
+02:36.720 --> 02:41.480
+on the publish button. Now outside of that, there's a couple of other styling
+
+02:41.480 --> 02:47.280
+options that aren't as important that we can talk about in other videos. Like for
+
+02:47.280 --> 02:53.560
+example, how to, I'm not remembering the title of it, but basically how to open
+
+02:53.560 --> 03:00.240
+up your company to welcoming new members. And there I might talk about how to
+
+03:00.240 --> 03:06.400
+show these buttons here, because then they would be like redirects to go sign
+
+03:06.400 --> 03:10.640
+up. So when it's time to actually open up to new members, you might turn these
+
+03:10.640 --> 03:14.880
+buttons back on, but right now we don't really need to do that. And then beyond
+
+03:14.920 --> 03:22.200
+that, we can also show and add these links down here. And this is important for
+
+03:22.200 --> 03:26.640
+certain instances, like for example, with the junior programs, it allows you to
+
+03:26.640 --> 03:30.960
+link over to the junior programs page where there's more information. But for the
+
+03:30.960 --> 03:34.160
+most part, you don't have to change any of that stuff. So the main content here
+
+03:34.160 --> 03:38.440
+is the title of the membership, which is right there, and then the amount and the
+
+03:38.440 --> 03:43.120
+unit there and there, and then the features, which is the bullet list of
+
+03:43.200 --> 03:49.280
+details there. So if you ever want to add or remove a card, I'm going to run you
+
+03:49.280 --> 03:54.800
+through how to do it. So first off, what I'm going to do is I am going to click
+
+03:54.800 --> 03:58.960
+the little ad button right here, and you're going to see that new card pops up.
+
+03:59.560 --> 04:06.120
+And by default, I'm just going to switch the primary to know. So if by any
+
+04:06.120 --> 04:10.480
+chance, this appears and it is set to yes, then just make sure that it is
+
+04:10.480 --> 04:14.480
+turned to know. And that's just because for styling reasons, we want only one
+
+04:14.480 --> 04:17.960
+of them to be primary, because if multiple are primary, then it just looks a
+
+04:17.960 --> 04:22.480
+little bit messy. The idea is to that is for that to make one of them stand out
+
+04:22.480 --> 04:27.480
+among the others. And then once you have that, you're going to notice that
+
+04:27.480 --> 04:30.640
+they're kind of appearing in a bit of a pyramid here. There's one two at the
+
+04:30.640 --> 04:38.360
+top and then one in the middle. Of course, you might not mind the look of
+
+04:38.360 --> 04:42.160
+this, but the idea ideally, if there's three of them, is that we actually go for
+
+04:42.160 --> 04:46.200
+this view instead. If you come over here to variant, you can see that the option
+
+04:46.200 --> 04:50.880
+says two cards. So if I go down here and I click on three cards, then you can see
+
+04:50.880 --> 04:54.560
+that it gives it some more room and it stacks them all in a row. And so this is
+
+04:54.560 --> 04:59.040
+what we want to have if you end up launching a third membership option and you
+
+04:59.040 --> 05:04.520
+now have, you know, three memberships. If you have four memberships, like I
+
+05:04.560 --> 05:09.200
+remember when I was looking at some of your competitors, there was some that
+
+05:09.200 --> 05:14.000
+had like four or five or six memberships. Of course, I don't, I can't speak to
+
+05:14.000 --> 05:17.160
+whether or not that's like, you know, the business decision behind that or the
+
+05:17.160 --> 05:20.680
+user experience behind that without knowing more information. But if the time
+
+05:20.680 --> 05:23.960
+comes that you need to add more membership tiers, then this is how you would do
+
+05:23.960 --> 05:30.360
+it. So just like I had there, you would come in under the list of cards here,
+
+05:30.360 --> 05:32.800
+we have the adult membership, the junior membership, and then we have the
+
+05:32.800 --> 05:36.000
+new one that we just added. So say, for example, this one is going to be the
+
+05:36.000 --> 05:41.000
+silver membership, which of course doesn't make sense with our current scheme,
+
+05:41.000 --> 05:44.320
+but it's just for the sake of an example. And then this one is actually going to
+
+05:44.320 --> 05:52.600
+be $20 per month, which yes, MO once again. Again, obviously, this would be
+
+05:52.600 --> 05:55.960
+confusing because they should all be using the same units and have similar
+
+05:55.960 --> 05:59.880
+information down here that can be used to compare against so that people can
+
+06:00.040 --> 06:05.640
+consume this information very easily. But if that's not the case and like
+
+06:05.640 --> 06:09.160
+something needs to change, then you can just go in here and you can add it
+
+06:09.160 --> 06:12.760
+anything that you want. So this is what it looks like when you have three
+
+06:12.760 --> 06:15.720
+memberships. And then of course, you could just publish this and go right ahead
+
+06:15.720 --> 06:19.880
+and use it. Nothing would change or this change would be made. And then you
+
+06:19.880 --> 06:25.320
+could move on. But if you want to have four, then you would come down here
+
+06:25.320 --> 06:29.480
+and you would select four. Now right now, you can see that stacking them
+
+06:29.480 --> 06:32.840
+two and then one at the bottom. And that's just because we have to go in and we
+
+06:32.840 --> 06:39.000
+have to add the fourth. And now there's four. And then if you want a fifth one,
+
+06:39.000 --> 06:43.240
+we can go down here, select five cards. And you can see it gets a little wonky
+
+06:43.240 --> 06:46.920
+for a moment there. But that's just because it is waiting for that fifth card.
+
+06:46.920 --> 06:50.760
+And then you can go ahead and you can fill these out as you would want. And if I go
+
+06:50.760 --> 06:54.600
+ahead and preview this, I'm just going to scroll down.
+
+06:54.600 --> 07:00.120
+You can see it works exactly as you would expect. And it looks exactly as you
+
+07:00.120 --> 07:04.360
+would expect. And I can expand and it's perfectly responsive. And then I can go
+
+07:04.360 --> 07:09.080
+down to the mobile version and that works too. Perfect, right? So it's all
+
+07:09.080 --> 07:12.680
+totally built for you if you ever need to expand this list. So what I'm going to
+
+07:12.680 --> 07:16.680
+do now is if I were done and I finished and I added all of the content and I
+
+07:16.680 --> 07:20.440
+added, you know, links or got rid of these links that aren't being used, I
+
+07:20.440 --> 07:24.360
+would just go ahead, click publish and then click update. But since I'm not
+
+07:24.360 --> 07:29.000
+going to do that, I'm just going to go Ctrl Z until we're back to where we left
+
+07:29.000 --> 07:35.640
+it, ready for launch. Oops, we went back one step too far. Let me just
+
+07:35.640 --> 07:39.480
+change that. And then I'll just get rid of that one.
+
+07:39.480 --> 07:42.680
+There we go. And the rest of the content is exactly how we had it.
+
+07:42.680 --> 07:47.960
+So this has been how to update your membership pricing details or to add new
+
+07:47.960 --> 07:52.280
+membership tiers or remove membership tiers.
+

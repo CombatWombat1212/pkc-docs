@@ -1,0 +1,16 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Announce Expansions & Update Locations",
+  "previewSrc": "/videos/edit-locations-needs-edit.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "What this covers" },
+    { "time": "1:52", "title": "Homepage: locations in the hero" },
+    { "time": "8:18", "title": "Homepage: the expansion banner" },
+    { "time": "13:32", "title": "Homepage: switching to two locations" },
+    { "time": "30:14", "title": "New Facilities page: the announcement versions" },
+    { "time": "38:41", "title": "Replacing the page with an announcement version" },
+    { "time": "39:34", "title": "When both facilities are open" }
+  ]
+}

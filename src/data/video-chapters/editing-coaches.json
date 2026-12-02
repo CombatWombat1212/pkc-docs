@@ -1,0 +1,14 @@
+{
+  "provider": "vimeo",
+  "id": "1251882888",
+  "hash": "",
+  "title": "Edit Coaches",
+  "previewSrc": "/videos/how-to-edit-coaches.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "Why the coaches page is different" },
+    { "time": "1:58", "title": "The CMS and a coach entry" },
+    { "time": "3:58", "title": "Editing a coach and publishing" },
+    { "time": "5:06", "title": "Adding a new coach" },
+    { "time": "7:16", "title": "Deleting a coach" }
+  ]
+}

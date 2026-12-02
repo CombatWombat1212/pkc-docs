@@ -1,0 +1,16 @@
+{
+  "provider": "vimeo",
+  "id": "1251884106",
+  "hash": "",
+  "title": "Create Pages",
+  "previewSrc": "/videos/how-to-edit-pages.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "Before you start: contact us first" },
+    { "time": "1:28", "title": "Adding a page and its template" },
+    { "time": "4:19", "title": "Adding sections" },
+    { "time": "10:48", "title": "Naming, publishing and the phone view" },
+    { "time": "13:16", "title": "SEO title, description and share image" },
+    { "time": "16:25", "title": "Why coach-style pages can't be added" },
+    { "time": "18:12", "title": "Drafting, deleting and adding to the menu" }
+  ]
+}

@@ -1,0 +1,132 @@
+start	end	text
+0	30000	Hey, PKC. So this time around, I'm going to be showing you how to edit the navigation bar and the footer. And these are done through the content management system, which I explained in another video as it related to the coaches. I'm hot off the heels of having recorded that video, so I'm going to show you this one since I'm on a roll talking about the content management system, clearly. So we're going to start off on the project's view, just as you would if you had just logged in.
+30000	59000	And click on PKC. And then we're going to give that a moment to load. So this is going to be how to edit the navigation bar. So what is the navigation bar? Well, it's the bar up here where you navigate the website from. Then it also includes, in this case, if I go all the way down here.
+59000	73000	The footer where she there she is. So it also includes the footer. So today, I'm going to be teaching you how to edit the navigation bar, but also the footer.
+73000	87000	So for step number one, we're going to go over here and we're going to come over to the canvas option up here. We're going to click the little drop down and then we're going to go to the CMS.
+87000	103000	Now, once again, the CMS stands for content management system. So we're going to click over here and we're going to see this like Excel table style view of all of the information that exists on the navigation bar and also the footer.
+103000	117000	It kind of all displays in one place and it'll kind of break down how it works. It's a little bit strange, but once you get the hang of it, you'll see that it all is like pretty easy if you just need to go in and make a quick change.
+117000	123000	But it's a little bit odd to kind of get a hold of. So I'm going to try my best to break it down in a way that makes sense.
+123000	142000	So first of all, if you ever need to edit something that's in either the navigation bar up here, you know, any of these drop downs or any of these clicks, these links here, these things on the side, these little cards from the membership login, any of these links down here or the social media or add like legal pages down here.
+142000	160000	If you ever need to make any of those changes, this is where you do it from. You do it from the site menu tab of the content management system. So if you're here, you can see a couple of things. First of all, you might see the titles here membership, ways to play, coaching, our club, you know, make sense.
+160000	165000	You can kind of start to imagine what those might be. They're probably the buttons that are listed up here.
+165000	178000	And you'd be right if you thought that once you take a look at that, you can kind of ignore status. It's not super relevant. You can also ignore slugs. So hopefully you won't see those. I'm going to get rid of those now.
+178000	192000	But now you're going to see next after that location. So location is really important because this is going to determine whether or not the information that you've entered appears in the navigation bar or in the footer.
+192000	205000	If we have it selected as nav, then that puts it in the nav in the top. And if we put it in the footer, then it puts it in the footer. And this kind of tells the website where to pipe the different information to.
+205000	218000	So if I click on the memberships one and I open it up, then I'll just explain here all of the different options. So the first step is the title. And that is what is going to appear as the actual button text.
+218000	228000	So if you ever want to edit the button text, that's exactly where you do it. You would just edit the title from there. You don't have to worry about status or slug. You can ignore those two.
+228000	233000	For location, once again, this is either going to put it in the navigation bar or the footer.
+233000	244000	Everything and the top half here is set to be placed in the navigation bar. And that's intentional. So you shouldn't be adding to this list very often, if ever, hopefully never.
+244000	250000	And you also shouldn't be adding to the footer list often, if ever, again, hopefully never.
+250000	256000	But if you ever need to, then that is how you determine whether it appears in the navigation bar or the footer.
+256000	270000	So once you see that, then you can see here that there's a section. The section here says nav links or action buttons. Those are these here. These ones here are the nav links. And this is the action buttons.
+270000	280000	You can see in my tutorial on how to launch new memberships or how to expand your membership offerings. There is a need to add a button to this list.
+280000	287000	And that button is the become a member. And I'll show that to you in a moment. But basically, that just gets added onto the website here.
+287000	290000	But I'll kind of show you how that works once I get to it.
+290000	297000	So since we're editing the nav menu links, we're going to select menu links. Again, that is this grouping here.
+297000	306000	We're going to then take a look down and see the link. So right now, it's set to slash memberships. That just takes you to the memberships page.
+306000	312000	If I click on this, it actually lists every single page on the website, which is super handy. So you don't have to remember it or anything.
+312000	319000	You can just pick whichever one it is. So say I wanted to change this link to coaches, then I would just go ahead and do that. And I'll click on coaches.
+319000	331000	And then if that page has anchor points on the page. So for example, memberships, you have the option to skip straight towards pricing, then you can go ahead and do that as well.
+331000	342000	I can actually show you really quickly. If you ever need to edit that and ever need to add something similar, I'll go over to the memberships page.
+342000	351000	And I will show you if I scroll down on the membership pricing, if I scroll down here on the right side, you can see that this is called scroll section.
+351000	358000	And this is where I've added the text pricing. And that is what has created that option to skip straight to pricing.
+358000	364000	So if there's ever a time where you need to skip to a section, this is how you do it. But these are all going to be created for you.
+364000	372000	I'm just including that in the video for the sake of posterity and making sure that I explain everything that's included in the product in case you ever need it.
+372000	382000	So with that, we're going to have this quick link to go to the memberships. And then if you need to, you can jump to a section. But right now, that's not necessary.
+382000	394000	Open a new tab is very helpful if you're linking out to an external website. So for example, if you add a shop in the future, what I would do is I would use the open in new tab option.
+394000	402000	And then I would add, actually, maybe that's a good example. So to show you how this all works, I'll add an option for shop.
+402000	411000	So say that you add a merch store, right? I'm going to call it shop. That is going to go in the navigation bar. And then it'll also go in the footer a little bit later.
+411000	424000	It'll be a part of the menu links. And then after that, I'm going to link it to some kind of external website. So I'll just say for now, Shopify.com, just for the sake of example.
+425000	434000	And then I'm going to have that open in a new link. And then is it a drop down? No, it's not a drop down. What is a drop down? A drop down is this kind of list here.
+434000	447000	This is also included in that identifier. This is also kind of a drop down. But it's not in the same way. This is just a plain and simple drop down. And so it's really easy to make more of these. And I'll show you how to do it.
+448000	456000	If you ever want to make a drop down, then the way that would work is I wouldn't need a link here. So I would get rid of that.
+456000	466000	And I would turn off open a new tab. And then I would say simple list. So there's two options here. One of them for login cards, one of them for simple list.
+466000	474000	You'll never need to use the login cards. One again, it's only used in one place. And that is for the membership login. That's what these are. These are login cards.
+474000	480000	This is just a simple drop down. So we're going to select simple list.
+480000	494000	Now, if I am going forward with the simplest button style is standard. We don't have to edit that. But if you did edit it, just know that it wouldn't actually make a difference unless we were using action buttons.
+494000	502000	So that option is only for the buttons. And I'll show you what that looks like more when I add to become a member button.
+502000	512000	And then under links, I would click on this option here. And then I would add to this little table. So like I said, I now want to make it a drop down just to show you how that works.
+512000	521000	So let me come over here and show you if I refresh. We now have an option for shop, but there's nothing in the drop down. But I have made it a drop down.
+521000	532000	So it is working properly, but there's nothing in there yet. So I just have to come over here. And I have to do a similar process as I just did, which is to give it a title, give it a link, fill out some other information.
+532000	545000	And then I am going to be able to edit. So if I say shop link one, this would never happen. But I'm just doing it for the sake of example shop link.
+545000	560000	I'll just do, yeah, I'll do Shopify again as an example shopify.com open a new tab. Yes. And then a description doesn't need one image doesn't need one because those only exist for the login cards over here.
+560000	572000	So you don't have to worry about those. So then I'm going to add shop link to shopify.
+572000	586000	There we go. Here I enter. Oh, sorry, I meant to make that a little shopify.com. And then I'll open a new tab. And there you go.
+586000	593000	Just to explain that, I'll show you. I'll uncheck one of them as open a new tab to kind of explain what that is. But then I'll go ahead and publish.
+594000	598000	Now, once I've published, I can come over here and I could refresh the site.
+598000	606000	And you can see live in the navigation bar, I have a brand new drop down and it takes me to shop link one, which is shopify.com.
+606000	618000	And then the other one takes me to shop link to. There you go. And then let me just check one thing actually.
+618000	623000	Oh, geez, it got dark already. It's dark so early now. But anyway, sorry. So I was taking a look at it.
+623000	627000	I just had to tweak something really quickly because I noticed a bit of an issue. But it's fixed now.
+627000	635000	So yeah, if you click on these, you can see that it opens shop link number one opens in a new tab. And then shop link number two opens in the same tab.
+635000	644000	So that's just what that does. So now I'm going to go back. Oops, I've lost it. Let me go back to CMS. There we go.
+644000	649000	So looking at the CMS, we were looking at shop, which is the new one that I've just added.
+649000	655000	And I know how to shop link number one and shop link number two. So that's how you go about making a drop down.
+655000	663000	Now, that's pretty straightforward. And if you want to rearrange the items, you know, I can take shop and I can move it all the way to the front.
+663000	672000	And let me just have publish, update that. There we go. Should be good to go. Take a look at the live link.
+672000	681000	And there we have it. Shop is now at the beginning. And now if I want shop to no longer be a drop down, then I can just say drop down none.
+681000	691000	And then I don't have to delete these, but for the sake of it, I should, you know, it would be best to get rid of the stuff that's not being used just so that it's obvious.
+691000	705000	And then I'll just go ahead and have just shop, you know, as a link of its own shop at 5.com and then open a new tab, hit publish, hit update.
+705000	714000	There you go. And then I'll refresh. And then it'll no longer be a drop down because I've selected drop down none. And now it's just a link of its own.
+714000	727000	And once you guys go ahead and actually do this, what I would suggest is that you put it right after the member log in or sorry right after our club so that it's at the end of the nav menu links.
+727000	731000	So if I hit publish again, you'll see that it appears.
+731000	738000	Refresh. Over here. So our club and then shop. There you go.
+738000	748000	So this is where I actually recommend putting it, either that or like before, actually maybe that would be even better, like putting it before our club.
+748000	753000	So once you guys add a store somewhere at the end like that would be best.
+753000	758000	Sorry, did I not say.
+758000	767000	It's important. But yeah, so now that I've shown you how to add an item to the navigation bar. Yes, if you make a shop, I recommend putting it here.
+767000	779000	If you now need to edit the footer, then it's very much the same. I'm not going to get into how to edit these two icons here because you shouldn't ever need to.
+779000	787000	It was kind of designed around having only a couple like you can maybe get away with another one, but I don't really recommend it. That was kind of not the intention.
+787000	794000	So I'm just going to delete the shop one that we've just created and I'll publish those changes and then I'm going to come down here to the footer.
+794000	806000	So if I take a look at the footer on the live website, you can see that it also has in the same way as like this is a drop down where there's like our club and then a couple of items within it.
+806000	818000	This is almost a similar concept where it has a title, just like this is kind of a title, and then it has a list of links underneath it, just like these are a list of links underneath it.
+818000	833000	And so because of that, it actually functions in much the same way. So if I'm looking at the about one, for example, and I head over to the CMS, then I can find about. So let's go to do about. There it is. And it's present in the footer.
+833000	841000	So that's exactly where we want it to be. We want it to be in the footer. And then if we go under here, we can see that there is two options here for the footer.
+841000	853000	There is the link columns and then there is the legal links. So legal links are the options that kind of appear down here. They'll appear right here in the bottom middle.
+853000	859000	So if you ever need to put a privacy policy or that kind of thing, you would just put that down here in the bottom middle.
+859000	866000	But at the time of launch, that wasn't necessary. So it hasn't been included. But the functionality is there to put in there in the future.
+866000	876000	So next, we're just going to go ahead and click on footer link columns. There you go. And then about is already there.
+876000	882000	Open a new tab is not necessary for this one. And it also doesn't need a link because it's just a title.
+883000	895000	And then we're going to come over here. Simple list is also correct. Let's just open up the panel here to make it a little bit easier to look at about footer. It's in the link columns.
+895000	906000	And then it's a simple list. So now I can see that the link below is the list below is about us. Find us and contact us.
+906000	915000	And I'll just add another one test link. And I'll just add that one in. And just for the sake of it, I'll just pick a page here.
+915000	925000	So I can just go in and say, board members, why not? And then it doesn't need a description and it doesn't need an image because again, that only applies to the login items.
+925000	928000	So I'll hit update.
+928000	934000	And then once that is what that's updated, I'm just going to come over here and refresh.
+934000	939000	And then you can see under the about we have about us, find us, contact us, and then test link.
+939000	944000	So I was able to update the footer and add something to the footer. So that's exactly how you do that.
+944000	950000	And now I'm just going to go ahead and delete that, remove it. There you go. And I'm going to publish those changes.
+950000	954000	And then I'm just going to go through the final couple of things that the footer is able to do.
+954000	962000	So the first one is that the footer is also able to have a social link.
+962000	967000	So let me just show you where that is edited as well.
+967000	977000	Okay, there we go. I just realized I have an item missing. So now if you ever need to edit your socials, the way that it works is it's also in this list.
+978000	986000	So if you go over here and you make sure that footer is checked, and then underneath the footer, you choose social links, which you don't have to worry about this.
+986000	994000	Like it's already here by default, but if you ever need to add to it or delete it, then it works the same as like a drop down where inside there's like a list of them.
+994000	1004000	So you've got Instagram, Facebook, and YouTube, and you can just edit any of these links if you ever need to, or you can add another one or remove one if you ever get rid of your social media.
+1004000	1015000	And then you just have to come over here and select an icon for it, which is something that just appears strictly for these items in particular, like the social ones, I mean.
+1015000	1021000	And then what that's going to do is you're actually going to be able to update that in one place.
+1021000	1037000	So if you just change this here, and just for the sake of it, I'll change this to YouTube, or rather I'll change the YouTube link here, because you don't see a name. So I'm just trying to think of what's a good demo example.
+1037000	1048000	I'll just change it to Shopify.com again, say that Shopify is your social media, just for the sake of example.
+1048000	1053000	Or rather, you know, I'm actually just going to change the icon. Maybe that would be the easiest way to visualize it.
+1053000	1063000	I'll change it over here to, we already have a Facebook LinkedIn.
+1063000	1067000	Let's say that you have a LinkedIn, and then I'll just go and publish that.
+1067000	1078000	And then once I refresh over here, you're actually going to see that change applied right here in the footer, you know, and now it's going to take you to whatever link you've added.
+1078000	1085000	And then it also is going to update that in the other place where there is social media, which is over here on the contact page.
+1085000	1092000	And so you actually only have to change your social details in that one place, and then it'll apply across the rest of the whole website.
+1092000	1097000	So that's all that's needed if you ever want to edit your socials.
+1097000	1102000	And with that, we've pretty much concluded everything that needs to be done with the socials.
+1102000	1112000	So just know that if you ever need to edit your navigation bar or your footer or the social links or the legal links or anything like that, then all of it is going to be present right here.
+1112000	1120000	I'll even just give you a quick example for the bylaws or something else that needs to be like in the legal section. Say it's like a cookie policy.
+1120000	1126000	If we ever end up needing to add something like that, then I can just go over here and I can enter in cookie policy.
+1126000	1132000	And then I would just add a link, which I haven't added yet. I'll just make it a link to home for the time being.
+1132000	1138000	And then all of the rest of this looks good. It is not a drop down and it is primary.
+1138000	1141000	Then we'll just go ahead and go with that publish.
+1141000	1147000	Oh, and then I have to check show on the site.
+1147000	1152000	That's also not something you have to worry about just if you ever want to turn it off, just to click that.
+1152000	1156000	And then I'll just refresh scroll all the way down to the bottom.
+1156000	1161000	And you can see that there's a spot here at the bottom for legal links and they they go down here.
+1161000	1165000	So that's where that ends up. So I'll just turn that back off.
+1165000	1168000	Camera to the link that's in there, publish it.
+1168000	1173000	And there you go. So that is your guide on how to edit the navigation bar and the footer.
+1173000	1178000	So the social media links that appear in the footer and on the contact page.
+1178000	1180000	That's it.

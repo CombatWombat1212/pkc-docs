@@ -1,0 +1,40 @@
+start	end	text
+0	30000	Hey, PKC! So I'm just going to be looking at this is like an offshoot of the editing content stuff and I'm going to be talking specifically about the coaches page because the coaches page is built a little bit differently because it relies on the CMS. So if I head over here to the coaches page, you're going to see that all of this stuff can be edited exactly how you're already editing it before. So if I click on this and I go over here, I can look at the title and I can look at the body
+30000	58000	and then I could, you know, change these things, add whatever I want and then remove whatever I want and then I could publish those changes with the publish button up here and it would be done. But if I want to edit this coaches list, then that process looks a little bit different. You can see I can still edit the eyebrow text of the heading section, the title of the same section, and then the body text of the same that would go underneath.
+58000	82000	But if I want to edit the actual coach items themselves, then I would have to come at it from a different way. And even the lessons down here, you know, you can edit if you look at the lessons list, you can open up these cards here and you can see that there's like a little section or a little card for each one. So the private lessons can be seen right here in this lessons list.
+82000	98000	And then number two can be seen here under this one. But again, like all of that is available to me right here. So then why isn't the coaches. There's no option here for the coaches. It's very different than the others.
+98000	118000	The reason why is because these pages, these, these, this list here, sorry, needed to be able to be opened in a separate page. You needed to not just have this list here, Carlos, Dorosa, you needed to be able to click on him and go to his profile.
+118000	134000	And so in order to do that, we needed to use the CMS. And I'll show you how that works. The CMS, if you go over here and you look at canvas and then you go to CMS, you arrive here at this Microsoft Excel table kind of view.
+134000	157000	And then you'll see an option down here. One of them says site menu and the other one says coaches. So the CMS stands for content management system. And essentially it is a table or a list of different tables that fill out all of the data that then gets piped into the website automatically.
+157000	165000	So if I'm looking at Carlos Dorosa, for example, sorry to use him as an example again.
+165000	177000	But if you see here, I can look at his name. And if I click on this, you know, I clicked over here and I clicked on the little open option, then I can see his name here. I can see his photo.
+177000	194000	And I can see the slug, which is the URL that his profile appears under. You can see coaches slash Carlos, Dorosa. And then I can see the full description. And I can see the lesson cost, which appears in the little table next to or on his profile.
+194000	202000	So if I head over there to show you an example, then I'll go I'll just to start off with I'll go back to the coaches view.
+202000	211000	Right? So we're on meet our coaches and we see the list here. So we have a little preview description. We have the title and then we have the little booking and bio option.
+211000	219000	So I click on that and I go to their profile. And then I can see learn more and I can click on that and I can see the whole description.
+219000	238000	And then I can also see the pricing list here. And then I can also see the details of how to book. So if it ever comes that you need to edit any of these details or the same details, which appear on this card in this list, then that has to be done through the content management system because this one works a little bit differently.
+238000	246000	So here, as you might imagine, you can open up this tab and you can enter in any text you need to write here.
+246000	258000	So for example, if I need to change something here and I'll just write test text once more, my favorite thing to write, boom, enter that in. And then I'll click publish for the time being.
+259000	271000	You should only publish once it's actually time to commit the changes to the live website, but I'm just going to do it here for the sake of example, because the website isn't technically live yet. And then I'm going to refresh.
+271000	282000	It's always important to refresh after you publish. I'm going to go to booking and bio. And then once I do, I'm going to be able to see once again the full description here and I'll click on learn more.
+282000	300000	And if I come to the bottom, I can see test text and then that applies as well. If I were to edit any of the pricing, any of his contact details or the bio or his name or add another coach to the list or remove a coach from the list, all of that would be done here.
+300000	306000	So I'm just going to get rid of the test text, delete that and hit publish.
+306000	321000	And then I'm going to X out of that. And then if I were to create an entirely new coach, if you guys hire somebody on or you know, a new volunteer or however that structure works, then you can just go here and you can start entering in the details.
+321000	331000	So test coach, but now a couple of the fields are required, which is why this little icon appears. First of all, they're going to need a photo.
+331000	345000	So I'll just go here. I don't have one off hand. So I'll just let's see, maybe I have a picture. Yeah, sure. This one here from the fall frenzy. Yeah. So I'll just use that for the time being close out of that.
+345000	355000	Test coach is their name. So that then becomes the slug, which means that that will be the URL. So slash coaches slash test coach.
+355000	365000	And that's because that's their name. And then under the description is once again, where you would write their bio. I do recommend keeping them a little bit more lean than we've had up until now.
+365000	374000	It's been a pretty big description of like all of their accolades and that kind of thing. If you want to continue doing that by all means, like that's kind of why we added the little learn more button.
+374000	380000	So it can be very long because you can just kind of scrunch it up when you're not reading it.
+380000	388000	Just refresh. You can see that the test text to disappear there. So yeah, you can put whatever you want as the description.
+388000	396000	And then the lesson cost, each one of them currently based on the current method is broken down by number of participants.
+396000	405000	That's, you know, that's the going to be the case going forward. So if that ever changes, then you might have to reach out to us to edit this page.
+405000	410000	But for right now, if you're able to break it down that way consistently, then I would continue doing that.
+410000	419000	That's what I was seeing on the original website. So that's what I decided to adapt into the new website is this like table of pricing.
+419000	431000	So that's how it works. So you just edit it all in. So the lesson cost one person, two person, three person, four person, and then contact method can either recall only text only or text or call.
+431000	436000	And then you just add in their phone number and then all of that stuff will appear down here.
+436000	444000	So if you ever want to edit a coach or create another coach, I'm just going to say continue later. And then I'm going to delete this one.
+444000	450000	If I just go discard, done, done. And then I'll just publish it to make sure I didn't change anything.
+450000	461000	So yeah, that's how you go about that. You just edit the coaches through the content management system, which is sound scary, but it's not so scary. It's just a table like Excel where you would edit all of this information.
+461000	467000	And then if I go back over to the canvas and I look at the meet the coaches list, then this is all going to be handled automatically.
+467000	473000	You never have to change anything on this page. So if you ever want to edit the coaches, this is how you do that.

@@ -1,0 +1,540 @@
+1
+00:00:00,000 --> 00:00:30,000
+Hey, PKC. Now, today I'm going to be showing you how to create pages on your website. This is your big red sticker caution warning to hopefully reach out to us if you need support with this and to, you know, so that we can be the ones to help you make pages. You do have the ability to make pages yourself, so I do want to make sure that you're aware of that and you have the tools to do so if ever need be. However, we do highly advise that you reach out
+
+2
+00:00:30,000 --> 00:00:56,000
+to us so that we can support you in that so that the visual quality and the aesthetics and the systems at play of the website don't degrade over time. This is something that, you know, we put a lot of thought into when it comes to the layout of each pages and also the, the sort of division of information that went into calling this topic a page and this topic gets a page and this topic gets a page.
+
+3
+00:00:56,000 --> 00:01:05,000
+That's something that we constructed to hopefully answer all of the necessary questions that would require a page, but if the time comes in the future where you need one.
+
+4
+00:01:05,000 --> 00:01:15,000
+Once again, we highly recommend that you reach out to us in order to support you on this to make sure that it stays up to the same level as the rest of the product that you've got here.
+
+5
+00:01:15,000 --> 00:01:28,000
+But without warning out of the way, this is your website and I'm going to show you how to create pages if ever need be as well as some of the tricky aspects of it and how that all kind of works.
+
+6
+00:01:28,000 --> 00:01:37,000
+So looking at your website here, we have the Framer Projects view, which is what you see once you log in. I'm going to start most of the videos off here.
+
+7
+00:01:37,000 --> 00:01:49,000
+You click into PKC, which is should be the only website that you have access to and we'll just give that a moment to load.
+
+8
+00:01:49,000 --> 00:01:56,000
+Alright, so once that's ready to go, what you're going to be doing is you're going to come over here to pages and you can click the little plus button.
+
+9
+00:01:56,000 --> 00:02:00,000
+I know, shocker. You create new page.
+
+10
+00:02:00,000 --> 00:02:06,000
+Now, once you have a new page, there's something that you have to do on every single page.
+
+11
+00:02:06,000 --> 00:02:14,000
+You have to click on desktop here and then you also have to come over here and you have to select template.
+
+12
+00:02:14,000 --> 00:02:21,000
+And then once you just click the little plus 99% of the time, everything is going to be checked off for you and you're good to go.
+
+13
+00:02:21,000 --> 00:02:25,000
+All you have to do is click the plus, but there's going to be some times where you change this.
+
+14
+00:02:25,000 --> 00:02:31,000
+So I'm going to let you know what is to be edited here. So the first one is that there's main layout and then there's blue layout.
+
+15
+00:02:31,000 --> 00:02:42,000
+It's an incredibly subtle difference, but if you go between main and blue, you might notice that the background color here is changing from a light orange to a light blue.
+
+16
+00:02:42,000 --> 00:02:50,000
+There's certain pages, again, very specific ones. This is partially why we again don't advise that you do this all the time or do this willy nilly.
+
+17
+00:02:51,000 --> 00:03:00,000
+There are certain pages that have been stylized blue for both functional and aesthetic reasons that help kind of communicate what the page does.
+
+18
+00:03:00,000 --> 00:03:12,000
+For example, the coaches page, if we go under here, the coaches page has this like predominantly blue section because there's almost this kind of like announcement or important detail at the beginning.
+
+19
+00:03:12,000 --> 00:03:23,000
+So it's blue and then once you click into it, the coaches page itself is entirely blue, meaning that it is using this alternative layout, this blue layout.
+
+20
+00:03:23,000 --> 00:03:29,000
+Everything else about it is the same. It just changes the background color and there's only very specific times when you would have to do that.
+
+21
+00:03:29,000 --> 00:03:35,000
+All of this is all very specific, but you've already seen the caution warning at the beginning, so I'm going to keep going.
+
+22
+00:03:35,000 --> 00:03:44,000
+There's two different kinds of footers. One of them is a call to action, which by default says join our wait list, and there's the link that you can add.
+
+23
+00:03:44,000 --> 00:03:57,000
+And then the other option is to support us, which is this option here, which has the support us little panel buttons, and then there's one here that has no sun whatsoever.
+
+24
+00:03:57,000 --> 00:04:08,000
+But again, this is a design decision. All of these are design decisions. I'm not going to get too deep into how to make them because these are the kinds of things that were, you know, thought out already.
+
+25
+00:04:08,000 --> 00:04:19,000
+I'm just going to explain what is here, but as for the why it's not really something that can be conveyed very easily. So I'm not going to go through all of those types of things.
+
+26
+00:04:19,000 --> 00:04:29,000
+So I'm going to start off. I'm just going to use the default one support us. Now in order to add a section, you go over to the assets panel here, and then you click under sections.
+
+27
+00:04:29,000 --> 00:04:39,000
+These are going to be all of the sections that you use on the website. Every single page is going to start off with a hero, which is either going to be the primary of the secondary, and then your various content sections.
+
+28
+00:04:39,000 --> 00:04:46,000
+You can refer over here to the design section guide if you want to break down of all of the different sections that you can use.
+
+29
+00:04:46,000 --> 00:04:54,000
+But we're going to start over here and we're going to go to assets. And then since we're not on the main homepage, we're going to use the secondary.
+
+30
+00:04:54,000 --> 00:05:01,000
+So there's only two options for hero. One of them is primary. It only goes on the homepage and the other one is secondary. So we're going to go secondary.
+
+31
+00:05:01,000 --> 00:05:11,000
+We're going to drop that in. And you can see it already pretty much looks good, but we have one problem. And this is going to continue throughout the page. So I'm just going to explain it out.
+
+32
+00:05:11,000 --> 00:05:19,000
+If I go ahead and I preview this, everything looks good, right? But if I go and I stretch the page, you can see that it's not stretching properly.
+
+33
+00:05:19,000 --> 00:05:28,000
+This is a bug that Framer has where when you drag and drop in a new section, it doesn't stretch by default. It actually stays fixed, fixed to a certain width.
+
+34
+00:05:28,000 --> 00:05:34,000
+But we can't have that. We need to be responsive. So for every section that you drag and drop in, you're going to see me doing this.
+
+35
+00:05:34,000 --> 00:05:42,000
+So if you're going to click on it, you're going to hit fill. And that is going to show, if I show you here now, it's going to fix the problem.
+
+36
+00:05:42,000 --> 00:05:51,000
+And now it's perfectly responsive because all of these section blocks were already designed to be responsive. It's just that when you first drag them in, they need to be told.
+
+37
+00:05:51,000 --> 00:05:55,000
+So from there, I'm just going to go ahead and add in a couple of sections to kind of show you how it works.
+
+38
+00:05:55,000 --> 00:06:00,000
+So I'm going to drop in first is a section gap. Now this is a very important part of the process.
+
+39
+00:06:00,000 --> 00:06:06,000
+The section gap is a component here that adds equal spacing between all of the different sections.
+
+40
+00:06:06,000 --> 00:06:14,000
+So if I go over here and I look at my layers, I've dropped in a hero secondary. That's this one. And then a section gap, which is the space underneath.
+
+41
+00:06:14,000 --> 00:06:23,000
+It's hard to select because it's empty, but we can go here. We can choose medium, small, extra small, none.
+
+42
+00:06:23,000 --> 00:06:28,000
+These are all design decisions that I'm not going to get into. This is why I would advise that you reach out to us.
+
+43
+00:06:28,000 --> 00:06:34,000
+But to start off, I'm just going to put it at medium. Medium is going to work for most things.
+
+44
+00:06:34,000 --> 00:06:41,000
+And then I'm going on downwards here to the statistics. Why don't we add a statistic next?
+
+45
+00:06:41,000 --> 00:06:49,000
+Again, narrative page layout and how to do all that is not something that I'm going to get into. So I'm just going to be dropping in a couple of sections to show you how it works.
+
+46
+00:06:49,000 --> 00:06:57,000
+Now that we've added in our first section, you can see what I did was I came over to the layers and I made sure that it happened underneath the gap.
+
+47
+00:06:57,000 --> 00:07:04,000
+And that's just to give it some space from the hero section here. And then I'm going to add another gap underneath it.
+
+48
+00:07:04,000 --> 00:07:10,000
+And I can do that by copying with control C and then pasting with control V.
+
+49
+00:07:10,000 --> 00:07:17,000
+Or I can go over to the assets and then drag in another section gap. Either one works. And now I'm going to undo that with control Z.
+
+50
+00:07:17,000 --> 00:07:23,000
+Now that I have that, I can edit all of the content. Now there's an entire video dedicated to editing content.
+
+51
+00:07:23,000 --> 00:07:35,000
+But since you've probably already seen that, I'm just going to come over here and I'll show you really quickly that as usual, we have all of the component settings over here on the right side, including the statistics, the label for each and so on.
+
+52
+00:07:35,000 --> 00:07:38,000
+So I'll just say 90.
+
+53
+00:07:38,000 --> 00:07:43,000
+That should be there. 90.
+
+54
+00:07:43,000 --> 00:07:50,000
+And you can see that the text updates. This is just random values that I'm picking.
+
+55
+00:07:50,000 --> 00:07:56,000
+I guess label text was a good enough example, but I'll use the classic default text warm it's up to kind of show you that it's changing.
+
+56
+00:07:56,000 --> 00:08:06,000
+So there you go. It's updating. Perfect. So now this section is going to do everything that you want. And it'll function just as it does as is currently being used on site.
+
+57
+00:08:06,000 --> 00:08:18,000
+Now the only other thing once again is you have to change it from fixed to fill. And again, just to demonstrate the difference that that makes right now it's not using fill it's using fixed.
+
+58
+00:08:18,000 --> 00:08:26,000
+And it's locked at the incorrect size. So I have to go in and I have to tell it to fill.
+
+59
+00:08:26,000 --> 00:08:30,000
+And I stretch and then there we go. It's all working perfectly.
+
+60
+00:08:30,000 --> 00:08:34,000
+I'm only going to go and add a couple of more sections here to kind of show you how it works.
+
+61
+00:08:34,000 --> 00:08:39,000
+The next one, why don't we do an FAQ? That's a section that you might have to add every now and then.
+
+62
+00:08:39,000 --> 00:08:50,000
+Now, once again, I have to mind the section gap and I have to copy with control C and then paste another one with control V to add an amount of spacing in between them.
+
+63
+00:08:50,000 --> 00:08:55,000
+And yet, so the way that it should look is gap section, gap section, gap.
+
+64
+00:08:55,000 --> 00:09:08,000
+So now we have our FAQ. You can go down here and you can add whatever text you do like.
+
+65
+00:09:08,000 --> 00:09:15,000
+Obviously that appeared in the eyebrow. I'll put it in the header just to be clear. There we go. And this is the eyebrow text.
+
+66
+00:09:15,000 --> 00:09:22,000
+And I'll go into this more deeply in other videos, but you can just erase the text to remove that part of that component.
+
+67
+00:09:22,000 --> 00:09:29,000
+So here we go. Here's the FAQ. And then what do we do? Every single time we set it from fixed to fill.
+
+68
+00:09:29,000 --> 00:09:39,000
+Now, this should pretty much explain the process. There's no real tricks other than that. It's just simply this is how you lay out all of the different sections.
+
+69
+00:09:39,000 --> 00:09:48,000
+You just have to drag and drop them in. And then sometimes they, oh, this is a good example actually because sometimes they look a little funny.
+
+70
+00:09:48,000 --> 00:09:56,000
+Again, this is like a weird quirk of framework and it has to do with the same problem that we've had up until now. You just need to change it from fixed to fill.
+
+71
+00:09:56,000 --> 00:10:04,000
+And it's just, it's weird. It's unfortunate that it does that. It was unfortunately not able to be prevented very easily. But once again, you guys shouldn't have to be doing this very often.
+
+72
+00:10:05,000 --> 00:10:11,000
+It was an unfortunate side effect of this process.
+
+73
+00:10:11,000 --> 00:10:20,000
+But here we have a basic text area. We're able to write anything once more. There you go.
+
+74
+00:10:20,000 --> 00:10:26,000
+All right. So I am going to move on now. This is the basics of how to lay out a page. You're going to use the gaps.
+
+75
+00:10:26,000 --> 00:10:39,000
+Sometimes you might change the gap height. There's an example of when you might change it. And that's just because the nature of the component above it is such that these can, you know, use a little bit of less gap and look even better.
+
+76
+00:10:39,000 --> 00:10:48,000
+Because by default, it would be over here. And it looks better when it's quite a lot closer given the nature of the section that came before it. So that's how that works.
+
+77
+00:10:48,000 --> 00:10:55,000
+Now another part of the process that's really important to know is you then have to name your page.
+
+78
+00:10:55,000 --> 00:11:04,000
+Now say that this page will just call it test page. That means that it'll now be visible underneath slash test page.
+
+79
+00:11:04,000 --> 00:11:12,000
+So you can see if I were to go to the website right now, it's still on a test link, which is this wandering square dot framework.
+
+80
+00:11:12,000 --> 00:11:19,000
+You know, we haven't uploaded it to the website yet. If I were to go to test page, it's not going to load yet.
+
+81
+00:11:19,000 --> 00:11:27,000
+But now if I click on publish, undraft and publish update, there we go.
+
+82
+00:11:27,000 --> 00:11:34,000
+The website has been updated. If I head back over here and click refresh, then the page is going to be fully visible.
+
+83
+00:11:34,000 --> 00:11:40,000
+Everything working as you would expect on the website. So there you go.
+
+84
+00:11:40,000 --> 00:11:45,000
+So now the page has been launched. And I'm going to do a couple more things that I'm going to delete it.
+
+85
+00:11:45,000 --> 00:11:49,000
+Just for my own sake, and because it's a test page.
+
+86
+00:11:49,000 --> 00:11:59,000
+Now what I need to do is I in order to launch a page that is now ready, say you feel that all of this content and added all of the images and stuff like that.
+
+87
+00:11:59,000 --> 00:12:03,000
+You would then need to do a couple of things to finalize this process.
+
+88
+00:12:03,000 --> 00:12:06,000
+The first is that framework has a bit of a bug.
+
+89
+00:12:06,000 --> 00:12:14,000
+The bug is that if I were to go and open this on my phone right now, it unfortunately loads just like this.
+
+90
+00:12:14,000 --> 00:12:21,000
+It loads extra wide in a laptop view or a desktop screen view, which is strange.
+
+91
+00:12:21,000 --> 00:12:25,000
+And I don't know why framework insists upon doing that. I've tried to fix it.
+
+92
+00:12:25,000 --> 00:12:29,000
+It's an inherent problem with the tool unfortunately.
+
+93
+00:12:29,000 --> 00:12:33,000
+So if I go and I scrunch this down, you can see that I get the mobile version.
+
+94
+00:12:33,000 --> 00:12:39,000
+But I don't actually see this on my phone right now, which is unfortunate because I should by default, I should.
+
+95
+00:12:39,000 --> 00:12:46,000
+And so what you need to do is you need to come over here to this little plus icon, and you need to click on it, and then you need to click phone.
+
+96
+00:12:46,000 --> 00:12:50,000
+You don't need to do a single other thing. This simply needs to exist.
+
+97
+00:12:50,000 --> 00:12:56,000
+You can ignore it. You never have to touch it, update it, interact with it, do anything else of the sort.
+
+98
+00:12:56,000 --> 00:12:59,000
+You can ignore it completely. All it has to do is exist.
+
+99
+00:12:59,000 --> 00:13:08,000
+So once you click the little plus and add a phone, now it'll properly load this here mobile version when you open the website up on a phone.
+
+100
+00:13:09,000 --> 00:13:13,000
+So just know that this is fixing a problem and fixing some headaches down the road.
+
+101
+00:13:13,000 --> 00:13:16,000
+There's a bug that exists if you don't do this.
+
+102
+00:13:16,000 --> 00:13:22,000
+Lastly, I'm going to go over here from the canvas dropdown to the settings.
+
+103
+00:13:22,000 --> 00:13:30,000
+And now, once I'm here, I just need to visit the test page underneath page here on the left side.
+
+104
+00:13:30,000 --> 00:13:36,000
+Here is where you can see all of the different SEO settings, SEO stands for search engine optimization.
+
+105
+00:13:36,000 --> 00:13:51,000
+This includes a little preview image that appears on Google, or if somebody texts or posts your website pages to someone else or to a social media, then this little thumbnail appears.
+
+106
+00:13:51,000 --> 00:13:59,000
+So if I were to post something about the memberships page, and I would say, hey, come check out PKC memberships.
+
+107
+00:13:59,000 --> 00:14:08,000
+And I share the link, then this image is automatically attached to that link, no matter where I post it, whether it's Facebook or Twitter or anything else.
+
+108
+00:14:08,000 --> 00:14:16,000
+A link is automatically associated with that or an image is automatically associated with that link.
+
+109
+00:14:16,000 --> 00:14:24,000
+Now, that's something to be aware of when you're creating your own pages is that we were only able to prepare this image for the ones that we know about.
+
+110
+00:14:24,000 --> 00:14:35,000
+So this might be missing if you go ahead and add new pages. It will be missing. You would have to make your own and I don't recommend making your own because then it would, you know, clash with the other ones.
+
+111
+00:14:35,000 --> 00:14:39,000
+So that's another reason why I don't recommend creating your own pages.
+
+112
+00:14:39,000 --> 00:14:47,000
+Here we can see the title, which is the title that appears on the links. I asked that you then follow this exact same naming convention.
+
+113
+00:14:47,000 --> 00:14:56,000
+We can even copy it with control C. So I'm going to copy that and come over here, paste it in memberships. This would now become test page.
+
+114
+00:14:56,000 --> 00:15:08,000
+And then this little delimiter here, which is a straight line. It's a common practice in the title of, in the title of web pages to use this kind of a delimiter or separator.
+
+115
+00:15:08,000 --> 00:15:20,000
+So we would say test page, pickle bulk alone a club. And then after that, we would write a description. Now, I'll show you what that kind of looks like. Again, this is all SEO stuff stuff that you shouldn't have to worry about.
+
+116
+00:15:20,000 --> 00:15:31,000
+But once again, I do apologize for continuing to harp on it, but this is just to explain why there's, you know, reasons behind my, my suggestions here.
+
+117
+00:15:31,000 --> 00:15:45,000
+SEO descriptions need to be written for every single page. This includes a brief description of what purpose the web page serves and what is on it and why somebody might visit it. It's kind of a combination of these things.
+
+118
+00:15:45,000 --> 00:15:55,000
+And it has to be a very brief sentence where you explain that. And then that will appear when somebody Googles that page or it appears in Google results.
+
+119
+00:15:55,000 --> 00:16:12,000
+And so you basically just need a sentence to describe this page. Again, SEO is a whole skill in itself and knowing, you know, what to write. It's something that can be better or worse, depending on your like ability to write these descriptions.
+
+120
+00:16:12,000 --> 00:16:25,000
+And generally, it's pretty basic and it should be okay to include your owner to take a good guess based on the examples of the other pages. But again, it's another example where specialty is important for this kind of thing.
+
+121
+00:16:25,000 --> 00:16:42,000
+So specialty and advice and, you know, that sort of thing. So that's all you need to know. The only thing that I will mention is that without the only exception to this kind of structure for how pages are made is the coaches page.
+
+122
+00:16:42,000 --> 00:16:52,000
+And that's because the coaches page is powered by your CMS. There's actually a table where these coaches exist. And you can view that if you go up here from Canvas to CMS.
+
+123
+00:16:52,000 --> 00:17:10,000
+And you, of course, know this because this is in other videos. But this explains all of the data related to those coaches and it puts them all in a table. Now, unfortunately, with the cheapest available plan with Framer, you're only allowed two different CMS tables.
+
+124
+00:17:10,000 --> 00:17:23,000
+One of them is being used for coaches and the other one is being used to power the navigation bar and the footer, which is very important because that way you have one central place to edit the navigation bar and the footer as easy as possible.
+
+125
+00:17:23,000 --> 00:17:34,000
+So unfortunately, this type of structure here where you have a sub page after a list of items. So in this case, coaches, each one has a coaching page.
+
+126
+00:17:34,000 --> 00:17:45,000
+You're actually not going to be able to do this again unless you choose to pay Framer more and upgrade to the next level up of your of your Framer plan.
+
+127
+00:17:45,000 --> 00:17:57,000
+Thankfully, I don't believe that to be necessary. And given what you guys talked about part of the reason why I, you know, went this route was because it didn't seem like this would come up in any other sense.
+
+128
+00:17:57,000 --> 00:18:12,000
+So, you know, hopefully that will never happen. And, you know, if so, we'll have to cross that bridge when we get there. But ultimately, I don't think it's very likely. And there's probably going to be another way to deal with whatever comes up rather than using another CMS page.
+
+129
+00:18:12,000 --> 00:18:23,000
+So yeah, that's the only exception to creating pages. Otherwise, I'm going to go ahead and delete this page by clicking the right click option, seeing all these options here.
+
+130
+00:18:23,000 --> 00:18:30,000
+But draft if you wanted to non permanently remove it from the website and delete if you want to get rid of it forever.
+
+131
+00:18:30,000 --> 00:18:52,000
+But I'm just going to go ahead and do that in a moment. But the only other thing I want to mention is, of course, you would also then have to edit the navigation bar or the footer to add test page or whatever page you're working on to the navigation bar or the footer so that people can actually reach that page through the regular browsing.
+
+132
+00:18:52,000 --> 00:19:05,000
+Because just by creating it here, yes, it does exist. But it unfortunately isn't accessible yet to a user because they wouldn't have any way of finding it unless they typed in test page.
+
+133
+00:19:05,000 --> 00:19:16,000
+So you'd have to add it to either the navigation bar or the footer. And there's a whole video dedicated to how to edit those. So with that, I'm going to right click and I'm going to delete it.
+
+134
+00:19:16,000 --> 00:19:22,000
+It's gone. And that concludes the examples of how to create pages.
+
+135
+00:19:22,000 --> 00:19:29,000
+I'm just going to publish once again to update having deleted that page. And we're going to call it there.
+

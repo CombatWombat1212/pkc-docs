@@ -1,0 +1,15 @@
+{
+  "provider": "vimeo",
+  "id": "",
+  "hash": "",
+  "title": "Framer Basics",
+  "previewSrc": "/videos/framer-basics-needs-edit.mp4",
+  "chapters": [
+    { "time": "0:00", "title": "Opening the project" },
+    { "time": "0:53", "title": "The canvas and views" },
+    { "time": "3:35", "title": "Pages and layers" },
+    { "time": "6:43", "title": "Design pages and the section guide" },
+    { "time": "7:56", "title": "The CMS and site settings" },
+    { "time": "11:17", "title": "Editing, previewing and publishing" }
+  ]
+}
