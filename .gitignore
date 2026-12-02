@@ -19,7 +19,5 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# TEMPORARY: local video files for reviewing chapters before Vimeo upload. Remove before launch.
-/static/videos
 
 .vercel

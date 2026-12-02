@@ -30,18 +30,10 @@ export type VideoData = {
   /** The private hash for unlisted videos (the part after the id in vimeo.com/123456789/abcdef1234). */
   hash?: string;
   title: string;
-  /**
-   * TEMPORARY, REMOVE BEFORE LAUNCH: local file shown while `id` is empty, for reviewing
-   * chapters before the video is on Vimeo, e.g. "/videos/section-guide.mp4" (static/videos is git-ignored).
-   */
-  previewSrc?: string;
   chapters: Chapter[];
 };
 
 const SEEK_EVENT = 'pkc-video-seek';
-
-/** The local preview file is only used by the dev server (npm start), never in a build. */
-const SHOW_LOCAL_PREVIEW = process.env.NODE_ENV !== 'production';
 
 /** "1:02:03" | "2:15" | "135" | 135 -> seconds */
 export function toSeconds(time: number | string): number {
@@ -106,14 +98,12 @@ function readStartTime(): number {
 export default function VideoChapters({video}: {video: VideoData}): React.ReactElement {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const playerRef = useRef<VimeoPlayer | null>(null);
-  const fileRef = useRef<HTMLVideoElement>(null); // TEMPORARY local preview
   const frameRef = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(0);
   // Start time from ?t= is only known in the browser; render 0 on the server.
   const [startAt, setStartAt] = useState(0);
-  const localPreview = SHOW_LOCAL_PREVIEW && !video.id ? video.previewSrc : undefined; // TEMPORARY
-  const vimeoId = localPreview ? '' : video.id;
+  const vimeoId = video.id;
 
   const chapters = useMemo(
     () =>
@@ -166,11 +156,6 @@ export default function VideoChapters({video}: {video: VideoData}): React.ReactE
 
   const seek = useCallback((seconds: number) => {
     setCurrent(seconds);
-    const file = fileRef.current; // TEMPORARY local preview
-    if (file) {
-      file.currentTime = seconds;
-      file.play().catch(() => {});
-    }
     const player = playerRef.current;
     if (player) {
       player
@@ -215,19 +200,6 @@ export default function VideoChapters({video}: {video: VideoData}): React.ReactE
             allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
-          />
-        ) : localPreview ? (
-          // TEMPORARY local preview, remove before launch
-          <video
-            ref={fileRef}
-            src={localPreview}
-            controls
-            preload="metadata"
-            aria-label={video.title}
-            onTimeUpdate={(e) => setCurrent(e.currentTarget.currentTime)}
-            onLoadedMetadata={(e) => {
-              if (startAt > 0) e.currentTarget.currentTime = startAt;
-            }}
           />
         ) : (
           <div className={styles.placeholder}>Video coming soon</div>

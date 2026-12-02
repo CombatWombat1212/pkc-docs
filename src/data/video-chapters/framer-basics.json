@@ -3,7 +3,6 @@
   "id": "",
   "hash": "",
   "title": "Framer Basics",
-  "previewSrc": "/videos/framer-basics-needs-edit.mp4",
   "chapters": [
     { "time": "0:00", "title": "Opening the project" },
     { "time": "0:53", "title": "The canvas and views" },
