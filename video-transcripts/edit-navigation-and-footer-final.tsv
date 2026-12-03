@@ -1,0 +1,309 @@
+start	end	text
+0	30000	Hey, PKC. So this time around, I'm going to be showing you how to edit the navigation bar and the footer. And these are done through the content management system, which I explained in another video as it related to the coaches. I'm hot off the heels of having recorded that video, so I'm going to show you this one since I'm on a roll talking about the content management system, clearly. So we're going to start off on the project's view, just as you would if you had just logged in. And then you're going to
+30000	59440	click on PKC. And then we're going to give that a moment to load. So this is going to be how to edit the navigation bar. So what is the navigation bar? Well, it's the bar up here where you navigate the website from. Then it also includes, in this case, if I go all the way down here,
+59440	70440	the footer where she there she is. So it also includes the footer. So today, I'm going to be teaching you how to edit the navigation bar, but also the footer.
+73440	87440	So for step number one, we're going to go over here and we're going to come over to the canvas option up here. We're going to click the little drop down and then we're going to go to the CMS.
+87440	106440	Once again, once again, the CMS stands for content management system. So we're going to click over here and we're going to see this like Excel table style view of all of the information that exists on the navigation bar and also the footer, a kind of all displays in one place.
+106440	119440	I'll kind of break down how it works. It's a little bit strange, but once you get the hang of it, you'll see that it all is like pretty easy if you just need to go in and make a quick change, but it's a little bit odd to kind of get a hold of.
+119440	123440	So I'm going to try my best to break it down in a way that makes sense.
+123440	142440	So first of all, if you ever need to edit something that's in either the navigation bar up here, you know, any of these drop downs or any of these clicks, these links here, these things on the side, these little cards for the membership login, any of these links down here or the social media or add like legal pages down here.
+142440	149440	If you ever need to make any of those changes, this is where you do it from. You do it from the site menu tab of the content management system.
+149440	164440	So if you're here, you can see a couple of things. First of all, you might see the titles here, membership, ways to play, coaching, our club, you know, make sense. You can kind of start to imagine what those might be. They're probably the buttons that are listed up here.
+164440	177440	And you'd be right if you thought that. Once you take a look at that, you can kind of ignore status. It's not super relevant. You can also ignore slugs. So hopefully you won't see those. I'm going to get rid of those now.
+177440	192440	But now you're going to see next after that location. So location is really important because this is going to determine whether or not the information that you've entered appears in the navigation bar or in the footer. Right.
+192440	201440	So the navigation mark or the footer. If we have it selected as nav, then that puts it in the nav in the top. And if we put in the footer, then it puts it in the footer.
+201440	211440	And this kind of tells the website where to pipe the different information to. So if I click on the memberships one and I open it up, then I'll just explain here all of the different options.
+211440	222440	So the first step is the title. And that is what is going to appear as the actual button text. So if you ever want to edit the button text, that's exactly where you do it. You would just edit the title.
+222440	233440	From there, you don't have to worry about status or slug. You can ignore those two for location. Once again, this is either going to put it in the navigation bar or the footer.
+233440	243440	Everything and the top half here is set to be placed in the navigation bar. And that's intentional. So you shouldn't be adding to this list very often. If ever, hopefully never.
+243440	248440	And you also shouldn't be adding to the footer list often, if ever, again, hopefully never.
+248440	254440	But if you ever need to, then that is how you determine whether it appears in the navigation bar or the footer.
+254440	269440	So once you see that, then you can see here that there's a section. The section here says nav links or action buttons. Those are these here. These ones here are the nav links. And this is the action buttons.
+270440	282440	You can see in my tutorial on how to launch new memberships or how to expand your membership offerings. There is a need to add a button to this list. And that button is the become a member.
+282440	290440	And I'll show that to you in a moment. But basically that just gets added onto the website here. But I'll kind of show you how that works once I get to it.
+290440	297440	And so since we're editing the nav menu links, we're going to select menu links. Again, that is this grouping here.
+297440	306440	We're going to then take a look down and see the link. So right now it's set to slash memberships. That just takes you to the memberships page.
+306440	313440	If I click on this, it actually lists every single page on the website, which is super handy. So you don't have to remember it or anything. You can just pick whichever one it is.
+313440	319440	So say I wanted to change this link to coaches, then I would just go ahead and do that. And I will click on coaches.
+319440	330440	And then if that page has anchor points on the page. So for example, memberships, you have the option to skip straight towards pricing, then you can go ahead and do that as well.
+330440	339440	I can actually show you really quickly if you ever need to edit that and ever need to add something similar.
+339440	346440	I'll go over to the memberships page and I will show you if I scroll down on the membership pricing.
+346440	353440	If I scroll down here on the right side, you can see that this is called scroll section. And this is where I've added the text pricing.
+353440	358440	And that is what has created that option to skip straight to pricing.
+358440	362440	So if there's ever a time where you need to skip to a section, this is how you do it.
+362440	372440	But these are all going to be created for you. I'm just including that in the video for the sake of posterity and making sure that I explain everything that's included in the product in case you ever need it.
+372440	377440	So with that, we're going to have this quick link to go to the memberships.
+377440	382440	And then if you need to, you can jump to a section. But right now, that's not necessary.
+382440	387440	Open a new tab is very helpful if you're linking out to an external website.
+387440	394440	So for example, if you add a shop in the future, what I would do is I would use the open in new tab option.
+394440	398440	And then I would add, actually, maybe that's a good example.
+398440	402440	So to show you how this all works, I'll add an option for shop.
+402440	406440	So save that you add a merch store, right? I'm going to call it shop.
+406440	411440	That is going to go in the navigation bar. And then it'll also go in the footer a little bit later.
+411440	419440	It'll be a part of the menu links. And then after that, I'm going to link it to some kind of external website.
+419440	424440	So I'll just say for now shopify.com just for the sake of example.
+424440	430440	And then I'm going to have that open in a new link. And then is it a drop down? No, it's not a drop down.
+430440	437440	What is a drop down? A drop down is this kind of list here. This is also included in that identifier.
+437440	443440	This is also kind of a drop down, but it's not in the same way. This is just a plain and simple drop down.
+443440	447440	And so it's really easy to make more of these. And I'll show you how to do it.
+447440	453440	If you ever want to make a drop down, then the way that would work is I wouldn't need a link here.
+453440	458440	So I would get rid of that. And I would turn off open a new tab.
+458440	465440	And then I would say simple list. So there's two options here. One of them for login cards, one of them for simple list.
+465440	471440	You'll never need to use the login cards one again. It's only used in one place. And that is for the membership login.
+471440	475440	That's what these are. These are login cards. This is just a simple drop down.
+475440	480440	So we're going to select simple list.
+480440	486440	Now, if I am going forward with the simplest button style is standard. We don't have to edit that.
+486440	493440	But if you did edit it, just know that it wouldn't actually make a difference unless we were using action buttons.
+493440	496440	So that option is only for the buttons.
+496440	501440	And I'll show you what that looks like more when I add to become a member button.
+501440	506440	And then under links, I would click on this option here. And then I would add to this little table.
+506440	511440	So like I said, I now want to make it a drop down just to show you how that works.
+511440	515440	So let me come over here and show you if I refresh.
+515440	519440	We now have an option for shop. But there's nothing in the drop down.
+519440	524440	But I have made it a drop down. So it is working properly, but there's nothing in there yet.
+524440	532440	So I just have to come over here. And I have to do a similar process as I just did, which is to give it a title, give it a link, fill out some other information.
+532440	535440	And then I am going to be able to edit.
+535440	540440	So if I say shop link one, this would never happen.
+540440	545440	But I'm just doing it for the sake of example shop link.
+545440	551440	I'll just do, yeah, I'll do Shopify again. That's an example shopify.com open a new tab.
+551440	560440	Yes. And then the description doesn't need one image doesn't need one because those only exist for the login cards over here.
+560440	563440	So you don't have to worry about those.
+563440	572440	So then I'm going to add shop link to shopify.
+573440	581440	Shopify. There we go. Hit enter. Oh, sorry, I meant to make that like shopify.com.
+581440	586440	And then I'll open a new tab. And there you go.
+586440	591440	Just to explain that, I'll show you. I'll uncheck one of them as open a new tab to kind of explain what that is.
+591440	594440	But then I'll go ahead and publish.
+594440	598440	Now, once I've published, I can come over here and I could refresh the site.
+598440	602440	And you can see live in the navigation bar, I have a brand new drop down.
+602440	606440	And it takes me to shop link one, which is shopify.com.
+606440	611440	And then the other one takes me to shop link to.
+611440	613440	There you go.
+613440	618440	And then let me just check one thing actually.
+618440	621440	Oh, geez, it got dark already. It's dark. So early now.
+621440	623440	But anyway, sorry. So I was taking a look at it.
+623440	627440	I just had to tweak something really quickly because I noticed a bit of an issue, but it's fixed now.
+627440	632440	So yeah, if you click on these, you can see that it opens shop link number one opens in a new tab.
+632440	635440	And then shop link number two opens in the same tab.
+635440	637440	So that's just what that does.
+637440	640440	So now I'm going to go back.
+640440	643440	Oops, I've lost it. Let me go back to CMS.
+643440	644440	There we go.
+644440	648440	So looking at the CMS, we were looking at shop, which is the new one that I've just added.
+648440	651440	And I know how to shop link number one and shop link number two.
+651440	654440	So that's how you go about making a drop down.
+654440	656440	Now that's pretty straightforward.
+656440	662440	And if you want to rearrange the items, you know, I can take shop and I can move it all the way to the front.
+662440	666440	And let me just have publish, update that.
+666440	668440	There we go. Should be good to go.
+668440	671440	Take a look at the live link.
+671440	674440	And there we have it. Shop is now at the beginning.
+674440	680440	And now if I want shop to no longer be a drop down, then I can just say drop down none.
+680440	684440	And then I don't have to delete these, but for the sake of it, I should.
+684440	690440	You know, it would be best to get rid of the stuff that's not being used just so that it's obvious.
+690440	699440	And then I'll just go ahead and have just shop, you know, as a link of its own shop at 5.com.
+699440	704440	And then open a new tab, hit publish, hit update.
+704440	706440	There you go.
+706440	711440	And then I'll refresh and then it'll no longer be a drop down because I've selected drop down none.
+711440	713440	And now it's just a link of its own.
+713440	721440	And once you guys go ahead and actually do this, what I would suggest is that you put it right after the member log in.
+721440	726440	Or sorry, right after our club so that it's at the end of the nav menu links.
+726440	730440	So if I hit publish again, you'll see that it appears.
+731440	733440	Refresh.
+733440	734440	Over here.
+734440	736440	So our club and then shop.
+736440	738440	There you go.
+738440	744440	So this is where I actually recommend putting it, either that or like before.
+744440	747440	Actually, maybe that would be even better, like putting it before our club.
+747440	753440	So once you guys add a store somewhere at the end, like that would be best.
+753440	757440	Sorry, did I not say?
+757440	759440	That's not important.
+759440	763440	But yeah, so now that I've shown you how to add an item to the navigation bar.
+763440	766440	Yes, if you make a shop, I recommend putting it here.
+766440	772440	If you now need to edit the footer, then it's very much the same.
+772440	778440	I'm not going to get into how to edit these two icons here because you shouldn't ever need to.
+778440	783440	It was kind of designed around having only a couple like you could maybe get away with another one,
+783440	785440	but I don't really recommend it.
+785440	787440	That was kind of not the intention.
+787440	790440	So I'm just going to delete the shop one that we've just created.
+790440	792440	And I'll publish those changes.
+792440	794440	And then I'm going to come down here to the footer.
+794440	798440	So if I take a look at the footer on the live website, you can see that it also has,
+798440	803440	in the same way as like this is a drop down where there's like our club.
+803440	805440	And then a couple of items within it.
+805440	812440	This is almost a similar concept where it has a title just like this is kind of a title.
+812440	817440	And then it has a list of links underneath it, just like these are a list of links of underneath it.
+817440	821440	And so because of that, it actually functions in much the same way.
+821440	827440	So if I'm looking at the about one, for example, and I head over to the CMS, then I can find about.
+827440	829440	So let's go to do about.
+829440	830440	There it is.
+830440	832440	And it's present in the footer.
+832440	834440	So that's exactly where we want it to be.
+834440	835440	We want it to be in the footer.
+835440	840440	And then if we go under here, we can see that there is two options here for the footer.
+840440	842440	There is the link columns.
+842440	844440	And then there is the legal links.
+844440	849440	So legal links are the options that kind of appear down here.
+849440	852440	They'll appear right here in the bottom middle.
+852440	855440	So if you ever need to put a privacy policy or that kind of thing,
+855440	858440	you would just put that down here in the bottom middle.
+858440	861440	But at the time of launch, that wasn't necessary.
+861440	862440	So it hasn't been included.
+862440	866440	But the functionality is there to put in there in the future.
+866440	871440	So next, we're just going to go ahead and click on footer, link columns.
+871440	872440	There you go.
+872440	876440	And then about is already there.
+876440	879440	Open a new tab is not necessary for this one.
+879440	882440	And it also doesn't need a link because it's just a title.
+882440	884440	And then we're going to come over here.
+884440	886440	Simple list is also correct.
+886440	890440	Let's just open up the panel here to make it a little bit easier to look at.
+890440	892440	About footer.
+892440	894440	It's in the link columns.
+895440	897440	And then it's a simple list.
+897440	903440	So now I can see that the link below is the list below is about us.
+903440	905440	Find us and contact us.
+905440	907440	And I'll just add another one.
+907440	908440	Tast.
+908440	910440	Link.
+910440	912440	And I'll just add that one in.
+912440	914440	And just for the sake of it, I'll just pick a page here.
+914440	916440	So I can just go in and say board members.
+916440	917440	Why not?
+917440	919440	And then it doesn't need a description.
+919440	923440	And it doesn't need an image because again, that only applies to the login items.
+923440	926440	So I'll hit update.
+926440	932440	And then once that is what that's updated, I'm just going to come over here and refresh.
+932440	937440	And then you can see under the about we have about us, find us, contact us.
+937440	938440	And then test link.
+938440	941440	So I was able to update the footer and add something to the footer.
+941440	943440	So that's exactly how you do that.
+943440	946440	And now I'm just going to go ahead and delete that, remove it.
+946440	947440	There you go.
+947440	949440	And I'm going to publish those changes.
+950440	954440	And then I'm just going to go through the final couple of things that the footer is able to do.
+954440	962440	So the first one is that the footer is also able to have a social link.
+962440	967440	So let me just show you where that is edited as well.
+967440	968440	Okay, there we go.
+968440	970440	I just realized I have an item missing.
+970440	977440	So now if you ever need to edit your socials, the way that it works is it's also in this list.
+977440	981440	So if you go over here and you make sure that footer is checked.
+981440	985440	And then underneath the footer, you choose social links, which you don't have to worry about this.
+985440	987440	Like it's already here by default.
+987440	993440	But if you ever need to add to it or delete it, then it works the same as like a drop down where inside there's like a list of them.
+993440	996440	So you've got Instagram, Facebook and YouTube.
+996440	1003440	And you can just edit any of these links if you ever need to or you can add another one or remove one if you ever get rid of your social media.
+1004440	1012440	And then you just have to come over here and select an icon for it, which is something that just appears strictly for these items in particular.
+1012440	1014440	Like the social ones, I mean.
+1014440	1020440	And then what that's going to do is you're actually going to be able to update that in one place.
+1020440	1026440	So if you just change this here and just for the sake of it, I'll change this to YouTube.
+1027440	1033440	Or rather, I'll change the YouTube link here because you don't see a name.
+1033440	1036440	So I'm just trying to think of what's a good demo example.
+1036440	1043440	I'll just change it to Shopify.com again.
+1043440	1047440	Say that Shopify is your social media just for the sake of example.
+1047440	1050440	Or rather, you know, I'm actually just going to change the icon.
+1050440	1053440	Maybe that would be the easiest way to visualize it.
+1053440	1062440	I'll change it over here to we already have a Facebook LinkedIn.
+1062440	1064440	Let's say that you have a LinkedIn.
+1064440	1066440	And then I'll just go and publish that.
+1066440	1074440	And then once I refresh over here, you're actually going to see that change applied right here in the footer.
+1074440	1078440	You know, and now it's going to take you to whatever link you've added.
+1078440	1084440	And then it also is going to update that in the other place where there is social media, which is over here on the contact page.
+1084440	1088440	And so you actually only have to change your social details in that one place.
+1088440	1091440	And then it'll apply across the rest of the whole website.
+1091440	1097440	So that's all that's needed if you ever want to edit your socials.
+1097440	1102440	And with that, we've pretty much concluded everything that needs to be done with the socials.
+1102440	1112440	So just know that if you ever need to edit your navigation bar or your footer or the social links or the legal links or anything like that, then all of it is going to be present right here.
+1112440	1118440	I'll even just give you a quick example for the bylaws or something else that needs to be like in the legal section.
+1118440	1120440	Say it's like a cookie policy.
+1120440	1126440	If we ever end up needing to add something like that, then I can just go over here and I can enter in cookie policy.
+1126440	1132440	And then I would just add a link which I haven't added yet. I'll just make it a link to home for the time being.
+1132440	1138440	And then all of the rest of this looks good. It is not a drop down and it is primary.
+1138440	1142440	Then we'll just go ahead and go with that publish.
+1142440	1147440	Oh, and then I have to check show on the site.
+1147440	1152440	That's also not something you have to worry about just if you ever want to turn it off just to click that.
+1152440	1156440	And then I'll just refresh scroll all the way down to the bottom.
+1156440	1160440	And you can see that there's a spot here at the bottom for legal links and they go down here.
+1160440	1162440	So that's where that ends up.
+1162440	1164440	So I'll just turn that back off.
+1164440	1166440	Get rid of the link that's in there.
+1166440	1167440	Publish it.
+1167440	1169440	And there you go.
+1169440	1172440	So that is your guide on how to edit the navigation bar and the footer.
+1172440	1177440	And also the social media links that appear in the footer and on the contact page.
+1177440	1179440	That's it.
+1180440	1182440	Hey, PC. Okay. Sorry.
+1182440	1184440	I actually meant to include this.
+1184440	1186440	And then I'm realizing that I missed it.
+1186440	1188440	And I've got to just add it on here.
+1188440	1194440	But I want to show you how to update the content that goes inside of the sun in the footer.
+1194440	1196440	The sun graphic.
+1196440	1198440	So I'm going to show you how to do that.
+1198440	1202440	I'm just going to scroll to the bottom here where there is one of the sun graphics.
+1202440	1204440	Now this one is a little bit weird.
+1204440	1206440	Wow. A lot of scrolling. Here we go.
+1207440	1208440	I'm going to select the footer.
+1208440	1210440	I'm going to click on it just like any other section.
+1210440	1212440	And I'm starting from the homepage here.
+1212440	1217440	And so this is in case you want to edit the text here.
+1217440	1221440	Right now it is set to the call to action version.
+1221440	1227440	But you might be seeing it as the panels unless you've updated it recently, which has its own video.
+1227440	1230440	So the way that you're going to edit this.
+1230440	1232440	I'm not sure which is happening.
+1232440	1233440	There we go.
+1233440	1237440	So the way that you're going to edit this is you're going to come over here to the footer.
+1237440	1240440	And then you're going to double click on it.
+1240440	1241440	So click, click.
+1241440	1245440	And then you're going to come over here to the footer like section.
+1245440	1248440	You're going to see them all lined up in a row like this.
+1248440	1254440	The other way if that doesn't work is you can just click on it once and then come over to the layers tab.
+1254440	1257440	And then make sure that it is selected here.
+1257440	1259440	So once again, I have footer highlighted.
+1259440	1263440	And then after I click on that, I can just hit enter.
+1263440	1266440	And then I will be in this same perspective here.
+1266440	1271440	Now this is where you're going to be able to edit the content for the different footer versions.
+1271440	1273440	So the first one here.
+1273440	1279440	And this is just for the sun mind you because these elements are edited in the CMS as you probably saw in the other video.
+1279440	1283440	So if I ever wanted to edit this one here, which is get involved and help us grow.
+1283440	1285440	Then I would just come over here.
+1285440	1288440	I would click on it and then I expand out this tab on the right.
+1288440	1291440	Ignore all of the style settings and scroll down.
+1291440	1296440	And then I would see a lot of different options here, just like I would with any other section.
+1296440	1298440	So get involved and help us grow.
+1298440	1302440	Let's just test it out by adding a bunch of question marks just to show you.
+1302440	1307440	So if I edit it here and then I click away and then that changes now done.
+1307440	1313440	So if I were to click on publish and then update, then you would be able to see it across the site.
+1313440	1316440	If I just come over here, you can see that it is now updated.
+1316440	1323440	And not only that, but if I come over to the Memberships tab, you can see that it also is in the footer in the Memberships tab.
+1323440	1327440	So if I come back over here, you can see that is to say that it's updated everywhere.
+1327440	1330440	So if I come over here again, click Enter.
+1330440	1334440	I'm just going to undo that change and enter.
+1334440	1340440	And now if you followed along with the other video where I mentioned how to change the footer across the whole website,
+1340440	1343440	which has to do with updating your membership capacity.
+1343440	1346440	So that's from the updating membership capacity video.
+1346440	1351440	Then you might be looking at this footer instead or even this one.
+1351440	1358440	This one will come into use when you're updating the time of year or the season or you're opening up the season
+1358440	1361440	or updating registration page for different reasons.
+1361440	1365440	And you might want to change it to a join the wait list call to action.
+1365440	1369440	And so you would go ahead and do that if you're updating the footer for the season.
+1369440	1376440	And then over here, you would just say, OK, if you are now using one of these.
+1376440	1381440	Sorry, that is to say if you're using either the wait list option or the call to action option.
+1381440	1383440	One of them says join our wait list.
+1383440	1385440	The other one says join our thriving community.
+1385440	1390440	Then you would see similar options if you just click on them and then come over to the right side here and scroll down.
+1390440	1393440	And then you would just say join our thriving community.
+1393440	1395440	There's the copy right there.
+1395440	1400440	And you could just update it as needed if any if this text ever needs to change.
+1400440	1405440	Although I don't recommend changing it because this was like, you know, chosen text for the design of the website.
+1405440	1413440	But if you end up wanting to change it or if you need to update any of the links or anything like that, then please go ahead and do so.
+1413440	1422440	And then otherwise, if you need to edit these panels here, you can see that they're in this list here, which is all set for you there.
+1422440	1431440	And then the wait list, again, it just says if I click on it here, you can see the join our wait list is right there.
+1431440	1435440	And if I click on this one, it is join our thriving community.
+1435440	1438440	And then these ones don't have the panels so you can just ignore those ones.
+1438440	1442440	And then once you do that, it's going to be updated across the whole site.
+1442440	1450440	But if you want to change which footer is being used on different pages, then you are going to have to go through page by page and pick the different one.
+1450440	1453440	And the reason to do that is either you're opening up the season.
+1453440	1460440	So this relates to registration being open and you would want this to be the wait list option.
+1460440	1468440	Or if you're opening the whole organization up to new members and you have higher membership capacity, then you would want to change it to call to action.
+1468440	1471440	And then you would just go to every page and you would change it there.
+1471440	1480440	But again, if you look at the members video, the updating your membership capacity video, then you will see there the instructions for how to do that.
+1480440	1489440	So you should be all set whenever you're done, just make sure you hit publish and that is all for how to update the content inside of the sun.

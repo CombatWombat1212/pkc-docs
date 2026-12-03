@@ -1,15 +1,18 @@
 {
   "provider": "vimeo",
-  "id": "",
+  "id": "1252241332",
   "hash": "",
   "title": "Increase Member Capacity",
   "chapters": [
     { "time": "0:00", "title": "What this covers" },
-    { "time": "1:39", "title": "Navigation bar: Become a Member" },
+    { "time": "1:40", "title": "Navigation bar: Become a Member" },
     { "time": "5:50", "title": "Homepage hero buttons" },
-    { "time": "7:16", "title": "Reviewing the homepage copy" },
-    { "time": "10:04", "title": "Call to action and member stats" },
-    { "time": "12:05", "title": "Footer call to action on every page" },
-    { "time": "16:57", "title": "Wrapping up and publishing" }
+    { "time": "7:17", "title": "Reviewing the homepage copy" },
+    { "time": "10:01", "title": "Call to action and member stats" },
+    { "time": "12:05", "title": "The footer call to action" },
+    { "time": "13:17", "title": "Which footer to use when" },
+    { "time": "15:06", "title": "Changing the footer on every page" },
+    { "time": "18:46", "title": "Other pages and publishing" },
+    { "time": "20:32", "title": "Checking the footer buttons" }
   ]
 }

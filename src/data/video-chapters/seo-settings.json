@@ -1,13 +1,14 @@
 {
   "provider": "vimeo",
-  "id": "",
+  "id": "1252245915",
   "hash": "",
   "title": "Edit SEO Settings",
   "chapters": [
     { "time": "0:00", "title": "What SEO settings control" },
-    { "time": "0:41", "title": "Site title and description" },
-    { "time": "2:09", "title": "Page titles and descriptions" },
+    { "time": "0:41", "title": "Opening the settings" },
+    { "time": "1:00", "title": "Site title and description" },
+    { "time": "2:32", "title": "Page titles and descriptions" },
     { "time": "3:50", "title": "Social preview image" },
-    { "time": "4:39", "title": "New pages and settings to skip" }
+    { "time": "4:39", "title": "New pages and when to edit" }
   ]
 }

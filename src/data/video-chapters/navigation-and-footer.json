@@ -1,15 +1,19 @@
 {
   "provider": "vimeo",
-  "id": "",
+  "id": "1252239662",
   "hash": "",
   "title": "Edit Navigation & Footer",
   "chapters": [
     { "time": "0:00", "title": "What this covers" },
     { "time": "1:13", "title": "The Site Menu table" },
-    { "time": "4:57", "title": "Where links go" },
-    { "time": "6:34", "title": "Example: adding a link and a dropdown" },
+    { "time": "3:31", "title": "Title, location and section" },
+    { "time": "4:57", "title": "Links, page sections and new tabs" },
+    { "time": "6:38", "title": "Example: adding a link and a dropdown" },
     { "time": "9:54", "title": "Publishing, reordering and removing" },
-    { "time": "12:47", "title": "Footer columns and legal links" },
-    { "time": "15:54", "title": "Social media links" }
+    { "time": "12:46", "title": "Footer columns and legal links" },
+    { "time": "15:54", "title": "Social media links" },
+    { "time": "18:32", "title": "Example: adding a legal link" },
+    { "time": "19:42", "title": "Editing the text in the footer sun" },
+    { "time": "22:14", "title": "Waitlist and call to action footers" }
   ]
 }

@@ -1,0 +1,112 @@
+Hey, PKC. So today we're going to be going through how to update the registration page and all of the associated details with either like opening up registration, closing registration, changing those kinds of details if anything ever needs to be updated, announcing the date, that kind of thing. So once you log in, you're just going to come over here. Oh, actually I'm going to open it up in the browser just so you can see it here. So you're going to come over to
+the project and then once you're in your projects, you're going to click on PKC and then you're going to be arriving on the Framer editor and then on the pages tab, you're going to go over here to memberships.
+Now, once you arrive at memberships, you're going to see the big main home page here and then you're going to scroll down and then you're going to take a look at this section here. If I go over to the layers, I can see that this is called section registration.
+And then inside of it, there's this area here that says main. Now, you might be looking at it like this and you might only see section dash registration. If that's the case, just click on that, open it up and then click on inner, open that up as well. And then lastly, open up main and you'll get to see all of the different pieces here that we have access to.
+So I'm going to bring you through each of these different options and how to use them. The first one here is upcoming. This is what you use when the registration date has been announced and it's coming up. It's rapidly approaching and all you need to do is update the details related to that.
+So it can click on this and that's what's there by default. I can click on that and then it can come over here to the right side and I can expand open this tab and skip all of the styling stuff and then come here to where it says registration upcoming and then component.
+So here we can update any of this information. So for example, here is the registration date for when we change that. And then we have a list of alerts and a list of links. Now, links are these guys here.
+And the alerts are the ones above that are just a notice that does not have any action or button or link associated with it. And it's just to let people know an important piece of information.
+In this case, we're saying like, hey, just to let you know, you have to register next season. And in this case, that is in 2027.
+Registration opens January 11th, 2027 at 9 a.m. Return to this page to register. So this just lets people know where they have to come back to what the current state of everything is and otherwise it's just it's just a notice to let people know what's going on and I highly recommend you use these.
+So in this instance, you would just need to let people know that like, hey, we're closed up for shop, but registration is opening very soon. So you can kind of tell that this is telling you two pieces of information.
+It's telling you that you should come back and that it's not open yet and also in addition to that, I guess three pieces of information, how to join the wait list.
+Now, if you ever need to edit these, you edit them just like you would any other component. You would come over here to where it says alerts and then you would click on one of these and then register next season.
+And then date is like right here. It's a secondary and then that's this little bit of information right here. I only recommend using it for the year as long as that's relevant to just kind of helps people make sense of what they're looking at.
+So it that's what that's for and then over here is the body text and that's what appears in here. Again, this should always be very lean and very actionable like we're just saying return to this page to register.
+And this is what happens if the club has reached capacity by the time that you register, you'll be invited to join the wait list.
+So it's just kind of telling people what's going on. So just keep that strictly as you can to the most important details.
+And if you ever need to add another alert, you can just come over here and click on the plus and then you can fill out these details accordingly and then a second alert will appear.
+Only do this if it's absolutely necessary and there's something that really needs to be communicated.
+So I'm going to close that up. And then once again, links you would edit in the exact same way. In this case, the option is to join wait list.
+And I can see here that it says to be notified via email when our next seasons registration is open. And this is where you control that text as well.
+So if that's what you're looking at and then you might at some point need to add another link, you can go ahead and do that.
+I don't recommend having more than one. So ideally, you don't have to add more than one, but that's just to show you that you could if it's absolutely necessary.
+So what if it's time to what if it's time to open up the season?
+We'll do that one next. I'm going to move this one up. So don't worry about that. But registration upcoming. And then the next one is registration dash open.
+You can see it's listed right over here. So if it's time to open up the season, then you come over here to where it says main registration upcoming or whichever one is currently active.
+And then you would come over here in the part that I always ask you to skip where it says visible. And you just check no.
+Then you turn that one off and then you come over here to registration open and then you go where it says visible and you check it on.
+And now, oh, there's a little visual glitch there. Let me fix it.
+Okay, there we go. So now you're just going to see registration open now.
+This one, of course, is very straightforward. And all of the copies should be correct unless you're just updating the year in which case it's the same as you would any other time.
+You would just come over here, click on it and then select the year, change that number, hit enter, and then click publish and all that sort of stuff.
+Now, if you're opening up the season, you're also going to have to add in the link.
+So just make sure that you go ahead and you click on the link here and then you go, you type in the URL that people are going to be redirected to when it's time to register.
+So that's all you have to do there. You just have to add that link and then the same goes for upcoming.
+So if I make that one visible again and then turn this one off, then underneath join wait list, you're also going to need to add a link right here where it says body.
+You're going to go over here and then you're just going to add in the link. So just type it in and make sure that wherever people need to go in order to join the wait list, you just paste it right in there.
+Now I'm going to turn that one off again, visible no registration open, turn that one on.
+So this one's pretty self explanatory registration open now. You shouldn't really ever have to change any of this content other than just adding the link if the link ever changes and also just turning it on.
+So once you turn it on, just go ahead and click publish and then come down here and once again, we're going to check out this time the registration to be announced.
+So I'm going to turn this one off, make it invisible, come over to registration to be announced and then turn this one on.
+So this is for if the registration is closed and the date has not yet been announced.
+So if it's closed and the date is not yet announced, then we just change the copy here to say registration closed, the registration date is currently closed and has not been announced yet.
+And then just like before you can add any alerts that you need to, but right now we have all of our bases covered with this information.
+So we don't need to add an alert, but if you did, that's where you would add it.
+And then underneath the links, you would just come over here, click on the links and then add in your link to join the wait list.
+Or if there's no wait list either, we would just x that out and then we wouldn't have to include it either.
+And then no matter which state you end up choosing, you would just go ahead and click publish.
+So with that, I'm going to check that one back off and go back up to where it currently sits right now, which is upcoming and we're going to keep on moving down the page.
+So the next thing that you're going to want to update is down here in the pricing section.
+So the pricing section needs to change when the registration opens because there's a couple of buttons that appear on these membership cards.
+So you just come over here to the card list. And if you ever need to update the membership cards, there's a separate video about that.
+And there's also a video on how to add membership cards if you ever add to your plans.
+But you're basically going to want to come over here, click on the membership cards for the feature dash pricing.
+And then you're going to scroll down to where it says the card list.
+And you're going to click on the cards one at a time.
+And then you're going to check on show button. Where is it? There is show button.
+So now that there's a button, we would just hit that right there. And then we would say join now.
+And then now we would just take the exact same link that we put over here on the join way list or the registration open.
+My understanding is it's all one link. So you take the registration link. You come down here and click on the pricing.
+And then you add a button on each card and you put it right here inside of the link.
+So you would just click on that and then you type in link.com, you know, whatever the case is, whatever the link is pasted in there, hit enter.
+And then there you go. So you would just go ahead and do that on both of them.
+And that just helps make this section feel a little bit more actionable because once the registration is open,
+then people are actually able to join. So once they get to the pricing section, now they have a little reminder to go join.
+And then you just again add the button link. Make sure that the button opens in a new tab as well. Click yes.
+And then there you go. And then same here button opens a new tab. Click yes.
+And then once you're done adding the buttons to those pricing cards, you can just go up here and you can click publish and update once more.
+So there's actually one more detail that I wanted to add here, which is how to update the footer.
+So once you're updating the membership page to open up the season, you're going to want to also come down to the footer here.
+And you're going to click on that. And then once you click on it, you're going to come over here to the right side where it says footer style.
+And then you're going to select that. And depending on the state of the season, whether it's pre-registration or where registration is open or the wait list is open, whatever the case may be,
+you're either going to want to change it to join wait list right down here, join wait list, or you're going to want to change it to register, which is register today.
+Now, in addition to that, you're also going to have to update the links and make sure that the links are here in order to update these.
+Now, there's a whole dedicated video to how to update the footer that is under the how to update the nav and footer section.
+But if you're just doing this and you need to make sure that this button works here for the join now, then what I'm going to have you do is you're going to click on it.
+And then you're going to come over here to this edit button and click on that.
+And then you're going to be teleported over here to this like odd looking page. Don't worry too much about that.
+All you need to know is that you're going to click on the footer down here, click on the sun one more time and then click enter.
+And then where you should be is on this little section here that says footer up at the top there.
+And then if I zoom out, you're going to see that I can see all of the different footer versions together in a list.
+So the first one is the one that has all of the support us links.
+And then the next one it has no sun at all.
+And then this one is join the wait list. And this one is join the community.
+And then lastly register today.
+So these are for all different purposes.
+And if you're updating the memberships page to now open up the season, you're either using either the register today option or the join our wait list option.
+Just like I just talked about, you're going to want to make sure that these button links also exist.
+So just come down here, click on it, come down here to button link and add in the link right there.
+Also that should be a yes, but you probably shouldn't have to check that because I'm just going to check it out.
+So you have to add in the button link there.
+So just click on it, paste it in and then come over here if you're using this one and then just do the same things scroll down.
+This also should be opening in a new tab.
+Just go ahead and paste it in likely that's going to be the same link anyways.
+So just go ahead and make sure that it's there.
+All right.
+And then once you've done that, you should be either using again the join wait list or the register.
+Or if the season is completely inactive and there's no wait list or, you know, no place to go register, then we fall back to using the support us.
+So that concludes the memberships page.
+I just wanted to add in this little detail about how to edit the footer.
+Hey, so just one last point that I wanted to make.
+So up until now, I've been talking about what happens in the event that you're updating the season to either open up registration or open up the wait list or close registration or close the wait list, that kind of thing.
+But if it happens to be that you are doing one of those things, but you're also expanding your club's membership capacity so that you are now much more welcoming to a wider like number of members.
+Then you would actually want to follow along with a different video or an additional video on top of this one because the changes to the footer wouldn't just apply to this page.
+They would actually apply to most every page except for a couple.
+So there's a separate video if you're updating your membership capacity and opening up your season or just otherwise updating your membership capacity that pertains to how to edit the footer and when and where to change it and what updates to make.
+So if it happens to be that you're watching this and you now have a higher capacity for members, then I do recommend that you go check out that video as well.
+If you're simply opening up the season or closing the season, then you can simply switch between the multiple footer options that have described here and you don't have to worry about the other separate pages.
+Just make sure that you change this to match the state of the season.
+So for example, if you are closed for the season or if there's no announcement made towards like joining the wait list or anything like that, then you would just keep it on the default one here.
+If the wait list is open, then you would say join the wait list and if registration is open, then you would use the registration one here.
+And there you go. That's what to do with what there is to do with the footer.

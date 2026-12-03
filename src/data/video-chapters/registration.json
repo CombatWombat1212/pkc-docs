@@ -1,6 +1,6 @@
 {
   "provider": "vimeo",
-  "id": "",
+  "id": "1252243950",
   "hash": "",
   "title": "Update Registration",
   "chapters": [
@@ -10,6 +10,8 @@
     { "time": "4:33", "title": "Opening registration" },
     { "time": "6:31", "title": "Registration to be announced" },
     { "time": "7:38", "title": "Adding join buttons to the pricing cards" },
-    { "time": "9:34", "title": "Footer and member capacity" }
+    { "time": "9:34", "title": "Matching the footer to the season" },
+    { "time": "10:29", "title": "Adding the footer button links" },
+    { "time": "12:36", "title": "When member capacity changes too" }
   ]
 }

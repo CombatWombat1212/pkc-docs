@@ -1,0 +1,926 @@
+WEBVTT
+
+00:00.000 --> 00:30.000
+Hey, PKC. So this time around, I'm going to be showing you how to edit the navigation bar and the footer. And these are done through the content management system, which I explained in another video as it related to the coaches. I'm hot off the heels of having recorded that video, so I'm going to show you this one since I'm on a roll talking about the content management system, clearly. So we're going to start off on the project's view, just as you would if you had just logged in. And then you're going to
+
+00:30.000 --> 00:59.440
+click on PKC. And then we're going to give that a moment to load. So this is going to be how to edit the navigation bar. So what is the navigation bar? Well, it's the bar up here where you navigate the website from. Then it also includes, in this case, if I go all the way down here,
+
+00:59.440 --> 01:10.440
+the footer where she there she is. So it also includes the footer. So today, I'm going to be teaching you how to edit the navigation bar, but also the footer.
+
+01:13.440 --> 01:27.440
+So for step number one, we're going to go over here and we're going to come over to the canvas option up here. We're going to click the little drop down and then we're going to go to the CMS.
+
+01:27.440 --> 01:46.440
+Once again, once again, the CMS stands for content management system. So we're going to click over here and we're going to see this like Excel table style view of all of the information that exists on the navigation bar and also the footer, a kind of all displays in one place.
+
+01:46.440 --> 01:59.440
+I'll kind of break down how it works. It's a little bit strange, but once you get the hang of it, you'll see that it all is like pretty easy if you just need to go in and make a quick change, but it's a little bit odd to kind of get a hold of.
+
+01:59.440 --> 02:03.440
+So I'm going to try my best to break it down in a way that makes sense.
+
+02:03.440 --> 02:22.440
+So first of all, if you ever need to edit something that's in either the navigation bar up here, you know, any of these drop downs or any of these clicks, these links here, these things on the side, these little cards for the membership login, any of these links down here or the social media or add like legal pages down here.
+
+02:22.440 --> 02:29.440
+If you ever need to make any of those changes, this is where you do it from. You do it from the site menu tab of the content management system.
+
+02:29.440 --> 02:44.440
+So if you're here, you can see a couple of things. First of all, you might see the titles here, membership, ways to play, coaching, our club, you know, make sense. You can kind of start to imagine what those might be. They're probably the buttons that are listed up here.
+
+02:44.440 --> 02:57.440
+And you'd be right if you thought that. Once you take a look at that, you can kind of ignore status. It's not super relevant. You can also ignore slugs. So hopefully you won't see those. I'm going to get rid of those now.
+
+02:57.440 --> 03:12.440
+But now you're going to see next after that location. So location is really important because this is going to determine whether or not the information that you've entered appears in the navigation bar or in the footer. Right.
+
+03:12.440 --> 03:21.440
+So the navigation mark or the footer. If we have it selected as nav, then that puts it in the nav in the top. And if we put in the footer, then it puts it in the footer.
+
+03:21.440 --> 03:31.440
+And this kind of tells the website where to pipe the different information to. So if I click on the memberships one and I open it up, then I'll just explain here all of the different options.
+
+03:31.440 --> 03:42.440
+So the first step is the title. And that is what is going to appear as the actual button text. So if you ever want to edit the button text, that's exactly where you do it. You would just edit the title.
+
+03:42.440 --> 03:53.440
+From there, you don't have to worry about status or slug. You can ignore those two for location. Once again, this is either going to put it in the navigation bar or the footer.
+
+03:53.440 --> 04:03.440
+Everything and the top half here is set to be placed in the navigation bar. And that's intentional. So you shouldn't be adding to this list very often. If ever, hopefully never.
+
+04:03.440 --> 04:08.440
+And you also shouldn't be adding to the footer list often, if ever, again, hopefully never.
+
+04:08.440 --> 04:14.440
+But if you ever need to, then that is how you determine whether it appears in the navigation bar or the footer.
+
+04:14.440 --> 04:29.440
+So once you see that, then you can see here that there's a section. The section here says nav links or action buttons. Those are these here. These ones here are the nav links. And this is the action buttons.
+
+04:30.440 --> 04:42.440
+You can see in my tutorial on how to launch new memberships or how to expand your membership offerings. There is a need to add a button to this list. And that button is the become a member.
+
+04:42.440 --> 04:50.440
+And I'll show that to you in a moment. But basically that just gets added onto the website here. But I'll kind of show you how that works once I get to it.
+
+04:50.440 --> 04:57.440
+And so since we're editing the nav menu links, we're going to select menu links. Again, that is this grouping here.
+
+04:57.440 --> 05:06.440
+We're going to then take a look down and see the link. So right now it's set to slash memberships. That just takes you to the memberships page.
+
+05:06.440 --> 05:13.440
+If I click on this, it actually lists every single page on the website, which is super handy. So you don't have to remember it or anything. You can just pick whichever one it is.
+
+05:13.440 --> 05:19.440
+So say I wanted to change this link to coaches, then I would just go ahead and do that. And I will click on coaches.
+
+05:19.440 --> 05:30.440
+And then if that page has anchor points on the page. So for example, memberships, you have the option to skip straight towards pricing, then you can go ahead and do that as well.
+
+05:30.440 --> 05:39.440
+I can actually show you really quickly if you ever need to edit that and ever need to add something similar.
+
+05:39.440 --> 05:46.440
+I'll go over to the memberships page and I will show you if I scroll down on the membership pricing.
+
+05:46.440 --> 05:53.440
+If I scroll down here on the right side, you can see that this is called scroll section. And this is where I've added the text pricing.
+
+05:53.440 --> 05:58.440
+And that is what has created that option to skip straight to pricing.
+
+05:58.440 --> 06:02.440
+So if there's ever a time where you need to skip to a section, this is how you do it.
+
+06:02.440 --> 06:12.440
+But these are all going to be created for you. I'm just including that in the video for the sake of posterity and making sure that I explain everything that's included in the product in case you ever need it.
+
+06:12.440 --> 06:17.440
+So with that, we're going to have this quick link to go to the memberships.
+
+06:17.440 --> 06:22.440
+And then if you need to, you can jump to a section. But right now, that's not necessary.
+
+06:22.440 --> 06:27.440
+Open a new tab is very helpful if you're linking out to an external website.
+
+06:27.440 --> 06:34.440
+So for example, if you add a shop in the future, what I would do is I would use the open in new tab option.
+
+06:34.440 --> 06:38.440
+And then I would add, actually, maybe that's a good example.
+
+06:38.440 --> 06:42.440
+So to show you how this all works, I'll add an option for shop.
+
+06:42.440 --> 06:46.440
+So save that you add a merch store, right? I'm going to call it shop.
+
+06:46.440 --> 06:51.440
+That is going to go in the navigation bar. And then it'll also go in the footer a little bit later.
+
+06:51.440 --> 06:59.440
+It'll be a part of the menu links. And then after that, I'm going to link it to some kind of external website.
+
+06:59.440 --> 07:04.440
+So I'll just say for now shopify.com just for the sake of example.
+
+07:04.440 --> 07:10.440
+And then I'm going to have that open in a new link. And then is it a drop down? No, it's not a drop down.
+
+07:10.440 --> 07:17.440
+What is a drop down? A drop down is this kind of list here. This is also included in that identifier.
+
+07:17.440 --> 07:23.440
+This is also kind of a drop down, but it's not in the same way. This is just a plain and simple drop down.
+
+07:23.440 --> 07:27.440
+And so it's really easy to make more of these. And I'll show you how to do it.
+
+07:27.440 --> 07:33.440
+If you ever want to make a drop down, then the way that would work is I wouldn't need a link here.
+
+07:33.440 --> 07:38.440
+So I would get rid of that. And I would turn off open a new tab.
+
+07:38.440 --> 07:45.440
+And then I would say simple list. So there's two options here. One of them for login cards, one of them for simple list.
+
+07:45.440 --> 07:51.440
+You'll never need to use the login cards one again. It's only used in one place. And that is for the membership login.
+
+07:51.440 --> 07:55.440
+That's what these are. These are login cards. This is just a simple drop down.
+
+07:55.440 --> 08:00.440
+So we're going to select simple list.
+
+08:00.440 --> 08:06.440
+Now, if I am going forward with the simplest button style is standard. We don't have to edit that.
+
+08:06.440 --> 08:13.440
+But if you did edit it, just know that it wouldn't actually make a difference unless we were using action buttons.
+
+08:13.440 --> 08:16.440
+So that option is only for the buttons.
+
+08:16.440 --> 08:21.440
+And I'll show you what that looks like more when I add to become a member button.
+
+08:21.440 --> 08:26.440
+And then under links, I would click on this option here. And then I would add to this little table.
+
+08:26.440 --> 08:31.440
+So like I said, I now want to make it a drop down just to show you how that works.
+
+08:31.440 --> 08:35.440
+So let me come over here and show you if I refresh.
+
+08:35.440 --> 08:39.440
+We now have an option for shop. But there's nothing in the drop down.
+
+08:39.440 --> 08:44.440
+But I have made it a drop down. So it is working properly, but there's nothing in there yet.
+
+08:44.440 --> 08:52.440
+So I just have to come over here. And I have to do a similar process as I just did, which is to give it a title, give it a link, fill out some other information.
+
+08:52.440 --> 08:55.440
+And then I am going to be able to edit.
+
+08:55.440 --> 09:00.440
+So if I say shop link one, this would never happen.
+
+09:00.440 --> 09:05.440
+But I'm just doing it for the sake of example shop link.
+
+09:05.440 --> 09:11.440
+I'll just do, yeah, I'll do Shopify again. That's an example shopify.com open a new tab.
+
+09:11.440 --> 09:20.440
+Yes. And then the description doesn't need one image doesn't need one because those only exist for the login cards over here.
+
+09:20.440 --> 09:23.440
+So you don't have to worry about those.
+
+09:23.440 --> 09:32.440
+So then I'm going to add shop link to shopify.
+
+09:33.440 --> 09:41.440
+Shopify. There we go. Hit enter. Oh, sorry, I meant to make that like shopify.com.
+
+09:41.440 --> 09:46.440
+And then I'll open a new tab. And there you go.
+
+09:46.440 --> 09:51.440
+Just to explain that, I'll show you. I'll uncheck one of them as open a new tab to kind of explain what that is.
+
+09:51.440 --> 09:54.440
+But then I'll go ahead and publish.
+
+09:54.440 --> 09:58.440
+Now, once I've published, I can come over here and I could refresh the site.
+
+09:58.440 --> 10:02.440
+And you can see live in the navigation bar, I have a brand new drop down.
+
+10:02.440 --> 10:06.440
+And it takes me to shop link one, which is shopify.com.
+
+10:06.440 --> 10:11.440
+And then the other one takes me to shop link to.
+
+10:11.440 --> 10:13.440
+There you go.
+
+10:13.440 --> 10:18.440
+And then let me just check one thing actually.
+
+10:18.440 --> 10:21.440
+Oh, geez, it got dark already. It's dark. So early now.
+
+10:21.440 --> 10:23.440
+But anyway, sorry. So I was taking a look at it.
+
+10:23.440 --> 10:27.440
+I just had to tweak something really quickly because I noticed a bit of an issue, but it's fixed now.
+
+10:27.440 --> 10:32.440
+So yeah, if you click on these, you can see that it opens shop link number one opens in a new tab.
+
+10:32.440 --> 10:35.440
+And then shop link number two opens in the same tab.
+
+10:35.440 --> 10:37.440
+So that's just what that does.
+
+10:37.440 --> 10:40.440
+So now I'm going to go back.
+
+10:40.440 --> 10:43.440
+Oops, I've lost it. Let me go back to CMS.
+
+10:43.440 --> 10:44.440
+There we go.
+
+10:44.440 --> 10:48.440
+So looking at the CMS, we were looking at shop, which is the new one that I've just added.
+
+10:48.440 --> 10:51.440
+And I know how to shop link number one and shop link number two.
+
+10:51.440 --> 10:54.440
+So that's how you go about making a drop down.
+
+10:54.440 --> 10:56.440
+Now that's pretty straightforward.
+
+10:56.440 --> 11:02.440
+And if you want to rearrange the items, you know, I can take shop and I can move it all the way to the front.
+
+11:02.440 --> 11:06.440
+And let me just have publish, update that.
+
+11:06.440 --> 11:08.440
+There we go. Should be good to go.
+
+11:08.440 --> 11:11.440
+Take a look at the live link.
+
+11:11.440 --> 11:14.440
+And there we have it. Shop is now at the beginning.
+
+11:14.440 --> 11:20.440
+And now if I want shop to no longer be a drop down, then I can just say drop down none.
+
+11:20.440 --> 11:24.440
+And then I don't have to delete these, but for the sake of it, I should.
+
+11:24.440 --> 11:30.440
+You know, it would be best to get rid of the stuff that's not being used just so that it's obvious.
+
+11:30.440 --> 11:39.440
+And then I'll just go ahead and have just shop, you know, as a link of its own shop at 5.com.
+
+11:39.440 --> 11:44.440
+And then open a new tab, hit publish, hit update.
+
+11:44.440 --> 11:46.440
+There you go.
+
+11:46.440 --> 11:51.440
+And then I'll refresh and then it'll no longer be a drop down because I've selected drop down none.
+
+11:51.440 --> 11:53.440
+And now it's just a link of its own.
+
+11:53.440 --> 12:01.440
+And once you guys go ahead and actually do this, what I would suggest is that you put it right after the member log in.
+
+12:01.440 --> 12:06.440
+Or sorry, right after our club so that it's at the end of the nav menu links.
+
+12:06.440 --> 12:10.440
+So if I hit publish again, you'll see that it appears.
+
+12:11.440 --> 12:13.440
+Refresh.
+
+12:13.440 --> 12:14.440
+Over here.
+
+12:14.440 --> 12:16.440
+So our club and then shop.
+
+12:16.440 --> 12:18.440
+There you go.
+
+12:18.440 --> 12:24.440
+So this is where I actually recommend putting it, either that or like before.
+
+12:24.440 --> 12:27.440
+Actually, maybe that would be even better, like putting it before our club.
+
+12:27.440 --> 12:33.440
+So once you guys add a store somewhere at the end, like that would be best.
+
+12:33.440 --> 12:37.440
+Sorry, did I not say?
+
+12:37.440 --> 12:39.440
+That's not important.
+
+12:39.440 --> 12:43.440
+But yeah, so now that I've shown you how to add an item to the navigation bar.
+
+12:43.440 --> 12:46.440
+Yes, if you make a shop, I recommend putting it here.
+
+12:46.440 --> 12:52.440
+If you now need to edit the footer, then it's very much the same.
+
+12:52.440 --> 12:58.440
+I'm not going to get into how to edit these two icons here because you shouldn't ever need to.
+
+12:58.440 --> 13:03.440
+It was kind of designed around having only a couple like you could maybe get away with another one,
+
+13:03.440 --> 13:05.440
+but I don't really recommend it.
+
+13:05.440 --> 13:07.440
+That was kind of not the intention.
+
+13:07.440 --> 13:10.440
+So I'm just going to delete the shop one that we've just created.
+
+13:10.440 --> 13:12.440
+And I'll publish those changes.
+
+13:12.440 --> 13:14.440
+And then I'm going to come down here to the footer.
+
+13:14.440 --> 13:18.440
+So if I take a look at the footer on the live website, you can see that it also has,
+
+13:18.440 --> 13:23.440
+in the same way as like this is a drop down where there's like our club.
+
+13:23.440 --> 13:25.440
+And then a couple of items within it.
+
+13:25.440 --> 13:32.440
+This is almost a similar concept where it has a title just like this is kind of a title.
+
+13:32.440 --> 13:37.440
+And then it has a list of links underneath it, just like these are a list of links of underneath it.
+
+13:37.440 --> 13:41.440
+And so because of that, it actually functions in much the same way.
+
+13:41.440 --> 13:47.440
+So if I'm looking at the about one, for example, and I head over to the CMS, then I can find about.
+
+13:47.440 --> 13:49.440
+So let's go to do about.
+
+13:49.440 --> 13:50.440
+There it is.
+
+13:50.440 --> 13:52.440
+And it's present in the footer.
+
+13:52.440 --> 13:54.440
+So that's exactly where we want it to be.
+
+13:54.440 --> 13:55.440
+We want it to be in the footer.
+
+13:55.440 --> 14:00.440
+And then if we go under here, we can see that there is two options here for the footer.
+
+14:00.440 --> 14:02.440
+There is the link columns.
+
+14:02.440 --> 14:04.440
+And then there is the legal links.
+
+14:04.440 --> 14:09.440
+So legal links are the options that kind of appear down here.
+
+14:09.440 --> 14:12.440
+They'll appear right here in the bottom middle.
+
+14:12.440 --> 14:15.440
+So if you ever need to put a privacy policy or that kind of thing,
+
+14:15.440 --> 14:18.440
+you would just put that down here in the bottom middle.
+
+14:18.440 --> 14:21.440
+But at the time of launch, that wasn't necessary.
+
+14:21.440 --> 14:22.440
+So it hasn't been included.
+
+14:22.440 --> 14:26.440
+But the functionality is there to put in there in the future.
+
+14:26.440 --> 14:31.440
+So next, we're just going to go ahead and click on footer, link columns.
+
+14:31.440 --> 14:32.440
+There you go.
+
+14:32.440 --> 14:36.440
+And then about is already there.
+
+14:36.440 --> 14:39.440
+Open a new tab is not necessary for this one.
+
+14:39.440 --> 14:42.440
+And it also doesn't need a link because it's just a title.
+
+14:42.440 --> 14:44.440
+And then we're going to come over here.
+
+14:44.440 --> 14:46.440
+Simple list is also correct.
+
+14:46.440 --> 14:50.440
+Let's just open up the panel here to make it a little bit easier to look at.
+
+14:50.440 --> 14:52.440
+About footer.
+
+14:52.440 --> 14:54.440
+It's in the link columns.
+
+14:55.440 --> 14:57.440
+And then it's a simple list.
+
+14:57.440 --> 15:03.440
+So now I can see that the link below is the list below is about us.
+
+15:03.440 --> 15:05.440
+Find us and contact us.
+
+15:05.440 --> 15:07.440
+And I'll just add another one.
+
+15:07.440 --> 15:08.440
+Tast.
+
+15:08.440 --> 15:10.440
+Link.
+
+15:10.440 --> 15:12.440
+And I'll just add that one in.
+
+15:12.440 --> 15:14.440
+And just for the sake of it, I'll just pick a page here.
+
+15:14.440 --> 15:16.440
+So I can just go in and say board members.
+
+15:16.440 --> 15:17.440
+Why not?
+
+15:17.440 --> 15:19.440
+And then it doesn't need a description.
+
+15:19.440 --> 15:23.440
+And it doesn't need an image because again, that only applies to the login items.
+
+15:23.440 --> 15:26.440
+So I'll hit update.
+
+15:26.440 --> 15:32.440
+And then once that is what that's updated, I'm just going to come over here and refresh.
+
+15:32.440 --> 15:37.440
+And then you can see under the about we have about us, find us, contact us.
+
+15:37.440 --> 15:38.440
+And then test link.
+
+15:38.440 --> 15:41.440
+So I was able to update the footer and add something to the footer.
+
+15:41.440 --> 15:43.440
+So that's exactly how you do that.
+
+15:43.440 --> 15:46.440
+And now I'm just going to go ahead and delete that, remove it.
+
+15:46.440 --> 15:47.440
+There you go.
+
+15:47.440 --> 15:49.440
+And I'm going to publish those changes.
+
+15:50.440 --> 15:54.440
+And then I'm just going to go through the final couple of things that the footer is able to do.
+
+15:54.440 --> 16:02.440
+So the first one is that the footer is also able to have a social link.
+
+16:02.440 --> 16:07.440
+So let me just show you where that is edited as well.
+
+16:07.440 --> 16:08.440
+Okay, there we go.
+
+16:08.440 --> 16:10.440
+I just realized I have an item missing.
+
+16:10.440 --> 16:17.440
+So now if you ever need to edit your socials, the way that it works is it's also in this list.
+
+16:17.440 --> 16:21.440
+So if you go over here and you make sure that footer is checked.
+
+16:21.440 --> 16:25.440
+And then underneath the footer, you choose social links, which you don't have to worry about this.
+
+16:25.440 --> 16:27.440
+Like it's already here by default.
+
+16:27.440 --> 16:33.440
+But if you ever need to add to it or delete it, then it works the same as like a drop down where inside there's like a list of them.
+
+16:33.440 --> 16:36.440
+So you've got Instagram, Facebook and YouTube.
+
+16:36.440 --> 16:43.440
+And you can just edit any of these links if you ever need to or you can add another one or remove one if you ever get rid of your social media.
+
+16:44.440 --> 16:52.440
+And then you just have to come over here and select an icon for it, which is something that just appears strictly for these items in particular.
+
+16:52.440 --> 16:54.440
+Like the social ones, I mean.
+
+16:54.440 --> 17:00.440
+And then what that's going to do is you're actually going to be able to update that in one place.
+
+17:00.440 --> 17:06.440
+So if you just change this here and just for the sake of it, I'll change this to YouTube.
+
+17:07.440 --> 17:13.440
+Or rather, I'll change the YouTube link here because you don't see a name.
+
+17:13.440 --> 17:16.440
+So I'm just trying to think of what's a good demo example.
+
+17:16.440 --> 17:23.440
+I'll just change it to Shopify.com again.
+
+17:23.440 --> 17:27.440
+Say that Shopify is your social media just for the sake of example.
+
+17:27.440 --> 17:30.440
+Or rather, you know, I'm actually just going to change the icon.
+
+17:30.440 --> 17:33.440
+Maybe that would be the easiest way to visualize it.
+
+17:33.440 --> 17:42.440
+I'll change it over here to we already have a Facebook LinkedIn.
+
+17:42.440 --> 17:44.440
+Let's say that you have a LinkedIn.
+
+17:44.440 --> 17:46.440
+And then I'll just go and publish that.
+
+17:46.440 --> 17:54.440
+And then once I refresh over here, you're actually going to see that change applied right here in the footer.
+
+17:54.440 --> 17:58.440
+You know, and now it's going to take you to whatever link you've added.
+
+17:58.440 --> 18:04.440
+And then it also is going to update that in the other place where there is social media, which is over here on the contact page.
+
+18:04.440 --> 18:08.440
+And so you actually only have to change your social details in that one place.
+
+18:08.440 --> 18:11.440
+And then it'll apply across the rest of the whole website.
+
+18:11.440 --> 18:17.440
+So that's all that's needed if you ever want to edit your socials.
+
+18:17.440 --> 18:22.440
+And with that, we've pretty much concluded everything that needs to be done with the socials.
+
+18:22.440 --> 18:32.440
+So just know that if you ever need to edit your navigation bar or your footer or the social links or the legal links or anything like that, then all of it is going to be present right here.
+
+18:32.440 --> 18:38.440
+I'll even just give you a quick example for the bylaws or something else that needs to be like in the legal section.
+
+18:38.440 --> 18:40.440
+Say it's like a cookie policy.
+
+18:40.440 --> 18:46.440
+If we ever end up needing to add something like that, then I can just go over here and I can enter in cookie policy.
+
+18:46.440 --> 18:52.440
+And then I would just add a link which I haven't added yet. I'll just make it a link to home for the time being.
+
+18:52.440 --> 18:58.440
+And then all of the rest of this looks good. It is not a drop down and it is primary.
+
+18:58.440 --> 19:02.440
+Then we'll just go ahead and go with that publish.
+
+19:02.440 --> 19:07.440
+Oh, and then I have to check show on the site.
+
+19:07.440 --> 19:12.440
+That's also not something you have to worry about just if you ever want to turn it off just to click that.
+
+19:12.440 --> 19:16.440
+And then I'll just refresh scroll all the way down to the bottom.
+
+19:16.440 --> 19:20.440
+And you can see that there's a spot here at the bottom for legal links and they go down here.
+
+19:20.440 --> 19:22.440
+So that's where that ends up.
+
+19:22.440 --> 19:24.440
+So I'll just turn that back off.
+
+19:24.440 --> 19:26.440
+Get rid of the link that's in there.
+
+19:26.440 --> 19:27.440
+Publish it.
+
+19:27.440 --> 19:29.440
+And there you go.
+
+19:29.440 --> 19:32.440
+So that is your guide on how to edit the navigation bar and the footer.
+
+19:32.440 --> 19:37.440
+And also the social media links that appear in the footer and on the contact page.
+
+19:37.440 --> 19:39.440
+That's it.
+
+19:40.440 --> 19:42.440
+Hey, PC. Okay. Sorry.
+
+19:42.440 --> 19:44.440
+I actually meant to include this.
+
+19:44.440 --> 19:46.440
+And then I'm realizing that I missed it.
+
+19:46.440 --> 19:48.440
+And I've got to just add it on here.
+
+19:48.440 --> 19:54.440
+But I want to show you how to update the content that goes inside of the sun in the footer.
+
+19:54.440 --> 19:56.440
+The sun graphic.
+
+19:56.440 --> 19:58.440
+So I'm going to show you how to do that.
+
+19:58.440 --> 20:02.440
+I'm just going to scroll to the bottom here where there is one of the sun graphics.
+
+20:02.440 --> 20:04.440
+Now this one is a little bit weird.
+
+20:04.440 --> 20:06.440
+Wow. A lot of scrolling. Here we go.
+
+20:07.440 --> 20:08.440
+I'm going to select the footer.
+
+20:08.440 --> 20:10.440
+I'm going to click on it just like any other section.
+
+20:10.440 --> 20:12.440
+And I'm starting from the homepage here.
+
+20:12.440 --> 20:17.440
+And so this is in case you want to edit the text here.
+
+20:17.440 --> 20:21.440
+Right now it is set to the call to action version.
+
+20:21.440 --> 20:27.440
+But you might be seeing it as the panels unless you've updated it recently, which has its own video.
+
+20:27.440 --> 20:30.440
+So the way that you're going to edit this.
+
+20:30.440 --> 20:32.440
+I'm not sure which is happening.
+
+20:32.440 --> 20:33.440
+There we go.
+
+20:33.440 --> 20:37.440
+So the way that you're going to edit this is you're going to come over here to the footer.
+
+20:37.440 --> 20:40.440
+And then you're going to double click on it.
+
+20:40.440 --> 20:41.440
+So click, click.
+
+20:41.440 --> 20:45.440
+And then you're going to come over here to the footer like section.
+
+20:45.440 --> 20:48.440
+You're going to see them all lined up in a row like this.
+
+20:48.440 --> 20:54.440
+The other way if that doesn't work is you can just click on it once and then come over to the layers tab.
+
+20:54.440 --> 20:57.440
+And then make sure that it is selected here.
+
+20:57.440 --> 20:59.440
+So once again, I have footer highlighted.
+
+20:59.440 --> 21:03.440
+And then after I click on that, I can just hit enter.
+
+21:03.440 --> 21:06.440
+And then I will be in this same perspective here.
+
+21:06.440 --> 21:11.440
+Now this is where you're going to be able to edit the content for the different footer versions.
+
+21:11.440 --> 21:13.440
+So the first one here.
+
+21:13.440 --> 21:19.440
+And this is just for the sun mind you because these elements are edited in the CMS as you probably saw in the other video.
+
+21:19.440 --> 21:23.440
+So if I ever wanted to edit this one here, which is get involved and help us grow.
+
+21:23.440 --> 21:25.440
+Then I would just come over here.
+
+21:25.440 --> 21:28.440
+I would click on it and then I expand out this tab on the right.
+
+21:28.440 --> 21:31.440
+Ignore all of the style settings and scroll down.
+
+21:31.440 --> 21:36.440
+And then I would see a lot of different options here, just like I would with any other section.
+
+21:36.440 --> 21:38.440
+So get involved and help us grow.
+
+21:38.440 --> 21:42.440
+Let's just test it out by adding a bunch of question marks just to show you.
+
+21:42.440 --> 21:47.440
+So if I edit it here and then I click away and then that changes now done.
+
+21:47.440 --> 21:53.440
+So if I were to click on publish and then update, then you would be able to see it across the site.
+
+21:53.440 --> 21:56.440
+If I just come over here, you can see that it is now updated.
+
+21:56.440 --> 22:03.440
+And not only that, but if I come over to the Memberships tab, you can see that it also is in the footer in the Memberships tab.
+
+22:03.440 --> 22:07.440
+So if I come back over here, you can see that is to say that it's updated everywhere.
+
+22:07.440 --> 22:10.440
+So if I come over here again, click Enter.
+
+22:10.440 --> 22:14.440
+I'm just going to undo that change and enter.
+
+22:14.440 --> 22:20.440
+And now if you followed along with the other video where I mentioned how to change the footer across the whole website,
+
+22:20.440 --> 22:23.440
+which has to do with updating your membership capacity.
+
+22:23.440 --> 22:26.440
+So that's from the updating membership capacity video.
+
+22:26.440 --> 22:31.440
+Then you might be looking at this footer instead or even this one.
+
+22:31.440 --> 22:38.440
+This one will come into use when you're updating the time of year or the season or you're opening up the season
+
+22:38.440 --> 22:41.440
+or updating registration page for different reasons.
+
+22:41.440 --> 22:45.440
+And you might want to change it to a join the wait list call to action.
+
+22:45.440 --> 22:49.440
+And so you would go ahead and do that if you're updating the footer for the season.
+
+22:49.440 --> 22:56.440
+And then over here, you would just say, OK, if you are now using one of these.
+
+22:56.440 --> 23:01.440
+Sorry, that is to say if you're using either the wait list option or the call to action option.
+
+23:01.440 --> 23:03.440
+One of them says join our wait list.
+
+23:03.440 --> 23:05.440
+The other one says join our thriving community.
+
+23:05.440 --> 23:10.440
+Then you would see similar options if you just click on them and then come over to the right side here and scroll down.
+
+23:10.440 --> 23:13.440
+And then you would just say join our thriving community.
+
+23:13.440 --> 23:15.440
+There's the copy right there.
+
+23:15.440 --> 23:20.440
+And you could just update it as needed if any if this text ever needs to change.
+
+23:20.440 --> 23:25.440
+Although I don't recommend changing it because this was like, you know, chosen text for the design of the website.
+
+23:25.440 --> 23:33.440
+But if you end up wanting to change it or if you need to update any of the links or anything like that, then please go ahead and do so.
+
+23:33.440 --> 23:42.440
+And then otherwise, if you need to edit these panels here, you can see that they're in this list here, which is all set for you there.
+
+23:42.440 --> 23:51.440
+And then the wait list, again, it just says if I click on it here, you can see the join our wait list is right there.
+
+23:51.440 --> 23:55.440
+And if I click on this one, it is join our thriving community.
+
+23:55.440 --> 23:58.440
+And then these ones don't have the panels so you can just ignore those ones.
+
+23:58.440 --> 24:02.440
+And then once you do that, it's going to be updated across the whole site.
+
+24:02.440 --> 24:10.440
+But if you want to change which footer is being used on different pages, then you are going to have to go through page by page and pick the different one.
+
+24:10.440 --> 24:13.440
+And the reason to do that is either you're opening up the season.
+
+24:13.440 --> 24:20.440
+So this relates to registration being open and you would want this to be the wait list option.
+
+24:20.440 --> 24:28.440
+Or if you're opening the whole organization up to new members and you have higher membership capacity, then you would want to change it to call to action.
+
+24:28.440 --> 24:31.440
+And then you would just go to every page and you would change it there.
+
+24:31.440 --> 24:40.440
+But again, if you look at the members video, the updating your membership capacity video, then you will see there the instructions for how to do that.
+
+24:40.440 --> 24:49.440
+So you should be all set whenever you're done, just make sure you hit publish and that is all for how to update the content inside of the sun.
+

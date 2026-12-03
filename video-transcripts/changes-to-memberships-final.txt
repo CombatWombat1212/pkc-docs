@@ -1,0 +1,201 @@
+Hey, PKC. Today I'm going to be walking you through a bit more of a long topic, a bit more in depth of a topic, which is how to update your website so that it reflects a higher membership capacity, or just in general how to become more inviting towards new members. Because right now the website is dedicated more towards the existing members and what they're able to do and where they're able to go and how to log in and all that kind of stuff.
+And now if you're watching this video, the goal is now to invite new members in whether because you expanded your capacity of change the terms of your membership or you know you opened your other location or that kind of thing. So this is going to help kind of change the tone of a few different areas of the website. So I'm going to be running through all of the different things that are important here with making this change. So get ready because it is going to be an update to several different parts of the website to kind of
+help transition things over. Now, things like updating the new facilities page, that is something that is going to be handled in a separate video, and that was handled already in a separate video, and then also updating your locations. That's handled in another video. So there's a few other topics that relate to, you know, expanding and growing your business that are not specifically covered here. Today we're mostly just talking about opening up membership capacity, even changing the membership terms in the
+pricing, that kind of thing. That's handled in a separate video. So we're strictly just looking at the increasing membership capacity and becoming more welcoming to new members. So to start things off, we're going to take a look at the navigation bar. So the navigation bar is the one of the biggest changes that we're going to make here or one of the most important ones, rather.
+So if you're logged into your framework account and you come over to PKC, of course, and you go on the homepage, and then really quickly, just to illustrate what I'm talking about, I'm going to hit preview, and I'm going to open up the preview, and I'm going to show you.
+So right now, our main action is member login, and our other main action that people can see here is to go check out our programs, which takes them down here to the membership programs.
+Now, what we're going to have to do is change some things around here to make it more welcoming to new members. So the way that you're going to do that, you might have seen the video on how to update the navigation bar. So we're going to be following along with the same instructions as we did then.
+You're going to come over here for it says Canvas, you're going to click on that, and they're going to go over to the CMS.
+Now inside of the CMS, you're going to want to look for what is currently the main action, which is member login.
+So if I come over to the member login, you can see that it is in the navigation bar, and it is, yeah, that's all the most relevant information.
+You can see that it's the member login that's in the nav, right? So I'm going to open up by clicking open, and I'm going to go down here, and I'm going to see, okay, member login, location is on the navigation bar, all that's still correct.
+We're going to come over from the drop down here, and we're going to change the style of the drop down from login cards to simple list, and then I'm going to go ahead and publish that change just to show you what the difference is.
+So if I come over here, right now, if I hover, you're going to see these sort of cards here, and now if I refresh again, and I hover, you should see just a basic drop down there.
+So member portal and leak portal. So that's what we want.
+And then instead of primary for the button style, we're going to go with secondary, and that's all the changes there. So I'm going to go ahead and publish that one, save it, and then exit out of it.
+And then I'm going to come over here to where it says become a member, and I'm going to click open, and then I'm going to go over here to where it says show onsite, and I'm going to click yes.
+And then if it's not already set as such, just go ahead and click button style, primary, and then drop down should be none.
+Hopefully you don't have to change those things, but in case it's, you know, you do have to change them, then there you go.
+And then that is going to take you straight to the memberships page. I'm going to publish that change as well.
+And in the spirit of going step by step, just to kind of show you what the changes are that I'm making, I'm going to come back and I'm going to refresh.
+So you can see now become a member has become the main primary action of the website, and the membership login is still very visible, but it is now secondary.
+And if I scroll down, you can see that that is still the case on both of the navigation bars, like the orange one and the blue one. So there you go.
+Now the last change that we need to make to the navigation bar is to come over here to where it says memberships click on open, and then we're going to uncheck show on live site.
+And then we're going to hit publish and then update once more.
+And this is just going to take the button for memberships over here, and it's going to remove it, which is going to save us some space over on this side.
+But then it's also going to give us that space back over here.
+So we're giving more real estate to become a member so that it's all just a bit more focused on actually putting attention towards becoming a new member.
+So you can still get to the membership page that was offered here, because this is the same link.
+So if I go over here to become a member, it's the same thing as it was before.
+So I'm going to go back home.
+And now I'm going to close out of that.
+And we're going to keep on moving.
+So I'm going to go from the CMS down here over to the canvas once again.
+And I'm back on the home page, right?
+And you can see there's the updated nav that we just changed.
+So next after that, I'm going to come over here to where it says come play with us.
+That's the big, you know, hero section home page, of course.
+I'm going to click on that and I'm going to bring it out.
+And then I'm going to scroll down.
+And I'm going to take a look at the buttons here.
+So here we go, button one and button two.
+Right now, the main action, which is the primary colored button here, is for our programs.
+So we need to come over here.
+We need to change that from our programs to, once again, become, oops, my class locked as well, become a member.
+Hit enter. There you go.
+And then you're going to, of course, have to change the link as well.
+So from there, you go instead of link to home.
+Instead, it is going to link to memberships.
+So there you go.
+I'll close out of that.
+So that's all of the changes there because the member login, we still do want to reflect.
+And then these items here, you might want to change, but I cover that in a separate video.
+That's more so based around like the locations that you guys offer.
+This option might change to say indoor and outdoor.
+And then list the locations respectively.
+Once you guys offer a second location, but that's actually in a second dedicated video towards updating your locations.
+That's the titled updating your locations.
+So the next one we're going to do here is we're going to keep on scrolling.
+Kind of come down to the let's play section.
+So now that we're looking at the let's play section, what we're going to see here is basically I want you to just take a look at all of the text being used here.
+And just giving your best shot at updating it, depending on if it is now incorrect based on the new terms of your membership and the new guest and visitor policy.
+If there is one, so just skim through it, make sure all that copy looks good.
+And this is going to apply to some other sections of the website, but this one's an important one.
+I just want you to skim through it and make sure that all of this is still relevant.
+So right off the bat, I'm noticing the says member programs.
+So that's a good example of something that might change if you have changed your guest and visitor policy to now allow for guests.
+So you might want to update that to just say programs, for example.
+But that's totally based on your business logic.
+So I'm going to keep going here.
+I'm not seeing anything else that's jumping out of me.
+Yeah, so this all still looks correct. So just make sure that the terms of these have not changed at all and that there's nothing else to edit about them.
+So just make sure that you review the copy quickly, but you probably shouldn't have to change much if anything.
+So now that we've reviewed that section, not too much to do there, we're going to keep on moving.
+Quick look at the copy here. I don't believe anything would have to change.
+But then next after that, we're going to see the public courts available for nonmembers.
+Once again, this totally depends on your location changes and any changes to the guest and visitor policy.
+But right now what it says is at Parkinson Recreation Center, there are courts fully dedicated to public play.
+So if this changes, you're going to want to update that and you're just going to want to change, you know, whatever the case may be,
+to make sure that this is accurate and sticks to the message of what can I do if I'm not a member and I want to play, right?
+So if it happens to be that members or guests are now able to join in and play at the programs or sign up for something,
+or they are able to just again still play on public courts, then just keep it as is.
+But ultimately, this should be a call out to those who are nonmembers to let them know what they can do.
+And if this is still correct, then keep it as is.
+And, you know, edit it as little as possible if it's incorrect, you know, just trying to update it to make it factually true.
+We're going to keep on scrolling.
+Now, this is going to be something that, you know, is likely going to change because new expansion coming soon.
+If you're updating and you're now allowing for new members, then this might not be the most important message anymore.
+Instead, the most important message will be something more to the effect of become a member today.
+And that might be something that you want to try out here.
+There we go.
+So you might want to have this now become a call to action to become a member now or join now or like join our driving community.
+You know, something like that. We're basically just going to update this so that it is now going to be a call to action to become a member.
+And of course, that also means changing this. So become a member.
+And that is now the new button.
+And then we're also going to have to update the button link from taking you to new facilities to taking you to memberships.
+And that should be all good. And then just take a look at the body copy here and update that as well.
+And if you're talking about having, if you're offering to rather if you're advertising that people can become a new member, then just make sure that the body copy reflects that.
+So we're just going to keep on moving.
+The next thing that you might want to update here is the statistics on this section.
+So right now it says 700 plus adult members and 70 plus junior members.
+So if those values change, then just go ahead and update those as well.
+And then hopefully they'll also be like big impressive numbers. And so maybe it'll be even more exciting now.
+Now after that, we have the location section. But as I mentioned in the beginning, this has a whole dedicated video.
+So I'm not going to be covering that here.
+And then the sponsors, which of course you can update at any time.
+Nothing to change there.
+And then lastly, we're going to be looking lastly for this page.
+We're going to be looking at the footer.
+Now the footer is a pretty important one.
+Sorry, I was just checking my notes.
+The footer is going to be a really important one here because it also kind of like the call to action section is now going to have a totally different message.
+Because right now the footer was very much angled towards getting people involved with the with supporting your organization by either volunteering or recycling and that kind of thing.
+And that was ultimately chosen because we didn't really have a good alternative at the time for what somebody could be pushed towards or what kind of call to action we wanted the user to take.
+Because as of right now, it was simply just that we weren't offering for new members.
+We weren't offering new memberships and we didn't have any promotions or anything like that.
+So instead we just said, hey, if you want to come help us out, you can come help us out.
+But now we do have a much stronger message than that, which is to become a member.
+So we're actually going to be able to change that and we're going to edit this across multiple pages as well.
+So there's one last detail that I wanted to add on to the end here.
+And that's just about when to use each footer because I'm not sure I was quite explicit enough about that.
+So if you have a reason to be changing the footer across all of the pages, it's probably because you're either opening up your season and you have a greater membership capacity or you're in a place where you're now like being more, you know, you're more actionable with the with the wait list like the wait list is more meaningful now.
+And so you actually want to push people towards the wait list because at the time of recording this, the wait list wasn't super important.
+And that is why the main call to action across all of the pages was this panel here with all of the different options to support us or to support the company or the organization.
+So if it happens to be that you've now increased your membership capacity and the reason for changing all of the footers across all of the pages is to now point people towards either the wait list or a call to action to just become a member like I mentioned.
+Then you're going to want to do that just like I explained.
+So if the wait list is now more significant than it was before, then make that the main call to action change that on every page where the sun is visible.
+And then if the call to action to become a member is what's most important because the wait list is not in use and, you know, or not that it's not in use, but the
+capacity has increased such that we're not just pointing people straight to the wait list instead they actually have the opportunity to become a member.
+Then this is the one that you would use.
+And there you go. So that's a bit of an explanation as to when to use each one if that wasn't already clear.
+Okay, so once you're taking a look at the footer here on the homepage, you're going to click on it just like you would any other content section.
+And then you're going to come over here to the bottom right scrolling past all of the styling choices.
+And then for variant, you're going to select panels and then you're going to go to call to action right now what it says is join our thriving community today.
+We welcome all skill levels. So come play with us become a member.
+And I'm going to show you how to edit that content a little bit later going forward.
+So now that we have that, we're going to keep on moving here. So now we're basically just going to have to update this across the website and many different places unfortunately.
+So once we've changed it here on the homepage, join our thriving community today.
+We're going to have to go over to the memberships tab next.
+So we can see that the memberships tab has this orange sun as well in the footer.
+So scroll down if you don't see it go all the way to the bottom. Click on that one.
+And this one's in a little bit of a different spot, but you'll still see the setting for it. It's underneath template here.
+And it says footer style sun comma support us. Instead, you're going to want to click on that and you're going to want to do call to action once again.
+And there you go. Now this one has the same correct footer as they already did.
+And so now what you're going to want to do is you're going to come over here back to the pages and then you're just going to want to move down the list onto the next page.
+So the next one up after that is going to be ways to play.
+So we're going to click on that. We're going to come over here and then same as before.
+We're going to scroll down to the bottom. This time it's underneath the footer once again.
+And we're going to go footer from panels to where is it? There we go call to action.
+We're going to switch it around and you're just going to want to do this down the list.
+You're going to go to every single page and you're going to change it to the call to action version.
+There are some small exceptions that I will go through right now.
+And I will just mention them. So coaches, we would have changed that one.
+And then this one we aren't going to change. You can see that the coaches upper upper level page.
+We are going to change it anywhere where there's a sun. We're going to change it.
+But then in this inner page here for coaches, we're actually not going to change it because this one doesn't have any call to action whatsoever.
+And that's an intentional part of the pages design. So we're not going to include include the sun here because it wasn't included already.
+And then we're going to keep on moving to the new facilities page.
+Scroll down to the bottom. And then you're going to change it here as well.
+Once again, that's under template. In this case, it's either going to be under template or component.
+And this time it's going to say template, footer style, some support us.
+And we're just going to change it to the call to action once more.
+And then we're going to keep on moving down the list. We can skip past the draft pages unless you're using them.
+If they aren't draft, then go ahead and change those two support us.
+Scroll all the way to the bottom. You're going to want to update that one about us all the way to the bottom.
+You don't want to update this one. This one doesn't need it.
+Board members scroll down to the bottom, update that one.
+And then guest and visitor update that one. Contact us, not needed. Find us also not needed.
+So that pretty much is it for the footer.
+That's all you have to do is you have to go through each page and then you have to correct it as you go.
+Except for the pages, which are exceptions to that rule, which I've just explained.
+Now, that should be just about it as far as updating your website goes to make it welcoming to new members.
+The other thing that I will mention is, of course, the new facilities page will change pretty dramatically, but that has its own video.
+The memberships will also change pretty dramatically. I assume, which will also be in its own video, possibly updates to like the FAQ in the memberships page as well.
+But this is its own video entirely. And then lastly is the guest visitor policy.
+So that is also going to be updated if it is like, you know, this is a question really.
+But just to let you know that if it does change, then you're going to want to update it there as well.
+And that should be pretty much it for how to update your website in order to become more inviting to new members.
+So we've basically just updated the navigation bar. So that become a member is now the primary action and same with the hero section here.
+And then we've just gone through and we've done a quick scam of all of the copy to make sure that everything still applies in this new chapter of the business.
+We've updated the call to action here on the homepage. And then we've also updated the call to action that happens in the footer across the whole site.
+And I'll show you in a different video how to update the footer properly to include.
+Sorry, if you ever want to change this text, if you ever want to change this text in the footer, then that will be in its own video as well.
+Underneath the category of how to edit the navigation bar in the footer.
+So now I'm going to go ahead and revert these changes. But if you were to keep them, then you would just go up here, publish and then click update.
+So you can go ahead and do that. And your site should be good to go. And once again, please feel free to reach out to us if there's any questions at all.
+And then lastly, I just want to make sure that all of these buttons work.
+This is a really important final detail about updating the footer here across every page of the website.
+Is that the join now button and the call to action button to register here to become a member.
+Those also are going to need to just double check to make sure that they work.
+So the way that you do that is you click on the footer from the home page and then you hit on enter once again.
+And then you're going to see the same view that we did before.
+So you're just going to come over here and where it says join our waitlist join now.
+Just make sure that you add in the button link to the registration page.
+And that's all you have to do. Just add in the button link and make sure it works.
+And then same goes for the call to action over here to become a member.
+Just make sure you add in the link if it's not already there right now.
+It looks like it is already there and it just takes you to the membership page.
+So no worries there.
+And then if you're on the registration page and you're using this one for a register today register now, then you'll just have to go in and also make sure that that button works.
+And this is how you edit that and I'll be sure to include this also in the navigation and footer section or the navigation footer video.
+So there you go. I just wanted to add in this quick detail about when to use each footer and how to make sure that the buttons are all wired up correctly.
