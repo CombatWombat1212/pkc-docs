@@ -1,15 +1,19 @@
 {
   "provider": "vimeo",
-  "id": "",
+  "id": "1252246220",
   "hash": "",
   "title": "Announce Expansions & Update Locations",
   "chapters": [
     { "time": "0:00", "title": "What this covers" },
+    { "time": "0:44", "title": "The announcement bar" },
     { "time": "1:52", "title": "Homepage: locations in the hero" },
+    { "time": "6:16", "title": "Homepage: the Let's Play cards" },
     { "time": "8:18", "title": "Homepage: the expansion banner" },
-    { "time": "13:32", "title": "Homepage: switching to two locations" },
-    { "time": "30:14", "title": "New Facilities page: the announcement versions" },
-    { "time": "38:41", "title": "Replacing the page with an announcement version" },
-    { "time": "39:34", "title": "When both facilities are open" }
+    { "time": "13:31", "title": "Homepage: switching to two locations" },
+    { "time": "16:43", "title": "New Facilities page: one facility open" },
+    { "time": "25:10", "title": "Replacing the page with an announcement version" },
+    { "time": "25:54", "title": "New Facilities page: both facilities open" },
+    { "time": "31:17", "title": "About Us and guest policy" },
+    { "time": "32:27", "title": "Navigation bar and footer links" }
   ]
 }

@@ -1,0 +1,281 @@
+start	end	text
+0	30000	Hey, PKC. So if you're watching this one, you're probably watching from the future where you guys have some kind of major update to make. So what I'm going to be talking about today is how to update the locations on your website. So all of these updates are going to be split into a couple of different videos. There's going to be ones on updating your memberships and ones on updating the locations. And so today we're going to be talking strictly about how if you now have more than one location, this is how you would go about updating it.
+30000	57400	So we're going to start off by logging into Framer and going into the PKC section here. Okay, so to start off, we're basically just going to be covering any mention of the new facility coming soon or any mention of their only being one location. So to start off, let's just go from top to bottom. So we're on the homepage here. And we can see that right off the bat, we have to update the announcement bar.
+57400	82400	Now there is an entire video on how to update the announcement bar, but it's as simple as updating any other piece of content. You can just ignore all of these style settings and then scroll down. And then here you have some messaging that you can change as well as a new link. So my recommendation would just be to flip this into being like new facility open now, you know, something like that. And then
+83400	92400	having like the messaging across the board just kind of switch from one that's anticipating a new location to one that's excited that we're opening a new location.
+92400	111400	So I would just say new facility open now, something to that effect, maybe even an exclamation mark, you know, it's an exciting time. I'm going to undo that. And then of course, that's still going to take you to the new facilities page, but we're going to update that as we go forward as well. So step number one is going to be updating the announcements block here.
+112400	132400	Then we're going to move down the hero section and take a look down here where we have the location listed as Parkinson rec center. We also have the seasonal details listed here. Now the fact that like the indoor facility is still going or the outdoor facility rather is still going to be seasonal is important.
+132400	150400	But at the same time, since we don't want to clutter up this space too much, I would recommend just getting rid of the seasonal details for the time being and then having another location that we can add here. So we would just go click add underneath info points.
+150400	162400	That's where we have the details for in the hero section. So once again, we're coming over to the right style side. We're ignoring all of this stuff. We're scrolling down to where it says hero primary and then component.
+162400	172400	And then we go down to info points, which is what these little guys are called over here. It says Parkinson recreation center and the example point that I've now added.
+172400	185400	And then we're just going to go click into the new point. You can add another one by clicking add. You can remove them with the little X. So I'm going to add another one. And then I am going to click on this button here to select a new icon.
+185400	198400	And then I'm going to type in I believe it would be pin and then with pin were able to select another location here. So we're just going to grab the location icon perfect.
+198400	208400	And then for the text, we can write the I'm forgetting the name of it. I believe it's.
+208400	221400	Oh, forgive me for forgetting the name off the top of my head, but I believe it was on like Peno Street or Peno Avenue. So I'll just say for the sake of example, 55 Peno Avenue.
+221400	239400	Right. And then that can be one. And then for the other one where it says Parkinson recreation center, I might also change that to be an address or maybe even say indoor play.
+239400	248400	indoor play Parkinson recreation center. And then we can have outdoor play.
+248400	260400	There. So I might do something like this where you actually specify that one of them is indoor play and the other one is outdoor play. It looks a little bit busier than it did before, but I don't think it's too bad. And I think it still gets the message across.
+260400	276400	So I think having something like that is definitely important. So just writing. Yeah, you can either put like indoor facility at Parkinson rec center and the outdoor facility here or you can just do two addresses or something like that.
+276400	283400	But I think this is probably the right way to go about it. And then if you want, you can just add in.
+283400	293400	If you look at the Parkinson's rec center example, you can see that we've added in a Google Maps link for where to find Parkinson's records rec center. So I would just go ahead and do that as well.
+293400	302400	Just go to Google copy the link to the address, paste it in here, and then click on open link in new tab set to yes.
+302400	320400	And then once you're done, it should look something like this that indoor play happens here and the outdoor play happens here and you can even make it a little bit more simple by saying indoor and outdoor like that to just keep things a little bit, you know, more lean.
+321400	332400	Or if you wanted to, you could also remove the address entirely and just say outdoor play facility or just outdoor facility.
+332400	345400	And then you could have the other one say indoor facility. There's a few different ways that you could do it. I recommend like maybe just keeping it the way that we had it where it just said like indoor and then outdoor.
+345400	354400	I think that's probably the one that makes most sense is indoor Parkinson's rec center outdoor 55, you know, whatever the address is. So that's how to update the hero.
+354400	365400	I'm going to go back out of that. Put it back to where it was. There we go. And once you've made the changes that you want to make, just make sure that you come over here.
+365400	376400	You click publish and then update and then the changes will be live on the website. So now that we've updated the main announcement bar as well as the hero.
+376400	391400	We're going to also just go ahead and scroll down or just get a scroll down all the way past the lets play.
+391400	405400	You might want to add something to this list. If you wanted to add like indoor play to this list, that that could possibly be something to do. But then of course we just have to design another one of these images. You can reach out to us for that.
+405400	413400	So yeah, it might be a great idea actually to add to this list as well. So to do that, you would just click in here.
+413400	425400	And then you would just come over to the cards. You would add a new card. And then you would fill out all of the details. So say, for example, this is my new card. And I wanted to call it indoor play.
+425400	434400	And then I would just pick the standard orange color here. And then I bring it all the way up to the top.
+435400	444400	The orange color is a little bit off. I believe it was this one. This component in particular is a little bit more complicated. It's a little bit more designed.
+444400	451400	So I would recommend reaching out to us to help with editing this one so that we can give you a new graphic and make sure everything lines up correctly.
+451400	458400	But you do technically have the control to edit yourself. So just to know that this is another point where you might need a new graphic here.
+458400	472400	And I do recommend adding a point for like outdoor and indoor play. So maybe you could reach out to us and we could talk about how to reframe this section and include both of those points here so that you can advertise that you have a new facility available by saying, this is what you get out of it.
+472400	483400	You get indoor play and now there's outdoor player, your round activities. So possibly this section could use a nice little tone switch. So you can definitely reach out to us for that.
+483400	488400	You're going to keep on scrolling here. Nothing, nothing, nothing.
+488400	498400	Of course, if this were to change, then you can go ahead and change that. But to my knowledge, public courts would still be available. Maybe the messaging around it needs to change though.
+498400	504400	Now the next thing that we're going to land on here is the call to action. Right now, it says new expansion coming soon.
+504400	516400	So you would just want to change that to new expansion open now. I can show you what that looks like. New or even just new facility open now.
+516400	527400	And obviously you guys have more than one, you know, upcoming expansion. It's the new facility and it's also the expansion to the current outdoor courts.
+527400	552400	And so if you're updating these one at a time, then I would just recommend saying like, for example, the outdoor courts are now open open. So you would say something like new expansion or new outdoor courts.
+552400	570400	Available. You know, something like that that speaks to the upgrade that has happened. And then if later down the road, you're announcing the new facility, then you would instead change it to like new facility open now.
+570400	583400	Something like that, something that's very actionable. And again, you can reach out to us for help with this copy if you need to. But this is something where, depending on the announcement you're making, you're just going to want a short punchy headline that speaks to what is happening.
+583400	595400	So if the outdoor court expansion happens first, then you would come down here and you would speak to that. And if the new facility opens first, then you would come down here and you would speak to that instead.
+595400	607400	So I'm going to go ahead and undo that. Maybe it's easier if I go here.
+607400	613400	There we go. And I'm just hitting control Z. Okay, perfect.
+613400	625400	The other thing you are going to want to do in this section is you're going to want to change the link. So if ever you're announcing something else, for example, right now, it just says learn more and it takes you to the new expansion page.
+625400	639400	But if you ever want to change what that is redirecting to, then you would just come over here with the button link and you would select new facilities. So say, for example, you're announcing specifically the outdoor expansion.
+639400	651400	Then you might click on here and select the expansion or the new facility, depending on which one is being announced. So if it was the expansion, you'd click there. And then that way the link would anchor you straight to that part of the page.
+651400	662400	Now, with that being said, right now, for the time being, you're probably going to keep pointing people towards the new facility page. But if that ever changes and we add a new page, then that could be changed in the future.
+662400	683400	The other thing is that this is a really big deal, you know, like if it's new outdoor courts available available now, you know, if say, for example, you're making a statement like that with new outdoor courts being available, I would even move it up a little bit.
+683400	691400	And the way that you would move it up is you would come over here to where it says layers click on that and you can see that I've selected the banner.
+691400	698400	So I'm going to take the banner and I'm going to drag it all the way up to maybe about here.
+698400	710400	And then it had you can see that every section is a section and then a gap and then a section and then a gap. And so I just need to take the gap that went along with it, move it up there.
+710400	716400	And there you go. Just bring it a little bit higher on the page so that you can announce that, you know, exciting new change sooner.
+716400	721400	And then we can kind of reframe the rest of it. Feel free to reach out to us for this kind of styling change.
+721400	732400	I don't recommend doing this like Willie nilly, but definitely like come ask us if you want these kinds of changes made because I think it could make a big difference in making these kinds of announcements.
+732400	743400	And then, you know, because if it were me, I might like rearrange a couple of things. I might like do this instead, you know, have it be like separate those little icons because they're kind of busy.
+743400	752400	But again, these are all design decisions. So all that is to say, if you want to reach out to us to rearrange the page and make the announcement even louder, then you can absolutely do that.
+752400	758400	If not, then the tools are in your control to do it yourself as well. But I would recommend having some design input on that.
+758400	761400	So I'm just going to back out of everything.
+761400	779400	Biggest thing with having the design input is just making sure that all of the flow of the page still makes good sense. And, you know, you're still following all good design practices and making sure the page isn't too cluttered or anything like that.
+779400	787400	Just going to keep undoing here everything that I did.
+787400	794400	There we go. For some reason, I didn't move back these sections. So I just got to go ahead and do that myself.
+794400	805400	Yeah, looks right. Okay. So now that we have the new expansion coming soon, updated, possibly moved, changed the copy, changed the heading, that sort of thing. Maybe you've even changed the button.
+805400	811400	I'm just going to keep on going down the main home page.
+811400	818400	And then the other thing that you're going to have to change is the location because now it's very possible that you might now have two locations.
+818400	827400	So the way that this one works is you're going to go ahead and come over here to the layers tab and go all the way down to where it says feature location.
+827400	835400	And then with this one selected by clicking on it or by clicking feature location over here, you're actually going to come over to the right side here.
+835400	840400	And then you're going to see where it says styles visible. You're actually going to turn it off by saying no.
+840400	847400	And then the section is going to disappear. And then you're going to come back over here and you're going to see one that says feature two locations.
+847400	853400	And you're going to click on that. You're going to come right back over here where it says visible. You're going to click yes.
+853400	859400	And now you have this section here that is built to house more than one location.
+859400	864400	And so once you have that, you can click on it and then just fill out all of the necessary details.
+864400	872400	The headings should all be correct already. It's going to say the outdoor play and the indoor play. You can switch those around if you want.
+872400	887400	What you would have to do is mention that, you know, change the title here to say indoor play and then just change the map here to point to the right location and then change all of these details accordingly.
+887400	891400	And I think by the time you watch this, I'm actually going to switch them around.
+891400	898400	So let me just go ahead and do that because by default, if you guys are announcing a new location, the indoor one should be first.
+898400	904400	I'm just going to do that now. Okay. So sorry, I hit it once more, but there we go.
+904400	915400	So that I didn't change anything. I just made it so that when you guys first look at it, you'll see that indoor play is first because of course you would want the new facility to be the one that's mentioned first because it's brand new.
+915400	919400	So yeah, you now have a section here that works with two different locations.
+919400	922400	And all you have to do is just go through and fill out all the details.
+922400	929400	You can see if you come over here to the style section, you scroll down, then you're going to see everything that you would normally expect to see.
+929400	935400	So the little eyebrow text up here and the heading here where it says indoor play.
+935400	940400	And then here you can see that there's a couple of points where it says Parkinson rec center.
+940400	944400	There's the address. Of course, you would change this to be the new one.
+944400	949400	And then where it says active year round, that would be correct for the indoor facility. I assume.
+949400	958400	But it would be incorrect for the other ones. You just have to update that and then just change all of the hours to match your actual facilities.
+958400	966400	And then you just scroll down and it's a little bit weird, but basically it's just the same variables and the same fields to fill out a second time.
+966400	972400	So you can see that here is once again the heading heading to so outdoor play. There it is.
+972400	978400	And then the map for number two. And then the points for number two, which exists right there and there.
+978400	984400	And then the hours all for the second one as well. And then once that's done, it'll be good to go.
+984400	987400	And you'll have two locations on the homepage.
+987400	993400	So for the time being, I am just going to go back up to once again, visible and click no.
+993400	999400	And then come over here to feature location and click visible. Yes, bring that back.
+999400	1003400	So all that is to say that you're going to have to update that location.
+1003400	1008400	Okay, so now we're going to be looking at the new facilities coming soon page.
+1008400	1016400	This one is unique because it's obviously totally dependent on the number of locations you have and the announcements you're making.
+1016400	1020400	Like that's the whole point behind the page. Like this is the page where it's being talked about.
+1020400	1024400	And so we need to be prepared to have some different versions of it.
+1024400	1028400	So I've done so and there's actually a couple of versions of it that you can use.
+1028400	1031400	So to start off with, I'm going to just take a look at the main page here.
+1031400	1033400	And I'm going to show you what it's all about.
+1033400	1040400	And then I'm going to be showing you the version for when one of the new facilities is ready to be announced.
+1040400	1044400	And then when the other of the two is ready to be announced.
+1044400	1047400	So once you have one announcement or two announcements.
+1047400	1053400	So my assumption here is that the outdoor facilities are going to be ready before the indoor facility.
+1053400	1056400	I believe that's true, but if not, you can always edit the content.
+1056400	1061400	So I'm going to start off. This is exactly what your new facilities page looks like.
+1061400	1067400	So we're just going to scroll down here and we're going to see obviously what's to come building a new indoor facility, expanding our outdoor facility.
+1067400	1072400	Right now all of the framing is based around the fact that this hasn't happened yet.
+1072400	1077400	And we need to change it for the time when it has happened.
+1077400	1083400	So what we get what we have here is if you come over to the pages tab, you're going to see new facilities.
+1083400	1090400	And then you're going to see these draft pages here that say new facility announcement one and new facility announcement two.
+1090400	1092400	So we're going to take a look at the first one.
+1092400	1093400	Number one.
+1093400	1099400	Now this is the page that you are going to use once the outdoor facilities are ready.
+1099400	1107400	Or once the first of those two is ready in case that it's not true that the outdoor one is ready first.
+1107400	1115400	So once either the outdoor facilities or the new indoor facility is ready, this is the layout that you're going to use.
+1115400	1120400	So you come over here to the new facilities dash announcement one once you're ready to make that change.
+1120400	1123400	Now the whole page has been laid out for you as already.
+1123400	1127400	However, there is going to be some copy changes that you need to make.
+1127400	1129400	I've pretty much only changed the titles.
+1129400	1134400	And so the body text is still going to need your input and some final details.
+1134400	1140400	So I'm going to click on the hero section here and I'm going to bring out the side panel as I've been doing.
+1140400	1145400	And then I'm going to scroll past all of the all of the style settings here until I get to the content.
+1145400	1148400	So first up, you can see that I've added an image.
+1148400	1156400	It's going to be really ideal to take a picture of either the new development or the new courts and just kind of show exactly what it is.
+1156400	1160400	We want to be very visual here because the picture is going to tell a thousand words.
+1160400	1163400	So ideally we want to launch when an image is ready.
+1163400	1166400	And then we're going to say here new facilities open now.
+1166400	1169400	And then underneath that we're going to have this body text.
+1169400	1175400	Right now it says we're undergoing two massive expansions in our in both our outdoor and indoor play.
+1175400	1181400	So what you want to do is you want to update this paragraph to say this is what's new.
+1181400	1183400	And this is what's still upcoming.
+1183400	1187400	We're very excited because right now it's these are the two things that are coming.
+1187400	1188400	We're very excited.
+1188400	1193400	But now you want to talk about how the outdoor facilities are open now.
+1193400	1195400	And we've added 24 new courts.
+1195400	1202400	And still to come is going to be a brand new indoor facility that we're going to be using as well.
+1202400	1204400	And we're excited for both of them.
+1204400	1210400	So you want to update this text to mention both and just keep mentioning how excited you are.
+1210400	1212400	We're going to scroll down.
+1212400	1216400	And then here we can see that this has been referring to announcements.
+1216400	1223400	And we can see that new outdoor coat new outdoor courts open now is the title of the first block here.
+1223400	1227400	And the new indoor facility coming soon is here.
+1227400	1229400	And you can see with the language of announcements.
+1229400	1231400	And this one saying open now.
+1231400	1233400	This one saying coming soon.
+1233400	1239400	We've kind of bent the page and made it more flexible and made it kind of work with the new narrative, which is.
+1239400	1240400	One's ready.
+1240400	1241400	One is not ready.
+1241400	1244400	And we still need to be able to talk about both of them in one place.
+1245400	1248400	So the new courts open now is going to be on the left side.
+1248400	1253400	I suggest that you first update this image to reflect that there's new courts.
+1253400	1258400	And then also once the time comes that you can update this one update it as well.
+1258400	1261400	But of course, if it's not ready yet, then don't include anything.
+1261400	1263400	You can just keep it as is.
+1263400	1265400	So the new courts open now.
+1265400	1268400	You're going to want to keep these as is pretty much unless you feel like changing them.
+1268400	1271400	But I strongly recommend keeping them as is.
+1272400	1276400	Or if you do want to change them, just make sure that you change these headings as well.
+1276400	1279400	Because I've made the match very intentionally these things match.
+1279400	1285400	So now you're just going to want to update the body text to reflect what you want to say.
+1285400	1288400	So it says our current home is expanding Parkinson's recreation center.
+1288400	1293400	Of course, now that would be our home has expanded or you know,
+1293400	1297400	the our facilities have expanded something like that.
+1297400	1299400	And we're just going to scroll down here.
+1299400	1304400	We're going to scroll down so where we are now looking at the new indoor courts open now.
+1304400	1310400	So this one is really important because it basically is just going to have.
+1310400	1313400	A bit of a different structure to it than it did before.
+1313400	1318400	You can see if you zoom out and you look at the rest of the page of kind of broken up how things are.
+1318400	1321400	How how this page works compared to the original.
+1321400	1324400	See the original had these ones.
+1324400	1328400	I'm looking at the original now and have these all kind of together like this.
+1328400	1331400	And now if you look at this one, you can see that it's different.
+1331400	1338400	And the reason for that is that we now have the room to explain the new outdoor courts open now.
+1338400	1342400	Talk about what the changes are and what that means for the new members.
+1342400	1344400	You know, just updating this copy as needed.
+1344400	1351400	But it should be pretty much the same information, but a different tone or you know, new information if you have it.
+1351400	1355400	And then just going down here and talking about what the benefits are for the members and visitors.
+1355400	1357400	So this is really important.
+1357400	1362400	You basically don't want this to talk about the indoor courts.
+1362400	1366400	So I'm even going to remove that point about the indoor courts.
+1366400	1373400	Remove the point about dedicated facilities and remove the point about year round operation.
+1373400	1381400	So this is actually going to be just dedicated towards the new outdoor courts.
+1381400	1386400	These are the benefits specifically for the outdoor courts.
+1386400	1392400	So what I'm going to do here is I'm going to say benefits for.
+1392400	1397400	So what I've done here is I've made it say new outdoor courts in the eyebrow and then benefits for members.
+1397400	1404400	So what we're talking about is specifically the outdoor courts, specifically what is open now.
+1404400	1407400	So we say benefits for members and then we're talking about what that means.
+1407400	1413400	So new programming, you know, maybe this one could be the exact number of outdoor courts.
+1413400	1419400	So I'll just put 24 outdoor courts, something like that.
+1419400	1426400	And then what that means and you know how their experience will change because of it and just talk about the new upgrades.
+1426400	1431400	And then after that is where we're going to talk about the new indoor facility coming soon.
+1431400	1436400	Because there's still room to discuss the new the new facilities coming soon.
+1436400	1442400	But we just need to space it a little bit further down.
+1442400	1451400	So now here we go, I'm just going to be looking at the.
+1451400	1458400	Okay, so now from the benefits for members, just going to scroll down and I'm going to look at the new indoor facilities coming soon.
+1458400	1462400	So once again, this is clearly labeled as coming soon.
+1462400	1468400	And we're just going to say that it's, you know, relating specifically to the indoor facility.
+1468400	1472400	So just make sure that you kind of keep this same general message in the heading text.
+1472400	1477400	And then we can just go ahead and probably keep this copy pretty much the same unless you have new information to add.
+1477400	1482400	And then as we always did, we can have some frequently asked questions at the bottom.
+1482400	1497400	And now if you are wanting to have like if you guys are opening up your facility to have new membership capacity and you want to now be more inviting to new members, then we'll have to update the footer as well.
+1497400	1502400	But there's going to be a dedicated video just on how to do that that you can find in the guide.
+1502400	1510400	So that pretty much covers the page if you have one announcement to make and one that is still upcoming.
+1510400	1515400	The last step here that you're going to need to know is with the new facilities announcements.
+1515400	1521400	You're then going to come over here to where it says new facility and you're going to right click on that in the pages tab.
+1521400	1530400	And then you're going to say replace this page with and then you're going to click on that and you're going to say replace this page with new facility announcements one.
+1530400	1533400	And then you're going to click on replace.
+1533400	1544400	Now once you go ahead and do that, it's actually going to switch all of the content around and it's going to fully replace the page with the existing one.
+1544400	1548400	Or with rather the announcement one version. And so that's how you would go about it.
+1548400	1554400	And then you would just do that and then update all the content if you haven't already and then come over here and click on publish.
+1554400	1563400	I'm just going to undo that for the time being and I'm going to keep on moving and explain to you the version for when there is two announcements to make.
+1563400	1567400	So I'm going to come over here.
+1567400	1572400	This is what the page will look like if all of the new facilities are open.
+1572400	1580400	So once again, you're going to have an image ideally of the new indoor facility and then you're also going to change the title here to new facilities open now.
+1580400	1587400	And then you're going to scroll down and this section is now called what's new, the new indoor facility open now and new outdoor courts open now.
+1587400	1590400	And you're going to just have those be super clear.
+1590400	1597400	You can even just say you, you know, at a certain point you could probably even remove open now from both of them.
+1597400	1608400	So I might even recommend doing that like new indoor facility and then new open courts could probably just be like that because we put open now in the title.
+1608400	1618400	So we probably don't have to do it too much, but new indoor facility and new outdoor courts and then just update the body text here as necessary and just make sure that you mentioned the location specifically.
+1618400	1624400	I've added a little tag here just to remind you to do so when it comes down to editing the body text here.
+1624400	1636400	But it's really important that you be specific and you say that new indoor facility and then you start off with the name or the address or just make sure that it's included very prominently so that people understand that it's two separate locations.
+1636400	1647400	Like for the new outdoor courts, you can specifically reference Parkinson recreation center like we've already been doing and then for the new outdoor courts, you can mention the actual address and then scrolling down.
+1647400	1659400	I just want you to pick three very fun images that kind of work in this little in this little view here that kind of show people what's going on with the new indoor facility and possibly one of the outdoor courts as well.
+1659400	1670400	So I think two pictures of indoor and one picture of the outdoor and you can of course just come over here towards this content photos and just add in those photos by clicking on these options and then clicking choose image.
+1670400	1676400	So we just want to be very visual here and give people a window into the new facilities benefits for members and visitors.
+1676400	1687400	You guys are probably going to have some new information now about what this means for the members and the visitors. So just go ahead and scratch out the necessary ones and replace it with the important data.
+1687400	1698400	And otherwise keep the important ones and you know be as specific as possible and strictly just you know talked about like what is an actual benefit that somebody gets out of this.
+1698400	1708400	So for example like dedicated facilities new outdoor courts like what do I get you know I get new outdoor courts awesome. So just being like really succinct really concise.
+1708400	1718400	And then scrolling down we're just going to break it down as we already have been doing just to give people a bit of a you know some announcements or some more information about the actual developments.
+1718400	1731400	So where it says new indoor facility open now we're just going to be talking about it as we already did and just make sure you update this copy as you feel you need to but I still think it's good and important to keep because it still kind of talks about how it's a big deal for you guys.
+1731400	1740400	And I think it's like adds a nice like homie feel to it and it also elaborates on the project and gives people a little bit of a window into the business itself.
+1740400	1749400	And you know the progress that it took to get here why it's a big deal the fact that it's unlocking year long play in just a light that's very conversational and nice.
+1749400	1755400	And I also just want you to once again mention the exact location in the body text underneath the headings.
+1755400	1765400	And I'm going to scroll down here and also just say new door courts open now and then we're also just going to mention the location right inside of the body text there once more.
+1765400	1771400	And then once again I've actually changed this banner here to now say become a member today.
+1771400	1780400	This is an assumption that I've made where if you have these new options available in this new space available you're probably going to be opening up the memberships as well.
+1780400	1790400	So I've gone ahead and have changed this banner to say become a member today so that the main call to action is now to get people interested.
+1790400	1801400	And then you're just going to be able to like see memberships or just go straight over to the memberships and like learn more about them straight from this button here.
+1801400	1806400	And if this is not the case then we can also update this you can edit the content and put it back to the way that it was.
+1806400	1815400	And for more information on how to update all of the membership details across the website when it comes time to do so there will be a separate video based on just that.
+1815400	1822400	Lastly you can update some frequently asked questions based on what questions you find people are asking and what you think would be important to share.
+1822400	1830400	And of course this applies to the other page as well once it comes down to sorry I've just switched back to the announcements number one version.
+1830400	1838400	And if you go down to the bottom we also have a frequently asked questions and you can just fill that out with whatever you think people are asking and whatever is most important.
+1838400	1847400	So going back up to the top of the page that's mainly it you're the layout has been corrected for you and you're just going to want to update the text and images as you see fit.
+1847400	1853400	But then also do please keep the messaging tips and all of the you know structure of the page intact.
+1853400	1857400	And then lastly you're going to come over here to where it says new facilities you're going to right click on that.
+1857400	1865400	And then you're going to place once again replace this page with and then you're going to select new facilities announcement page two.
+1865400	1872400	So that concludes the look at the new facilities and what to do to update those continuing to push forward here.
+1872400	1877400	There's actually a couple of other sections still to go but that one is going to be the most important.
+1877400	1883400	So let's just take a look then at the about us which I believe is going to be next.
+1883400	1891400	Now about us might have some general updates that you want to make to the copy to kind of speak to the fact that there's like a new facility.
+1891400	1897400	But ultimately this should all pretty much be the exact same unless you feel like mentioning it somewhere.
+1898400	1911400	Until we get to the very end where we originally had it saying new facility coming soon and I would just change this to say new facilities open now and then change the eyebrow text to say announcement.
+1911400	1926400	And then learn more could take you right over there to the same page you wouldn't have to change the learn more and I do encourage you to change the graphic or the picture that's used here to be one that is representative of either the new outdoor courts or the new location.
+1926400	1929400	Depending on which one is being announced.
+1929400	1935400	Next up after that I'm just going to take a look at the guest and visitor policy page.
+1935400	1938400	This one says learn more about our future expansion.
+1938400	1947400	So you're just going to want to update that text here and if the guest and visitor policy changes at all because of the new expansions then be sure to update it here.
+1947400	1950400	And then lastly is the navigation bar.
+1950400	1962400	So the navigation bar may change because if we go ahead and we look if I open up the preview we can see that underneath club it says new facility coming soon.
+1962400	1978400	And then also in the footer it says new facility coming soon and so we just need to update those in the navigation bar to make sure that they reflect the new page which is either going to be let me just go back up to the top here.
+1978400	1988400	It's either going to be new facilities open now or I believe the same yeah actually it's just going to be new facilities open now because whether it's one or multiple.
+1988400	1991400	You can still say new facilities and it's still a catchy title.
+1991400	1998400	So in order to do that you can also refer of course to the video that's dedicated to updating the navigation bar.
+1998400	2005400	But what you're going to do is you're going to come over here from canvas on the top left and you're going to go to CMS.
+2005400	2011400	Then you're going to go all the way down to our club and you're going to click on open.
+2011400	2022400	Then from there you're going to see the option that says new facility coming soon and you're just going to click on this and say new facility open now and then hit enter and you are all done.
+2022400	2032400	So you just have to edit that and then you're all done I'm just going to control Z and undo it close out of that and then I just have to update it in the footer as well which is going to be under the club section.
+2032400	2040400	So I just see footer club open that up and then you're also going to see the option that says new facility coming soon.
+2040400	2049400	So you just once more have to double click on that and then edit it to say new facility open now and that's just going to make it a little bit more exciting.
+2049400	2054400	So that concludes all of the changes that need to be done when it's time to announce your new facility.
+2054400	2066400	You're basically going to be updating some content on the homepage as well as the announcement bar and the navigation bar and then you're also going to be changing the new facilities page pretty dramatically but those versions are prepared for you already.
+2066400	2080400	And then lastly we are going to be updating the about us which has a brief mention of it the guest and visitors page which also has a brief mention and lastly the navigation bar which I believe I already mentioned.
+2080400	2088400	So there you go that concludes how to launch the new locations and otherwise congratulations that's awesome.
+2088400	2095400	So I hope this video made sense and if you have any questions left please do feel free to reach out to us.
